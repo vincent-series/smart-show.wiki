@@ -1,7 +1,7 @@
 ## Getting Started
 
-* [引入SmartShow](https://github.com/the-pig-of-jungle/smart-show/wiki)
-* [初始化]
+* [初始化](https://github.com/the-pig-of-jungle/smart-show/wiki)
+
 ## Smart Toast
 
 * [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
