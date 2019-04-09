@@ -19,7 +19,7 @@
 
 * 隐藏Dialog
 
-  * [dismiss]
+  * [dismiss](https://github.com/the-pig-of-jungle/smart-show/wiki)
 
 * 预定义的SmartDialog实现
   * [NotificationDialog](https://github.com/the-pig-of-jungle/smart-show/wiki)
