@@ -22,6 +22,7 @@
   * [dismiss](https://github.com/the-pig-of-jungle/smart-show/wiki)
 
 * 预定义的SmartDialog实现
+
   * [NotificationDialog](https://github.com/the-pig-of-jungle/smart-show/wiki)
 
   * [EnsureDialog](https://github.com/the-pig-of-jungle/smart-show/wiki)
@@ -39,6 +40,12 @@
   * [自定义实现类](https://github.com/the-pig-of-jungle/smart-show/wiki)
 
   * [自定义布局](https://github.com/the-pig-of-jungle/smart-show/wiki)
+  
+  * [自定义style](https://github.com/the-pig-of-jungle/smart-show/wiki)
+
+  * [自定义属性](https://github.com/the-pig-of-jungle/smart-show/wiki)
+
+  * [自定义Dialog宽度](https://github.com/the-pig-of-jungle/smart-show/wiki)
 
 * 抽象基类
 
