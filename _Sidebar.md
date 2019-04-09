@@ -4,15 +4,16 @@
 
 ## Smart Toast
 
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+* [3.0 Migration Guide](https://github.com/the-pig-of-jungle/smart-show/wiki)
+* [2.0 Migration Guide](https://github.com/the-pig-of-jungle/smart-show/wiki)
 
 ## Smart Dialog
 
-* [SmartDialog](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [NormalDialog](http://stackoverflow.com/search?q=kingfisher)
-* [MessageDialog](https://github.com/onevcat/Kingfisher/issues/new)
-* [TitleBranchDialog](https://github.com/onevcat/Kingfisher/compare)
+* [预定义Dialog](https://github.com/the-pig-of-jungle/smart-show/wiki)
+    * [NotificationDialog](https://github.com/the-pig-of-jungle/smart-show/wiki)
+* [NormalDialog](https://github.com/the-pig-of-jungle/smart-show/wiki)
+* [MessageDialog](https://github.com/the-pig-of-jungle/smart-show/wiki)
+* [TitleBranchDialog](https://github.com/the-pig-of-jungle/smart-show/wiki)
 
 ## Smart Topbar
 
