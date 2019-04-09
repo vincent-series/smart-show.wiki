@@ -9,7 +9,7 @@
 
 ## Smart Dialog
 
-* [原理]
+* [原理](https://github.com/the-pig-of-jungle/smart-show/wiki)
 
 * 显示Dialog 
 
@@ -17,7 +17,9 @@
 
   * [showInFragment](https://github.com/the-pig-of-jungle/smart-show/wiki)
 
-* [隐藏Dialog](https://github.com/the-pig-of-jungle/smart-show/wiki)
+* 隐藏Dialog
+
+  * [dismiss]
 
 * 预定义的SmartDialog实现
   * [NotificationDialog](https://github.com/the-pig-of-jungle/smart-show/wiki)
