@@ -1,5 +1,4 @@
 ## 引入SmartShow
-[回到模块导航](#模块导航)<br/>
 1. 在Project的gradle文件中<br/>
 <pre><code>
 allprojects {
