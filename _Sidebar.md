@@ -1,6 +1,7 @@
 ## Getting Started
 
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [引入SmartShow](https://github.com/the-pig-of-jungle/smart-show/wiki)
+* [初始化]
 ## Migration Guide
 
 * [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
