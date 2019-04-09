@@ -8,15 +8,17 @@
 * [2.0 Migration Guide](https://github.com/the-pig-of-jungle/smart-show/wiki)
 
 ## Smart Dialog
+* [原理](https://github.com/the-pig-of-jungle/smart-show/wiki)
 
-* [预定义的SmartDialog实现](https://github.com/the-pig-of-jungle/smart-show/wiki)
+* 预定义的SmartDialog实现
   * [NotificationDialog](https://github.com/the-pig-of-jungle/smart-show/wiki)
   * [EnsureDialog](https://github.com/the-pig-of-jungle/smart-show/wiki)
   * [InputTextDialog](https://github.com/the-pig-of-jungle/smart-show/wiki)
   * [ClickListDialog](https://github.com/the-pig-of-jungle/smart-show/wiki)
   * [ChooseListDialog](https://github.com/the-pig-of-jungle/smart-show/wiki)
   * [LoadingDialog](https://github.com/the-pig-of-jungle/smart-show/wiki)
-* [NormalDialog](https://github.com/the-pig-of-jungle/smart-show/wiki)
+* 自定义
+  * 完全自定义
 * [MessageDialog](https://github.com/the-pig-of-jungle/smart-show/wiki)
 * [TitleBranchDialog](https://github.com/the-pig-of-jungle/smart-show/wiki)
 
