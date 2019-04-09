@@ -1,4 +1,4 @@
-## 引入SmartShow
+### 引入SmartShow
 1. 在Project的gradle文件中<br/>
 <pre><code>
 allprojects {
@@ -68,8 +68,4 @@ allprojects {
     //添加与你项目匹配的design依赖库的相应版本
                 
     implementation 'com.android.support:design:x.y.z'
-</code></pre>
-3. 在Application的onCreate方法中初始化<br/>
-<pre><code>
-        SmartShow.init(this);
 </code></pre>
