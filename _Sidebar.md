@@ -9,10 +9,10 @@
 
 ## Smart Dialog
 
-* [SmartDialog基类](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
+* [SmartDialog](https://github.com/onevcat/Kingfisher/wiki/FAQ)
+* [NormalDialog](http://stackoverflow.com/search?q=kingfisher)
+* [MessageDialog](https://github.com/onevcat/Kingfisher/issues/new)
+* [TitleBranchDialog](https://github.com/onevcat/Kingfisher/compare)
 
 ## Smart Topbar
 
