@@ -18,7 +18,8 @@
   * [ChooseListDialog](https://github.com/the-pig-of-jungle/smart-show/wiki)
   * [LoadingDialog](https://github.com/the-pig-of-jungle/smart-show/wiki)
 * 自定义
-  * 完全自定义
+  * [自定义实现类](https://github.com/the-pig-of-jungle/smart-show/wiki)
+  * [自定义布局](https://github.com/the-pig-of-jungle/smart-show/wiki)
 * [MessageDialog](https://github.com/the-pig-of-jungle/smart-show/wiki)
 * [TitleBranchDialog](https://github.com/the-pig-of-jungle/smart-show/wiki)
 
