@@ -10,7 +10,7 @@
 ## Smart Dialog
 
 * [预定义Dialog](https://github.com/the-pig-of-jungle/smart-show/wiki)
-    * [NotificationDialog](https://github.com/the-pig-of-jungle/smart-show/wiki)
+ * [NotificationDialog](https://github.com/the-pig-of-jungle/smart-show/wiki)
 * [NormalDialog](https://github.com/the-pig-of-jungle/smart-show/wiki)
 * [MessageDialog](https://github.com/the-pig-of-jungle/smart-show/wiki)
 * [TitleBranchDialog](https://github.com/the-pig-of-jungle/smart-show/wiki)
