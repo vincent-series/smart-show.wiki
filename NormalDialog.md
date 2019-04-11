@@ -8,6 +8,7 @@ public abstract class NormalDialog<D extends NormalDialog> extends SmartDialog<A
 public class ExampleDialog extends NormalDialog<ExampleDialog>
 ```
 ### 方法列表
+
 * [`public D darkAroundWhenShow(boolean dim)`]
 * [`public D windowBackground(@DrawableRes int bgRes)`]
 * [`public D cancelable(boolean b)`]
@@ -15,3 +16,36 @@ public class ExampleDialog extends NormalDialog<ExampleDialog>
 * [`public D dialogShowListener(DialogInterface.OnShowListener showListener)`]
 * [`public D dialogDismissListener(DialogInterface.OnDismissListener dismissListener)`]
 * [`public D dialogCancelListener(DialogInterface.OnCancelListener cancelListener)`]
+
+#### darkAroundWhenShow
+``` java
+    /**
+     * dialog显示时背后环境是否变暗
+     *
+     * @param dim
+     * @return 返回this
+     */
+    public D darkAroundWhenShow(boolean dim)
+```
+#### windowBackground
+``` java
+    /**
+     * 设置dialog窗口的背景
+     *
+     * @param bgRes drwable资源id
+     * @return 返回this
+     */
+    public D windowBackground(@DrawableRes int bgRes)
+```
+#### cancelable
+``` java
+    /**
+     * 按下back键及触碰dialog以外区域，可否隐藏dialog,若为false，
+     *
+     * 则同时将cancelableOnTouchOutside置为false
+     *
+     * @param b
+     * @return
+     */
+    public D cancelable(boolean b)
+```
