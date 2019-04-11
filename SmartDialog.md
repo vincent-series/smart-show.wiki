@@ -11,9 +11,24 @@ SmartDialog并不是android.app.Dialog的子类,只是个包装器，内部持�
 <pre><code>
     /**
      * 在activity业务场景内显示所持Dialog
+     *
      * @param activity
+     *
      * @return 成功显示 true，未显示 false
      */
     public boolean showInActivity(Activity activity)
+</code></pre>
+调用showInActivity方法时，内部会校验actiivty的合法性。activity为null、isFinishing或isDestroyed，则取消掉本次操作。所持Dialog的创建采用懒加载模式，如果尚未创建则取消创建，如果已创建则取消显示，避免NullPointException、BadTokenException等异常。最后返回false，表示未能显示。<br/>
+activity合法时，若尚未创建所持Dialog，则创建并显示，若已创建，则直接显示。最后返回true表示正常显示。
+#### showInFragment
+<pre><code>
+    /**
+     * 在fragment业务场景内显示所持Diaog
+     *
+     * @param fragment
+     *
+     * @return 成功显示 true，未显示 false
+     */
+    public boolean showInFragment(Fragment fragment) 
 </code></pre>
 
