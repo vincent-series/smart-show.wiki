@@ -4,8 +4,8 @@ public class EnsureDialog extends MessageDialog<EnsureDialog>
 ```
 查看父类方法：[MessageDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/MessageDialog)，[NormalDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/NormalDialog)，[SmartDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/SmartDialog)
 ### 方法列表
-* [`public EnsureDialog cancelBtn(CharSequence label)`]
-* [`public EnsureDialog cancelBtn(CharSequence label, DialogBtnClickListener clickListener)`]
+* [`public EnsureDialog cancelBtn(CharSequence label)`](cancelBtn-label)
+* [`public EnsureDialog cancelBtn(CharSequence label, DialogBtnClickListener clickListener)`](cancelBtn-label-clickListener)
 * [`public EnsureDialog cancelBtn(CharSequence label, int color)`]
 * [`public EnsureDialog cancelBtn(CharSequence label, int color, DialogBtnClickListener clickListener)`]
 * [`public EnsureDialog cancelBtnTextStyle(int color, float textSizeSp, boolean bold)`]
@@ -30,7 +30,7 @@ public class EnsureDialog extends MessageDialog<EnsureDialog>
      * 
      * @param clickListener 监听器
      * 
-     * @return
+     * @return 返回this
      */
     public EnsureDialog cancelBtn(CharSequence label, DialogBtnClickListener listener)
 ```
@@ -58,11 +58,11 @@ public class EnsureDialog extends MessageDialog<EnsureDialog>
      *
      * @param clickListener 监听器
      *
-     * @return
+     * @return 返回this
      */
     public EnsureDialog cancelBtn(CharSequence label, int color, DialogBtnClickListener clickListener) 
 ```
-#### 
+#### cancelBtnTextStyle
 ``` java
     /**
      * 设置取消按钮的文本风格
