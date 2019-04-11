@@ -12,7 +12,7 @@
 * [原理](https://github.com/the-pig-of-jungle/smart-show/wiki)
 * [SmartDialog的显示和隐藏](https://github.com/the-pig-of-jungle/smart-show/wiki)
 * [预定义的SmartDialog实现](https://github.com/the-pig-of-jungle/smart-show/wiki)
-  * [NotificationDialog]
+  * [NotificationDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/NotificationDialog)
 
 * [自定义](https://github.com/the-pig-of-jungle/smart-show/wiki)
 
