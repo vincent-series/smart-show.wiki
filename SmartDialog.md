@@ -1,3 +1,7 @@
 
 SmartDialog并不是android.app.Dialog的子类,只是个包装器，内部持有一个Dialog对象。<br/>
-SmartDialog负责处理当Activity、Fragment生命周期异常时，取消显示所持Dialog(采用懒加载模式，若尚未创建则取消创建)。
+### 方法列表
+* public boolean showInActivity(Activity activity)
+* public boolean showInFragment(Fragment fragment)
+* public boolean dismiss()
+* public boolean isShowing()
