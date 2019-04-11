@@ -66,3 +66,81 @@ public abstract class MessageDialog<D extends SmartDialog> extends BranchDialog<
      */
     public D messageStyle(int color, float textSizeSp, boolean bold)
 ```
+#### confirmBtn(CharSequence label)
+``` java
+    /**
+     * 设置确认按钮的label
+     * 
+     * @param label
+     * 
+     * @return 返回this
+     */
+    public D confirmBtn(CharSequence label)
+```
+#### confirmBtn(CharSequence label, DialogBtnClickListener clickListener)
+``` java
+    /**
+     * 设置确认按钮的label、点击事件
+     * 
+     * @param label
+     * 
+     * @param clickListener 监听器
+     *                      
+     * @return 返回this
+     */
+    public D confirmBtn(CharSequence label, DialogBtnClickListener clickListener)
+```
+#### confirmBtn(CharSequence label, int color)
+``` java
+    /**
+     * 设置确认按钮的label、字体颜色
+     * 
+     * @param label
+     * 
+     * @param color 字体颜色
+     *              
+     * @return 返回this
+     */
+    public D confirmBtn(CharSequence label, int color)
+```
+#### confirmBtn(CharSequence label, int color, DialogBtnClickListener clickListener)
+``` java
+    /**
+     * 设置确认按钮的label、字体颜色、监听器
+     * 
+     * @param label
+     * 
+     * @param color 字体颜色
+     *              
+     * @param clickListener 监听器
+     *                      
+     * @return
+     */
+    public D confirmBtn(CharSequence label, int color, DialogBtnClickListener clickListener)
+```
+####
+``` java
+    /**
+     * 设置确认按钮的风格
+     * 
+     * @param color 字体颜色
+     * 
+     * @param textSizeSp 字体大小
+     * 
+     * @param bold 是否加粗
+     * 
+     * @return 返回this
+     */
+    public D confirmBtnTextStyle(int color, float textSizeSp, boolean bold)
+```
+#### secondsDelayConfirm
+``` java
+    /**
+     * 确认按钮禁用，倒计时若干秒后启用
+     * 
+     * @param seconds 倒计时秒数
+     *                
+     * @return 返回this
+     */
+    public D secondsDelayConfirm(int seconds)
+```
