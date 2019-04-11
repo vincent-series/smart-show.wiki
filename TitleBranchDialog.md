@@ -1,4 +1,4 @@
-TitleBranchDialog简介继承了SmartDialog,实现了具有文本标题的Dialog。
+TitleBranchDialog简介继承了SmartDialog,实现了具有文本标题的Dialog基类。
 ``` java
 public abstract class TitleBranchDialog<D extends SmartDialog> extends BranchDialog<D> 
 ```
