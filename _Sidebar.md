@@ -1,7 +1,8 @@
 ## Getting Started
 
 * [初始化](https://github.com/the-pig-of-jungle/smart-show/wiki)
-
+* [Smart Toast](#Smart Toast)
+* [Smart Dialog](#Smart Dialog)
 ## Smart Toast
 
 * [3.0 Migration Guide](https://github.com/the-pig-of-jungle/smart-show/wiki)
@@ -12,6 +13,7 @@
 * [原理](https://github.com/the-pig-of-jungle/smart-show/wiki)
 
 * [预定义的SmartDialog实现](https://github.com/the-pig-of-jungle/smart-show/wiki)
+  *
 
 * [自定义](https://github.com/the-pig-of-jungle/smart-show/wiki)
 
