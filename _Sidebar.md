@@ -23,8 +23,8 @@
   * [SmartDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/SmartDialog)
   * [NormalDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/NormalDialog)
   * [MessageDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/MessageDialog)
-  * [TitleBranchDialog]
-  * [SimpleBranchDialog]
+  * [TitleBranchDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/TitleBranchDialog)
+  * [SimpleBranchDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/SimpleBranchDialog)
 
 ## Smart Topbar
 
