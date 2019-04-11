@@ -33,7 +33,7 @@ activity合法时，若尚未创建所持Dialog，则创建并显示，若已创
 </code></pre>
 与showInActivity基本一致，不过以fragment的生命周期作为是否取消操作的条件，若fragment为null、isRemoving、hidden、detached或removed时，则取消本次操作。
 ### showInActivity  or  showInFragment
-Dialog窗口是依赖Activity窗口而存在的，只要Activity不销毁，Dialog就可以正常显示，为什么会提供showInFragment方法呢？原因如下：<br/>
+Dialog窗口是依赖Activity窗口而存在的，只要Activity不销毁，Dialog就可以正常显示，为什么会提供showInFragment方法呢？<br/>
 fragment不可见时，分两类状态：
 1. UI彻底与activiyt脱离，detached / removed
 2. 隐藏UI，hidden / userVisibleHint为false
