@@ -9,8 +9,9 @@
 
 ## SmartDialog
 
-* [预定义的SmartDialog实现](https://github.com/the-pig-of-jungle/smart-show/wiki)
+* 预定义的SmartDialog实现
   * [NotificationDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/NotificationDialog)
+  * [EnsureDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/EnsureDialog)
 
 * [自定义](https://github.com/the-pig-of-jungle/smart-show/wiki)
 
