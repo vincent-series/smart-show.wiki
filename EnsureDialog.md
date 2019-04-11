@@ -7,4 +7,31 @@ public class EnsureDialog extends MessageDialog<EnsureDialog>
 * [`public EnsureDialog cancelBtn(CharSequence label)`]
 * [`public EnsureDialog cancelBtn(CharSequence label, DialogBtnClickListener clickListener)`]
 * [`public EnsureDialog cancelBtn(CharSequence label, int color)`]
+* [`public EnsureDialog cancelBtn(CharSequence label, int color, DialogBtnClickListener clickListener)`]
 * [`public EnsureDialog cancelBtnTextStyle(int color, float textSizeSp, boolean bold)`]
+
+#### cancelBtn-label
+``` java
+    /**
+     * 设置取消按钮的label
+     * 
+     * @param label
+     * 
+     * @return 返回this
+     */
+    public EnsureDialog cancelBtn(CharSequence label)
+```
+#### cancelBtn-label-clickListener
+``` java
+    /**
+     * 设置取消按钮的label、点击事件
+     * 
+     * @param label
+     * 
+     * @param clickListener 监听器
+     * 
+     * @return
+     */
+    public EnsureDialog cancelBtn(CharSequence label, DialogBtnClickListener clickListener)
+```
+#### cancelBtn-label-color
