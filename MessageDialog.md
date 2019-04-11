@@ -11,6 +11,7 @@ public abstract class MessageDialog<D extends SmartDialog> extends BranchDialog<
 * [`public D confirmBtn(CharSequence label)`]
 * [`public D confirmBtn(CharSequence label, DialogBtnClickListener clickListener)`]
 * [`public D confirmBtn(CharSequence label, int color)`]
-* [`public D confirmBtn(CharSequence label, int color, DialogBtnClickListener clickListener)`]
+* [`public D confirmBtn(CharSequence label, int color,
+ DialogBtnClickListener clickListener)`]
 * [`public D confirmBtnTextStyle(int color, float textSizeSp, boolean bold)`]
 * [`public D secondsDelayConfirm(int seconds)`]
