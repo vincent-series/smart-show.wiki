@@ -1,14 +1,14 @@
 ## Getting Started
 
 * [初始化](https://github.com/the-pig-of-jungle/smart-show/wiki)
-* [Smart Toast](#Smart Toast)
-* [Smart Dialog](#Smart Dialog)
-## Smart Toast
+* [Smart Toast](#SmartToast)
+* [Smart Dialog](#SmartDialog)
+## SmartToast
 
 * [3.0 Migration Guide](https://github.com/the-pig-of-jungle/smart-show/wiki)
 * [2.0 Migration Guide](https://github.com/the-pig-of-jungle/smart-show/wiki)
 
-## Smart Dialog
+## SmartDialog
 
 * [原理](https://github.com/the-pig-of-jungle/smart-show/wiki)
 
