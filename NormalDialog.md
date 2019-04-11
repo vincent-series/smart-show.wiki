@@ -9,13 +9,13 @@ public class ExampleDialog extends NormalDialog<ExampleDialog>
 ```
 ### 方法列表
 
-* [`public D darkAroundWhenShow(boolean dim)`]
-* [`public D windowBackground(@DrawableRes int bgRes)`]
-* [`public D cancelable(boolean b)`]
-* [`public D cancelableOnTouchOutside(boolean b)`]
-* [`public D dialogShowListener(DialogInterface.OnShowListener showListener)`]
-* [`public D dialogDismissListener(DialogInterface.OnDismissListener dismissListener)`]
-* [`public D dialogCancelListener(DialogInterface.OnCancelListener cancelListener)`]
+* [`public D darkAroundWhenShow(boolean dim)`](#darkAroundWhenShow)
+* [`public D windowBackground(@DrawableRes int bgRes)`](#windowBackground)
+* [`public D cancelable(boolean b)`](#cancelable)
+* [`public D cancelableOnTouchOutside(boolean b)`](#cancelableOnTouchOutside)
+* [`public D dialogShowListener(DialogInterface.OnShowListener showListener)`](#dialogShowListener)
+* [`public D dialogDismissListener(DialogInterface.OnDismissListener dismissListener)`](#dialogDismissListener)
+* [`public D dialogCancelListener(DialogInterface.OnCancelListener cancelListener)`](#dialogCancelListener)
 
 #### darkAroundWhenShow
 ``` java
