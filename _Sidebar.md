@@ -17,7 +17,7 @@
 * 抽象基类
   * [SmartDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/SmartDialog)
   * [NormalDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/NormalDialog)
-  * [MessageDialog]
+  * [MessageDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/MessageDialog)
   * [TitleBranchDialog]
   * [SimpleBranchDialog]
 
