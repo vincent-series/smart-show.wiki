@@ -5,3 +5,5 @@ SmartDialog并不是android.app.Dialog的子类,只是个包装器，内部持�
 * public boolean showInFragment(Fragment fragment)
 * public boolean dismiss()
 * public boolean isShowing()
+***
+#### showInActivity
