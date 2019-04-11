@@ -11,7 +11,32 @@ public abstract class MessageDialog<D extends SmartDialog> extends BranchDialog<
 * [`public D confirmBtn(CharSequence label)`]
 * [`public D confirmBtn(CharSequence label, DialogBtnClickListener clickListener)`]
 * [`public D confirmBtn(CharSequence label, int color)`]
-* [`public D confirmBtn(CharSequence label, int color,
- DialogBtnClickListener clickListener)`]
+* [`public D confirmBtn(CharSequence label, int color,DialogBtnClickListener clickListener)`]
 * [`public D confirmBtnTextStyle(int color, float textSizeSp, boolean bold)`]
 * [`public D secondsDelayConfirm(int seconds)`]
+#### title
+``` java
+    /**
+     * 设置title
+     * 
+     * @param title
+     * 
+     * @return 返回this
+     */
+    public D title(CharSequence title)
+```
+#### titleStyle
+``` java
+    /**
+     * 设置dialog title的风格
+     * 
+     * @param color 字体颜色
+     * 
+     * @param textSizeSp 字体大小
+     *                   
+     * @param bold 是否加粗
+     *             
+     * @return 返回this
+     */
+    public D titleStyle(int color, float textSizeSp, boolean bold)
+```
