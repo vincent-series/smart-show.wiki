@@ -4,16 +4,16 @@ public abstract class MessageDialog<D extends SmartDialog> extends BranchDialog<
 ```
 查看父类方法：[NormalDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/NormalDialog)，[SmartDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/SmartDialog)
 ### 方法列表
-* [`public D title(CharSequence title)`]
-* [`public D titleStyle(int color, float textSizeSp, boolean bold)`]
-* [`public D message(CharSequence msg)`]
-* [`public D messageStyle(int color, float textSizeSp, boolean bold)`]
-* [`public D confirmBtn(CharSequence label)`]
-* [`public D confirmBtn(CharSequence label, DialogBtnClickListener clickListener)`]
-* [`public D confirmBtn(CharSequence label, int color)`]
-* [`public D confirmBtn(CharSequence label, int color,DialogBtnClickListener clickListener)`]
-* [`public D confirmBtnTextStyle(int color, float textSizeSp, boolean bold)`]
-* [`public D secondsDelayConfirm(int seconds)`]
+* [`public D title(CharSequence title)`](#title)
+* [`public D titleStyle(int color, float textSizeSp, boolean bold)`](#titleStyle)
+* [`public D message(CharSequence msg)`](#message)
+* [`public D messageStyle(int color, float textSizeSp, boolean bold)`](#messageStyle)
+* [`public D confirmBtn(CharSequence label)`](#confirmBtn(CharSequence label))
+* [`public D confirmBtn(CharSequence label, DialogBtnClickListener clickListener)`](#confirmBtn(CharSequence label, DialogBtnClickListener clickListener))
+* [`public D confirmBtn(CharSequence label, int color)`](#confirmBtn(CharSequence label, int color))
+* [`public D confirmBtn(CharSequence label, int color,DialogBtnClickListener clickListener)`](#confirmBtn(CharSequence label, int color,DialogBtnClickListener clickListener))
+* [`public D confirmBtnTextStyle(int color, float textSizeSp, boolean bold)`](#confirmBtnTextStyle)
+* [`public D secondsDelayConfirm(int seconds)`](#secondsDelayConfirm)
 #### title
 ``` java
     /**
