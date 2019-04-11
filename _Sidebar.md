@@ -13,8 +13,8 @@
   * [NotificationDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/NotificationDialog)
   * [EnsureDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/EnsureDialog)
 
-* [自定义](https://github.com/the-pig-of-jungle/smart-show/wiki)
-
+* 自定义
+  * []
 * 抽象基类
   * [SmartDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/SmartDialog)
   * [NormalDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/NormalDialog)
