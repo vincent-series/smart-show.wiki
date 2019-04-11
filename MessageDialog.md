@@ -122,7 +122,7 @@ public abstract class MessageDialog<D extends SmartDialog> extends BranchDialog<
 #### confirmBtnTextStyle
 ``` java
     /**
-     * 设置确认按钮的风格
+     * 设置确认按钮的文本风格
      * 
      * @param color 字体颜色
      * 
