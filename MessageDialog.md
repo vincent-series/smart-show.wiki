@@ -40,3 +40,29 @@ public abstract class MessageDialog<D extends SmartDialog> extends BranchDialog<
      */
     public D titleStyle(int color, float textSizeSp, boolean bold)
 ```
+#### message
+``` java
+    /**
+     * 设置消息文本
+     * 
+     * @param msg
+     * 
+     * @return 返回this
+     */
+    public D message(CharSequence msg)
+```
+#### messageStyle
+``` java
+    /**
+     * 设置消息文本风格
+     *
+     * @param color 字体颜色
+     *
+     * @param textSizeSp 字体大小
+     *
+     * @param bold 是否加粗
+     *
+     * @return 返回this
+     */
+    public D messageStyle(int color, float textSizeSp, boolean bold)
+```
