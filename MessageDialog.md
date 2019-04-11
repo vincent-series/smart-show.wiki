@@ -8,10 +8,10 @@ public abstract class MessageDialog<D extends SmartDialog> extends BranchDialog<
 * [`public D titleStyle(int color, float textSizeSp, boolean bold)`](#titleStyle)
 * [`public D message(CharSequence msg)`](#message)
 * [`public D messageStyle(int color, float textSizeSp, boolean bold)`](#messageStyle)
-* [`public D confirmBtn(CharSequence label)`](#confirmBtn(CharSequence label))
-* [`public D confirmBtn(CharSequence label, DialogBtnClickListener clickListener)`](#confirmBtn(CharSequence label, DialogBtnClickListener clickListener))
-* [`public D confirmBtn(CharSequence label, int color)`](#confirmBtn(CharSequence label, int color))
-* [`public D confirmBtn(CharSequence label, int color,DialogBtnClickListener clickListener)`](#confirmBtn(CharSequence label, int color,DialogBtnClickListener clickListener))
+* [`public D confirmBtn(CharSequence label)`](#confirmBtn(label))
+* [`public D confirmBtn(CharSequence label, DialogBtnClickListener clickListener)`](#confirmBtn(label,clickListener))
+* [`public D confirmBtn(CharSequence label, int color)`](#confirmBtn(label,color))
+* [`public D confirmBtn(CharSequence label, int color,DialogBtnClickListener clickListener)`](#confirmBtn(label,color,clickListener))
 * [`public D confirmBtnTextStyle(int color, float textSizeSp, boolean bold)`](#confirmBtnTextStyle)
 * [`public D secondsDelayConfirm(int seconds)`](#secondsDelayConfirm)
 #### title
@@ -66,7 +66,7 @@ public abstract class MessageDialog<D extends SmartDialog> extends BranchDialog<
      */
     public D messageStyle(int color, float textSizeSp, boolean bold)
 ```
-#### confirmBtn(CharSequence label)
+#### confirmBtn(label)
 ``` java
     /**
      * 设置确认按钮的label
@@ -77,7 +77,7 @@ public abstract class MessageDialog<D extends SmartDialog> extends BranchDialog<
      */
     public D confirmBtn(CharSequence label)
 ```
-#### confirmBtn(CharSequence label, DialogBtnClickListener clickListener)
+#### confirmBtn(label,clickListener)
 ``` java
     /**
      * 设置确认按钮的label、点击事件
@@ -90,7 +90,7 @@ public abstract class MessageDialog<D extends SmartDialog> extends BranchDialog<
      */
     public D confirmBtn(CharSequence label, DialogBtnClickListener clickListener)
 ```
-#### confirmBtn(CharSequence label, int color)
+#### confirmBtn(label,color)
 ``` java
     /**
      * 设置确认按钮的label、字体颜色
@@ -103,7 +103,7 @@ public abstract class MessageDialog<D extends SmartDialog> extends BranchDialog<
      */
     public D confirmBtn(CharSequence label, int color)
 ```
-#### confirmBtn(CharSequence label, int color, DialogBtnClickListener clickListener)
+#### confirmBtn(label,color,clickListener)
 ``` java
     /**
      * 设置确认按钮的label、字体颜色、监听器
@@ -118,7 +118,7 @@ public abstract class MessageDialog<D extends SmartDialog> extends BranchDialog<
      */
     public D confirmBtn(CharSequence label, int color, DialogBtnClickListener listener)
 ```
-####
+#### confirmBtnTextStyle
 ``` java
     /**
      * 设置确认按钮的风格
