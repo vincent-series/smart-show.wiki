@@ -49,3 +49,46 @@ public class ExampleDialog extends NormalDialog<ExampleDialog>
      */
     public D cancelable(boolean b)
 ```
+#### cancelableOnTouchOutside
+``` java
+    /**
+     * 在cancelable为true的情况下，触碰dialog以外区域是否可以隐藏dialog
+     *
+     * @param b
+     * @return
+     */
+    public D cancelableOnTouchOutside(boolean b)
+```
+#### dialogShowListener
+``` java
+    /**
+     * 配置dialog 显示时的监听器
+     *
+     * @param showListener
+     * @return
+     */
+    public D dialogShowListener(DialogInterface.OnShowListener showListener)
+```
+#### dialogDismissListener
+``` java
+    /**
+     * 配置dialog隐藏时的监听器
+     *
+     * @param dismissListener
+     * @return
+     */
+    public D dialogDismissListener(DialogInterface.OnDismissListener dismissListener)
+```
+#### dialogCancelListener
+``` java
+    /**
+     * dialog cancel时的监听器，包括按back键、触碰dialog以外区域、
+     * 
+     * 调用cancel方法
+     * 
+     * @param cancelListener
+     * 
+     * @return
+     */
+    public D dialogCancelListener(DialogInterface.OnCancelListener cancelListener)
+```
