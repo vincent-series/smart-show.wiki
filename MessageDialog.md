@@ -116,7 +116,7 @@ public abstract class MessageDialog<D extends SmartDialog> extends BranchDialog<
      *                      
      * @return
      */
-    public D confirmBtn(CharSequence label, int color, DialogBtnClickListener clickListener)
+    public D confirmBtn(CharSequence label, int color, DialogBtnClickListener listener)
 ```
 ####
 ``` java
