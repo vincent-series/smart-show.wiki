@@ -6,9 +6,9 @@ public class EnsureDialog extends MessageDialog<EnsureDialog>
 ### 方法列表
 * [`public EnsureDialog cancelBtn(CharSequence label)`](#cancelBtn-label)
 * [`public EnsureDialog cancelBtn(CharSequence label, DialogBtnClickListener clickListener)`](#cancelBtn-label-clickListener)
-* [`public EnsureDialog cancelBtn(CharSequence label, int color)`]
-* [`public EnsureDialog cancelBtn(CharSequence label, int color, DialogBtnClickListener clickListener)`]
-* [`public EnsureDialog cancelBtnTextStyle(int color, float textSizeSp, boolean bold)`]
+* [`public EnsureDialog cancelBtn(CharSequence label, int color)`](#cancelBtn-label-color)
+* [`public EnsureDialog cancelBtn(CharSequence label, int color, DialogBtnClickListener clickListener)`](#cancelBtn-label-color-clickListener)
+* [`public EnsureDialog cancelBtnTextStyle(int color, float textSizeSp, boolean bold)`](#cancelBtnTextStyle)
 
 #### cancelBtn-label
 ``` java
