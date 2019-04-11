@@ -2,7 +2,7 @@ TitleBranchDialog简介继承了SmartDialog,实现了具有文本标题的Dialog
 ``` java
 public abstract class TitleBranchDialog<D extends SmartDialog> extends BranchDialog<D> 
 ```
-查看父类方法：[SmartDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/TitleBranchDialog)
+查看父类方法：[SmartDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/SmartDialog)
 ### 方法列表
 * [`public D title(CharSequence title)`](#title)
 * [`public D titleStyle(int color, float textSizeSp, boolean bold)`](#titleStyle)
