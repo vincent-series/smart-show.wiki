@@ -1,6 +1,7 @@
-NotificationDialog为消息类Dialog，只有确认按钮，通常用来消息通知。
-NotificationDialog继承了：
-* [MessageDialog]
-* [NormalDialog]
-* [SmartDialog]
-自身没有定义新的方法，可查看
+NotificationDialog继承了MessageDialog、NormalDialog、SmartDialog。
+表示消息通知Dialog，只有确定按钮。
+``` java
+public class NotificationDialog extends MessageDialog<NotificationDialog>
+```
+NotificationDialog自身没有定义新的方法。<br/>
+查看父类方法：[MessageDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/MessageDialog)，[NormalDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/NormalDialog)，[SmartDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/SmartDialog)
