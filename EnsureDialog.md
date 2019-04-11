@@ -60,5 +60,5 @@ public class EnsureDialog extends MessageDialog<EnsureDialog>
      * 
      * @return
      */
-    public EnsureDialog cancelBtn(CharSequence label, int color, DialogBtnClickListener clickListener)
-``
+    public EnsureDialog cancelBtn(CharSequence label, int color, DialogBtnClickListener listener)
+```
