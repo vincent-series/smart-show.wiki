@@ -1,5 +1,7 @@
-
-SmartDialog并不是android.app.Dialog的子类,只是个包装器，内部持有一个Dialog对象。
+SmartDialog并不是android.app.Dialog的子类,只是个包装器，内部持有一个Dialog对象，泛型参数NestedDialog表示其类型。
+``` java
+public abstract class SmartDialog<NestedDialog extends Dialog> 
+```
 
 ### 方法列表
 * [`public boolean showInActivity(Activity activity)`](#showInActivity)
