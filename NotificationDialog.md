@@ -4,4 +4,5 @@ NotificationDialog继承了MessageDialog、NormalDialog、SmartDialog。
 public class NotificationDialog extends MessageDialog<NotificationDialog>
 ```
 NotificationDialog自身没有定义新的方法。<br/>
+
 查看父类方法：[MessageDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/MessageDialog)，[NormalDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/NormalDialog)，[SmartDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/SmartDialog)
