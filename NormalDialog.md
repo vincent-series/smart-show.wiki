@@ -24,7 +24,7 @@ public class ExampleDialog extends NormalDialog<ExampleDialog>
      * dialog显示时背后环境是否变暗
      *
      * @param dim
-     * @return 返回this
+     * @return this
      */
     public D darkAroundWhenShow(boolean dim)
 ```
@@ -34,7 +34,7 @@ public class ExampleDialog extends NormalDialog<ExampleDialog>
      * 设置dialog窗口的背景
      *
      * @param bgRes drwable资源id
-     * @return 返回this
+     * @return this
      */
     public D windowBackground(@DrawableRes int bgRes)
 ```
@@ -46,7 +46,7 @@ public class ExampleDialog extends NormalDialog<ExampleDialog>
      * 则同时将cancelableOnTouchOutside置为false
      *
      * @param b
-     * @return
+     * @return this
      */
     public D cancelable(boolean b)
 ```
@@ -56,7 +56,7 @@ public class ExampleDialog extends NormalDialog<ExampleDialog>
      * 在cancelable为true的情况下，触碰dialog以外区域是否可以隐藏dialog
      *
      * @param b
-     * @return
+     * @return this
      */
     public D cancelableOnTouchOutside(boolean b)
 ```
@@ -66,7 +66,7 @@ public class ExampleDialog extends NormalDialog<ExampleDialog>
      * 配置dialog 显示时的监听器
      *
      * @param showListener
-     * @return
+     * @return this
      */
     public D dialogShowListener(DialogInterface.OnShowListener showListener)
 ```
@@ -76,7 +76,7 @@ public class ExampleDialog extends NormalDialog<ExampleDialog>
      * 配置dialog隐藏时的监听器
      *
      * @param dismissListener
-     * @return
+     * @return this
      */
     public D dialogDismissListener(DialogInterface.OnDismissListener dismissListener)
 ```
@@ -89,7 +89,7 @@ public class ExampleDialog extends NormalDialog<ExampleDialog>
      * 
      * @param cancelListener
      * 
-     * @return
+     * @return this
      */
     public D dialogCancelListener(DialogInterface.OnCancelListener cancelListener)
 ```
