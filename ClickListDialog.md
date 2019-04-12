@@ -41,7 +41,7 @@ public interface StringItem {
      * @param items 数组，元素可以是CharSequence、String
      *              
      *              或实现了StringItem接口的任意对象
-     * @return
+     * @return this
      */
     public ClickListDialog items(Object[] items) 
 ```
@@ -53,7 +53,7 @@ public interface StringItem {
      * @param itemCenter true 居中
      *                   false 居左
      * 
-     * @return
+     * @return this
      */
     public ClickListDialog itemCenter(boolean itemCenter)
 ```
