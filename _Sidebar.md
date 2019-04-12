@@ -12,6 +12,10 @@
 * 预定义的SmartDialog实现
   * [NotificationDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/NotificationDialog)
   * [EnsureDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/EnsureDialog)
+  * [InputTextDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/InputTextDialog)
+  * [ClickListDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/ClickListDialog)
+  * [ChooseListDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/ChooseListDialog)
+  * [LoadingDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/LoadingDialog)
 
 * 自定义
   * [Dialog 创建](https://github.com/the-pig-of-jungle/smart-show/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89Dialog%E7%9A%84%E5%88%9B%E5%BB%BA)
