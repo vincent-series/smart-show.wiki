@@ -4,12 +4,12 @@ public class LoadingDialog extends NormalDialog<LoadingDialog>
 ```
 查看父类方法：[NormalDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/NormalDialog)，[SmartDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/SmartDialog)。
 ### 方法列表
-* [`public LoadingDialog message(CharSequence msg)`]
-* [`public LoadingDialog message(@StringRes int msgRes)`]
-* [`public LoadingDialog withMsg(boolean with)`]
-* [`public LoadingDialog large()`]
-* [`public LoadingDialog middle()`]
-* [`public LoadingDialog small()`]
+* [`public LoadingDialog message(CharSequence msg)`](#message-msg)
+* [`public LoadingDialog message(@StringRes int msgRes)`](#message-msgRes)
+* [`public LoadingDialog withMsg(boolean with)`](#withMsg)
+* [`public LoadingDialog large()`](#large)
+* [`public LoadingDialog middle()`](#middle)
+* [`public LoadingDialog small()`](#small)
 
 #### message-msg
 ``` java
