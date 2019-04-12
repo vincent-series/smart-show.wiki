@@ -1,4 +1,4 @@
-NotificationDialog继承了MessageDialog、NormalDialog、SmartDialog。
+NotificationDialog继承链：MessageDialog、NormalDialog、SmartDialog。
 表示消息通知Dialog，只有确定按钮。
 ``` java
 public class NotificationDialog extends MessageDialog<NotificationDialog>
