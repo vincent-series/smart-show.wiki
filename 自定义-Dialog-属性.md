@@ -21,7 +21,7 @@ public class CustomPropertyDialog extends NormalDialog<CustomPropertyDialog> {
      * 
      * @return this
      */
-    CustomPropertyDialog icon(@DrawableRes int iconRes) {
+    public CustomPropertyDialog icon(@DrawableRes int iconRes) {
 
         //保存属性值
         
