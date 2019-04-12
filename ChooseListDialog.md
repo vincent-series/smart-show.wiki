@@ -130,6 +130,7 @@ public interface StringItem {
      * 多选模式时，选中标记是否使用方形标记，模式为圆形标记
      * 
      * @param useCube true 使用方形标记
+     *
      *                false 同单选一致，使用圆形标记
      * 
      * @return
