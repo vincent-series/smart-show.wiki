@@ -13,7 +13,7 @@ public abstract class TitleBranchDialog<D extends SmartDialog> extends BranchDia
      * 
      * @param title
      * 
-     * @return 返回this
+     * @return this
      */
     public D title(CharSequence title)
 ```
@@ -28,7 +28,7 @@ public abstract class TitleBranchDialog<D extends SmartDialog> extends BranchDia
      *                   
      * @param bold 是否加粗
      *             
-     * @return 返回this
+     * @return this
      */
     public D titleStyle(int color, float textSizeSp, boolean bold)
 ```
