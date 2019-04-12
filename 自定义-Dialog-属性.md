@@ -34,6 +34,9 @@ public class CustomPropertyDialog extends NormalDialog<CustomPropertyDialog> {
         return this;
     }
     
+    /**
+     * 定义应用属性值的方法，不公开
+     */
     protected void applyIcon() {
         
         //如果mNestedDialog为null，表示尚未创建所持dialog，什么都不做
@@ -47,6 +50,13 @@ public class CustomPropertyDialog extends NormalDialog<CustomPropertyDialog> {
         }
     }
 
+    /**
+     * 重写initView方法，需先调用父类方法
+     * 
+     * @param dialog
+     * 
+     * @param contentView
+     */
     @Override
     protected void initView(AppCompatDialog dialog, View contentView) {
         super.initView(dialog, contentView);
@@ -56,7 +66,11 @@ public class CustomPropertyDialog extends NormalDialog<CustomPropertyDialog> {
         mIconImgv = contentView.findViewById(R.id.icon_imgv);
     }
 
-
+    /**
+     * 重写applySetting方法，需先调用父类方法
+     *
+     * @param dialog
+     */
     @Override
     protected void applySetting(AppCompatDialog dialog) {
         super.applySetting(dialog);
@@ -105,6 +119,9 @@ public class CustomPropertyDialog<D extends SmartDialog> extends NormalDialog<D>
         return (D)this;
     }
     
+    /**
+     * 定义应用属性值的方法,不公开
+     */
     protected void applyIcon() {
         
         //如果mNestedDialog为null，表示尚未创建所持dialog，什么都不做
@@ -118,6 +135,13 @@ public class CustomPropertyDialog<D extends SmartDialog> extends NormalDialog<D>
         }
     }
 
+    /**
+     * 重写initView方法，需先调用父类方法
+     * 
+     * @param dialog
+     * 
+     * @param contentView
+     */
     @Override
     protected void initView(AppCompatDialog dialog, View contentView) {
         super.initView(dialog, contentView);
@@ -127,7 +151,11 @@ public class CustomPropertyDialog<D extends SmartDialog> extends NormalDialog<D>
         mIconImgv = contentView.findViewById(R.id.icon_imgv);
     }
 
-
+    /**
+     * 重写applySetting方法，需先调用父类方法
+     *
+     * @param dialog
+     */
     @Override
     protected void applySetting(AppCompatDialog dialog) {
         super.applySetting(dialog);
