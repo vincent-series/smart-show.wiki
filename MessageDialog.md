@@ -1,4 +1,4 @@
-MessageDialo间接继承了NormalDialog，SmartDialog，实现了具有标题和只有确定按钮的消息提示Dialog基类，并且支持确定按钮倒计时确认。
+MessageDialo继承链：NormalDialog，SmartDialog，实现了具有标题和只有确定按钮的消息提示Dialog基类，并且支持确定按钮倒计时确认。
 ``` java
 public abstract class MessageDialog<D extends SmartDialog> extends BranchDialog<D>
 ```
@@ -21,7 +21,7 @@ public abstract class MessageDialog<D extends SmartDialog> extends BranchDialog<
      * 
      * @param title
      * 
-     * @return 返回this
+     * @return this
      */
     public D title(CharSequence title)
 ```
@@ -36,7 +36,7 @@ public abstract class MessageDialog<D extends SmartDialog> extends BranchDialog<
      *                   
      * @param bold 是否加粗
      *             
-     * @return 返回this
+     * @return this
      */
     public D titleStyle(int color, float textSizeSp, boolean bold)
 ```
@@ -47,7 +47,7 @@ public abstract class MessageDialog<D extends SmartDialog> extends BranchDialog<
      * 
      * @param msg
      * 
-     * @return 返回this
+     * @return this
      */
     public D message(CharSequence msg)
 ```
@@ -62,7 +62,7 @@ public abstract class MessageDialog<D extends SmartDialog> extends BranchDialog<
      *
      * @param bold 是否加粗
      *
-     * @return 返回this
+     * @return this
      */
     public D messageStyle(int color, float textSizeSp, boolean bold)
 ```
@@ -74,7 +74,7 @@ public abstract class MessageDialog<D extends SmartDialog> extends BranchDialog<
      * 
      * @param label
      * 
-     * @return 返回this
+     * @return this
      */
     public D confirmBtn(CharSequence label)
 ```
@@ -87,7 +87,7 @@ public abstract class MessageDialog<D extends SmartDialog> extends BranchDialog<
      * 
      * @param clickListener 监听器
      *                      
-     * @return 返回this
+     * @return this
      */
     public D confirmBtn(CharSequence label, DialogBtnClickListener clickListener)
 ```
@@ -100,7 +100,7 @@ public abstract class MessageDialog<D extends SmartDialog> extends BranchDialog<
      * 
      * @param color 字体颜色
      *              
-     * @return 返回this
+     * @return this
      */
     public D confirmBtn(CharSequence label, int color)
 ```
@@ -115,7 +115,7 @@ public abstract class MessageDialog<D extends SmartDialog> extends BranchDialog<
      *              
      * @param clickListener 监听器
      *                      
-     * @return
+     * @return this
      */
     public D confirmBtn(CharSequence label, int color, DialogBtnClickListener listener)
 ```
@@ -130,7 +130,7 @@ public abstract class MessageDialog<D extends SmartDialog> extends BranchDialog<
      * 
      * @param bold 是否加粗
      * 
-     * @return 返回this
+     * @return this
      */
     public D confirmBtnTextStyle(int color, float textSizeSp, boolean bold)
 ```
@@ -141,7 +141,7 @@ public abstract class MessageDialog<D extends SmartDialog> extends BranchDialog<
      * 
      * @param seconds 倒计时秒数
      *                
-     * @return 返回this
+     * @return this
      */
     public D secondsDelayConfirm(int seconds)
 ```
