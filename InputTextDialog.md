@@ -1,4 +1,4 @@
-InputTextDialog继承了SimpleBranchDialog、TitleBranchDialog、NormalDialog，实现了文本输入对话框。
+InputTextDialog继承链：SimpleBranchDialog、TitleBranchDialog、NormalDialog，实现了文本输入对话框。
 ``` java
 public class InputTextDialog extends SimpleBranchDialog<InputTextDialog>
 ```
@@ -17,7 +17,7 @@ public class InputTextDialog extends SimpleBranchDialog<InputTextDialog>
      * 
      * @param hintMsg hint文本
      *                
-     * @return 返回 this
+     * @return this
      */
     public InputTextDialog hint(CharSequence hintMsg)
 ```
@@ -28,7 +28,7 @@ public class InputTextDialog extends SimpleBranchDialog<InputTextDialog>
      * 
      * @param num 可输入的最大长度，InputTextDialog.INPUT_NO_LIMIT表示不限长度
      * 
-     * @return 返回this
+     * @return this
      */
     public InputTextDialog inputAtMost(int num)
 ```
@@ -39,7 +39,7 @@ public class InputTextDialog extends SimpleBranchDialog<InputTextDialog>
      * 
      * @param color 
      * 
-     * @return 返回this
+     * @return this
      */
     public InputTextDialog inputCountMarkColor(@ColorInt int color)
 ```
@@ -50,7 +50,7 @@ public class InputTextDialog extends SimpleBranchDialog<InputTextDialog>
      * 
      * @param defaultText
      * 
-     * @return 返回this
+     * @return this
      */
     public InputTextDialog textOfDefaultFill(CharSequence defaultText)
 ```
@@ -62,7 +62,7 @@ public class InputTextDialog extends SimpleBranchDialog<InputTextDialog>
      * @param clear true 清空，若指定了默认文本，则用默认文本填充
      *
      *              false 不清空
-     * @return 返回this
+     * @return this
      */
     public InputTextDialog clearInputPerShow(boolean clear)
 ```
