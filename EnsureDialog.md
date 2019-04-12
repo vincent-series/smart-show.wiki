@@ -1,4 +1,4 @@
-EnsureDialog继承了MessageDialog、NormalDialog、SmartDialog。代表消息提示Dialog，具有确认和取消按钮。
+EnsureDialog继承链：MessageDialog、NormalDialog、SmartDialog。代表消息提示Dialog，具有确认和取消按钮。
 ``` java
 public class EnsureDialog extends MessageDialog<EnsureDialog>
 ```
@@ -17,7 +17,7 @@ public class EnsureDialog extends MessageDialog<EnsureDialog>
      * 
      * @param label
      * 
-     * @return 返回this
+     * @return this
      */
     public EnsureDialog cancelBtn(CharSequence label)
 ```
@@ -30,7 +30,7 @@ public class EnsureDialog extends MessageDialog<EnsureDialog>
      * 
      * @param clickListener 监听器
      * 
-     * @return 返回this
+     * @return this
      */
     public EnsureDialog cancelBtn(CharSequence label, DialogBtnClickListener listener)
 ```
@@ -43,7 +43,7 @@ public class EnsureDialog extends MessageDialog<EnsureDialog>
      * 
      * @param color 字体颜色
      *              
-     * @return 返回this
+     * @return this
      */
     public EnsureDialog cancelBtn(CharSequence label, int color)
 ```
@@ -58,7 +58,7 @@ public class EnsureDialog extends MessageDialog<EnsureDialog>
      *
      * @param clickListener 监听器
      *
-     * @return 返回this
+     * @return this
      */
     public EnsureDialog cancelBtn(CharSequence label, int color, DialogBtnClickListener clickListener) 
 ```
@@ -73,7 +73,7 @@ public class EnsureDialog extends MessageDialog<EnsureDialog>
      *                   
      * @param bold 是否加粗
      *             
-     * @return 返回this
+     * @return this
      */
     public EnsureDialog cancelBtnTextStyle(int color, float textSizeSp, boolean bold)
 ```
