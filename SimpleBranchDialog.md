@@ -131,7 +131,7 @@ public abstract class SimpleBranchDialog<D extends SmartDialog> extends TitleBra
      *
      * @return 返回this
      */
-    public D cancelBtn(CharSequence label, int color, DialogBtnClickListener clickListener) 
+    public D cancelBtn(CharSequence label, int color, DialogBtnClickListener listener) 
 ```
 #### cancelBtnTextStyle
 ``` java
