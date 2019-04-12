@@ -29,7 +29,7 @@ public class CustomPropertyDialog extends NormalDialog<CustomPropertyDialog> {
         
         //设置属性值
         
-        applyIcon();
+        applyIcon(mNestedDialog);
         
         return this;
     }
@@ -37,13 +37,9 @@ public class CustomPropertyDialog extends NormalDialog<CustomPropertyDialog> {
     /**
      * 定义应用属性值的方法，不公开
      */
-    protected void applyIcon() {
+    protected void applyIcon(AppCompatDialog dialog) {
         
-        //如果mNestedDialog为null，表示尚未创建所持dialog，什么都不做
-        
-        //不为null，则实时生效
-
-        if (mNestedDialog != null) {
+        if (dialog!= null) {
 
             mIconImgv.setImageResource(mIconRes);
 
@@ -77,7 +73,7 @@ public class CustomPropertyDialog extends NormalDialog<CustomPropertyDialog> {
 
         //在applySetting里调用一下属性生效的方法。
     
-        applyIcon();
+        applyIcon(dialog);
     }
 
     ...
@@ -114,7 +110,7 @@ public class CustomPropertyDialog<D extends SmartDialog> extends NormalDialog<D>
         
         //设置属性值
         
-        applyIcon();
+        applyIcon(dialog);
         
         return (D)this;
     }
@@ -122,13 +118,9 @@ public class CustomPropertyDialog<D extends SmartDialog> extends NormalDialog<D>
     /**
      * 定义应用属性值的方法,不公开
      */
-    protected void applyIcon() {
-        
-        //如果mNestedDialog为null，表示尚未创建所持dialog，什么都不做
-        
-        //不为null，则实时生效
+    protected void applyIcon(AppCompatDialog dialog) {
 
-        if (mNestedDialog != null) {
+        if (dialog!= null) {
 
             mIconImgv.setImageResource(mIconRes);
 
@@ -162,7 +154,7 @@ public class CustomPropertyDialog<D extends SmartDialog> extends NormalDialog<D>
 
         //在applySetting里调用一下属性生效的方法。
     
-        applyIcon();
+        applyIcon(dialog);
     }
 
     ...
