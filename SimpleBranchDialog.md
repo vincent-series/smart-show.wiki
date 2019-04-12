@@ -1,4 +1,4 @@
-SimpleBranchDialog继承了TitleBranchDialog、SmartDialog，实现了确定和取消按钮基类。
+SimpleBranchDialog继承链：TitleBranchDialog、SmartDialog，实现了确定和取消按钮基类。
 ``` java
 public abstract class SimpleBranchDialog<D extends SmartDialog> extends TitleBranchDialog<D>
 ```
@@ -21,7 +21,7 @@ public abstract class SimpleBranchDialog<D extends SmartDialog> extends TitleBra
      * 
      * @param label
      * 
-     * @return 返回this
+     * @return this
      */
     public D confirmBtn(CharSequence label)
 ```
@@ -34,7 +34,7 @@ public abstract class SimpleBranchDialog<D extends SmartDialog> extends TitleBra
      * 
      * @param clickListener 监听器
      *                      
-     * @return 返回this
+     * @return this
      */
     public D confirmBtn(CharSequence label, DialogBtnClickListener clickListener)
 ```
@@ -47,7 +47,7 @@ public abstract class SimpleBranchDialog<D extends SmartDialog> extends TitleBra
      * 
      * @param color 字体颜色
      *              
-     * @return 返回this
+     * @return this
      */
     public D confirmBtn(CharSequence label, int color)
 ```
@@ -62,7 +62,7 @@ public abstract class SimpleBranchDialog<D extends SmartDialog> extends TitleBra
      *              
      * @param clickListener 监听器
      *                      
-     * @return
+     * @return this
      */
     public D confirmBtn(CharSequence label, int color, DialogBtnClickListener listener)
 ```
@@ -77,7 +77,7 @@ public abstract class SimpleBranchDialog<D extends SmartDialog> extends TitleBra
      * 
      * @param bold 是否加粗
      * 
-     * @return 返回this
+     * @return this
      */
     public D confirmBtnTextStyle(int color, float textSizeSp, boolean bold)
 ```
@@ -88,7 +88,7 @@ public abstract class SimpleBranchDialog<D extends SmartDialog> extends TitleBra
      * 
      * @param label
      * 
-     * @return 返回this
+     * @return this
      */
     public D cancelBtn(CharSequence label)
 ```
@@ -101,7 +101,7 @@ public abstract class SimpleBranchDialog<D extends SmartDialog> extends TitleBra
      * 
      * @param clickListener 监听器
      * 
-     * @return 返回this
+     * @return this
      */
     public D cancelBtn(CharSequence label, DialogBtnClickListener listener)
 ```
@@ -114,7 +114,7 @@ public abstract class SimpleBranchDialog<D extends SmartDialog> extends TitleBra
      * 
      * @param color 字体颜色
      *              
-     * @return 返回this
+     * @return this
      */
     public D cancelBtn(CharSequence label, int color)
 ```
@@ -129,7 +129,7 @@ public abstract class SimpleBranchDialog<D extends SmartDialog> extends TitleBra
      *
      * @param clickListener 监听器
      *
-     * @return 返回this
+     * @return this
      */
     public D cancelBtn(CharSequence label, int color, DialogBtnClickListener listener) 
 ```
@@ -144,7 +144,7 @@ public abstract class SimpleBranchDialog<D extends SmartDialog> extends TitleBra
      *                   
      * @param bold 是否加粗
      *             
-     * @return 返回this
+     * @return this
      */
     public D cancelBtnTextStyle(int color, float textSizeSp, boolean bold)
 ```
