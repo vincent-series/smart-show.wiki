@@ -1,3 +1,30 @@
+### 示例代码
+``` java
+    private ClickListDialog mClickListDialog;
+
+    private void onShowClickListDialog() {
+        if (mClickListDialog == null) {
+            mClickListDialog = new ClickListDialog()
+                  .itemCenter(true)
+                  .items(new String[]{
+                            "回复",
+                            "转发",
+                            "私信回复",
+                            "复制",
+                            "举报"
+                  })
+                  .itemClickListener(new ClickListDialog.OnItemClickListener() {
+                      @Override
+                      public void onItemClick(ClickListDialog dialog, int position, Object data) {
+                            dialog.dismiss();
+                            SmartToast.show(data.toString());
+                      }
+                  });
+        }
+
+        mClickListDialog.showInActivity(this);
+    }
+```
 ClickListDialog继承链：TitleBranchDialog、NormalDialog、SmartDialog。实现了列表dialog，并且可设置列表条目点击监听器。
 ``` java
 public class ClickListDialog extends TitleBranchDialog<ClickListDialog>
