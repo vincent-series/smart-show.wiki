@@ -1,3 +1,40 @@
+### 代码示例
+``` java
+    private ChooseListDialog mSingleChooseListDialog;
+
+    private void onShowSingleChooseDialog() {
+        if (mSingleChooseListDialog == null) {
+            mSingleChooseListDialog = new ChooseListDialog()
+                    .title("请选择语言")
+                    .defaultChoosePos(0)
+                    .checkMarkPos(Gravity.LEFT)
+                    .checkMarkColorRes(R.color.colorPrimaryDark)
+                    .useCubeMarkWhenMultipleChoice(true)
+                    .choiceMode(ChooseListDialog.CHOICE_MODE_SINGLE)
+                    .keepChosenPosByLast(true)
+                    .items(new String[]{
+                            "Java",
+                            "Kotlin",
+                            "C",
+                            "C++",
+                            "C#",
+                            "Html"
+                    })
+                    .confirmBtn("确定", new DialogBtnClickListener() {
+                        @Override
+                        public void onBtnClick(SmartDialog dialog, int which, Object data) {
+                            dialog.dismiss();
+                            ChooseResult chooseResult = (ChooseResult) data;
+                            String showMsg = "pos:" + Arrays.toString(chooseResult.getChoosePositions())
+                                    + "\n\n"
+                                    + "items:" + Arrays.toString(chooseResult.getChooseItems());
+                            SmartToast.show(showMsg);
+                        }
+                    });
+        }
+        mSingleChooseListDialog.showInActivity(this);
+    }
+```
 ChooseListDialog继承链：SimpleBranchDialog、NormalDialog、SmartDialog。实现了一个可单选、多选的列表dialog。
 ``` java
 public class ChooseListDialog extends SimpleBranchDialog<ChooseListDialog>
