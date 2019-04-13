@@ -9,7 +9,6 @@
                     .defaultChoosePos(0)
                     .checkMarkPos(Gravity.LEFT)
                     .checkMarkColorRes(R.color.colorPrimaryDark)
-                    .useCubeMarkWhenMultipleChoice(true)
                     .choiceMode(ChooseListDialog.CHOICE_MODE_SINGLE)
                     .keepChosenPosByLast(true)
                     .items(new String[]{
