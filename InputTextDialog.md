@@ -4,22 +4,22 @@
     private void onShowInputDialog() {
         if (mInputTextDialog == null) {
             mInputTextDialog = new InputTextDialog()
-                    .title("输入")
-                    .textOfDefaultFill("默认填充的文本")
-                    .hint("请输入建议")
-                    .inputAtMost(50)
-                    .clearInputPerShow(true)
-                    .confirmBtn("确定", new DialogBtnClickListener() {
-                        @Override
-                        public void onBtnClick(SmartDialog dialog, int which, Object data) {
-                            if (data.toString().length() > 50) {
-                                SmartToast.show("最多输入50个字");
-                            } else {
-                                dialog.dismiss();
-                                SmartToast.show("输入的内容为：" + data.toString());
-                            }
-                        }
-                    });
+                  .title("输入")
+                  .textOfDefaultFill("默认填充的文本")
+                  .hint("请输入建议")
+                  .inputAtMost(50)
+                  .clearInputPerShow(true)
+                  .confirmBtn("确定", new DialogBtnClickListener() {
+                      @Override
+                      public void onBtnClick(SmartDialog dialog, int which, Object data) {
+                          if (data.toString().length() > 50) {
+                              SmartToast.show("最多输入50个字");
+                          } else {
+                              dialog.dismiss();
+                              SmartToast.show("输入的内容为：" + data.toString());
+                          }
+                      }
+                  });
         }
         mInputTextDialog.showInActivity(this);
     }
