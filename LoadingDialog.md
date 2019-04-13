@@ -1,3 +1,17 @@
+### 代码示例
+``` java
+    private LoadingDialog mLargeLoadingDialog;
+
+    private void onShowLargeLoading() {
+        if (mLargeLoadingDialog == null) {
+            mLargeLoadingDialog = new LoadingDialog()
+                    .large()
+                    .withMsg(true)
+                    .message("正在加载");
+        }
+        mLargeLoadingDialog.showInActivity(this);
+    }
+```
 LoadingDialog继承链：NormalDialog，SmartDialog。
 ``` java
 public class LoadingDialog extends NormalDialog<LoadingDialog>
