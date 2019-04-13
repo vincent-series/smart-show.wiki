@@ -1,10 +1,10 @@
 ### 代码示例
 ``` java
-    private ChooseListDialog mSingleChooseListDialog;
+    private ChooseListDialog mChooseListDialog;
 
     private void onShowSingleChooseDialog() {
-        if (mSingleChooseListDialog == null) {
-            mSingleChooseListDialog = new ChooseListDialog()
+        if (mChooseListDialog == null) {
+            mChooseListDialog = new ChooseListDialog()
                     .title("请选择语言")
                     .defaultChoosePos(0)
                     .checkMarkPos(Gravity.LEFT)
@@ -31,7 +31,7 @@
                         }
                     });
         }
-        mSingleChooseListDialog.showInActivity(this);
+        mChooseListDialog.showInActivity(this);
     }
 ```
 ChooseListDialog继承链：SimpleBranchDialog、NormalDialog、SmartDialog。实现了一个可单选、多选的列表dialog。
