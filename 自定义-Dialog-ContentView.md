@@ -1,4 +1,4 @@
-继承NormalDialog，实现provideContentView方法、重写initView方法。<br/>
+如果只是想自定义内容布局，可以继承NormalDialog，实现provideContentView方法、重写initView方法。<br/>
 
 查看父类方法：[NormalDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/NormalDialog)
 
