@@ -8,8 +8,6 @@
 
             mEnsureDialog = new EnsureDialog()
 
-                    .title("提示")
-
                     .message("确定不再关注此人？")
 
                     .confirmBtn("确定", new DialogBtnClickListener() {
