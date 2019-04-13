@@ -1,3 +1,36 @@
+### 代码示例
+``` java
+    private EnsureDialog mEnsureDialog;
+
+    private void onShowEnsureDialog() {
+
+        if (mEnsureDialog == null) {
+
+            mEnsureDialog = new EnsureDialog()
+
+                    .title("提示")
+
+                    .message("确定不再关注此人？")
+
+                    .confirmBtn("确定", new DialogBtnClickListener() {
+
+                        @Override
+                        public void onBtnClick(SmartDialog dialog, int which, Object data) {
+
+                            dialog.dismiss();
+
+                            SmartToast.show("取消成功");
+
+                        }
+
+                    });
+
+        }
+
+        mEnsureDialog.showInActivity(this);
+
+    }
+```
 EnsureDialog继承链：MessageDialog、NormalDialog、SmartDialog。代表消息提示Dialog，具有确认和取消按钮。
 ``` java
 public class EnsureDialog extends MessageDialog<EnsureDialog>
