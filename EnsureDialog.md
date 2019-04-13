@@ -14,14 +14,14 @@
 
                     .confirmBtn("确定", new DialogBtnClickListener() {
 
-                        @Override
-                        public void onBtnClick(SmartDialog dialog, int which, Object data) {
+                      @Override
+                      public void onBtnClick(SmartDialog dialog, int which, Object data) {
 
-                            dialog.dismiss();
+                          dialog.dismiss();
 
-                            SmartToast.show("取消成功");
+                          SmartToast.show("取消成功");
 
-                        }
+                      }
 
                     });
 
