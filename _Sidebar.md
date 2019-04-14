@@ -4,8 +4,8 @@
 
 ## SmartToast
 
-* [3.0 Migration Guide](https://github.com/the-pig-of-jungle/smart-show/wiki)
-* [2.0 Migration Guide](https://github.com/the-pig-of-jungle/smart-show/wiki)
+* [定制化](https://github.com/the-pig-of-jungle/smart-show/wiki)
+* [plainToast](https://github.com/the-pig-of-jungle/smart-show/wiki)
 
 ## SmartDialog
 
@@ -32,8 +32,8 @@
 
 ## Smart Topbar
 
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [Change Log]
 
 ## Smart Snackbar
 
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [Change Log]
