@@ -1,4 +1,4 @@
-继承NormalDialog，重写provideDialogStyle方法。<br/>
+继承NormalDialog，重写provideDialogWidth方法。<br/>
 
 provideDialogWidth()的默认实现是屏幕宽度减去70dp，也就是距离两端各35dp,但最大不超过290dp,防止在平板等大设备上宽度过大。
 
