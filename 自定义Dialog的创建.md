@@ -42,7 +42,7 @@ public class ExampleDialog extends SmartDialog<AlertDialog> {
      * 
      * 不是必须重写的方法，默认实现为空，
      * 
-     * 该方法会在下一次显示Dialog前调用，进行重置操作，如清除出入框的内容
+     * 该方法会在下一次显示Dialog前调用，进行重置操作，如清除输入框的内容
      * 
      * @param dialog 内部持有的Dialog
      */
