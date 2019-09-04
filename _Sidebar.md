@@ -4,7 +4,7 @@
 
 ## SmartToast
 
-* normal toast
+* [normal toast](https://github.com/the-pig-of-jungle/smart-show/wiki/NormalToast)
   * show at bottom
   * show in center
   * [show at top](https://github.com/the-pig-of-jungle/smart-show/wiki/NormalToast#顶部显示)
