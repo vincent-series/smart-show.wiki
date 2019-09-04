@@ -1,5 +1,5 @@
 ### 在默认位置显示
-```java
+``` java
 SmartToast.show("我是朱志强");
       
 SmartToast.showLong("我是朱志强");
