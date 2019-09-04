@@ -17,7 +17,11 @@
   * complete
   * forbid
   * waiting
-
+* 自定义Toast
+  * 基于原生Toast改造
+  * 自定义View
+  * 自定义调用api
+* 其他api
 ## SmartDialog
 
 * 预定义的SmartDialog实现
