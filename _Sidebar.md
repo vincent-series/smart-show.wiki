@@ -7,7 +7,7 @@
 * normal toast
   * show at bottom
   * show in center
-  * show at top
+  * [show at top](https://github.com/the-pig-of-jungle/smart-show/wiki/NormalToast#顶部显示)
 * emotion toast
   * info
   * warning
