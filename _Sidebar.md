@@ -9,15 +9,15 @@
   * [show in center](https://github.com/the-pig-of-jungle/smart-show/wiki/NormalToast#%E4%B8%AD%E5%A4%AE%E6%98%BE%E7%A4%BA)
   * [show at top](https://github.com/the-pig-of-jungle/smart-show/wiki/NormalToast#%E9%A1%B6%E9%83%A8%E6%98%BE%E7%A4%BA)
   * [somewhere](https://github.com/the-pig-of-jungle/smart-show/wiki/NormalToast#%E4%BB%BB%E6%84%8F%E4%BD%8D%E7%BD%AE%E6%98%BE%E7%A4%BA)
-* emotion toast
-  * info
-  * warning
-  * success
-  * error
-  * fail
-  * complete
-  * forbid
-  * waiting
+* [emotion toast](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast)
+  * [info](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast#info)
+  * [warning](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast#warning)
+  * [success](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast#success)
+  * [error](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast#error)
+  * [fail](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast#fail)
+  * [complete](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast#complete)
+  * [forbid](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast#forbid)
+  * [waiting](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast#waiting)
 * 自定义Toast
   * 基于原生Toast改造
   * 自定义View
