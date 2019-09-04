@@ -4,8 +4,19 @@
 
 ## SmartToast
 
-* [定制化](https://github.com/the-pig-of-jungle/smart-show/wiki)
-* [plainToast](https://github.com/the-pig-of-jungle/smart-show/wiki)
+* normal toast
+  * show at bottom(default position)
+  * show in center
+  * show at top
+* emotion toast
+  * info
+  * warning
+  * success
+  * error
+  * fail
+  * complete
+  * forbid
+  * waiting
 
 ## SmartDialog
 
