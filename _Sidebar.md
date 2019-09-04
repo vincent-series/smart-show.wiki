@@ -5,7 +5,7 @@
 ## SmartToast
 
 * normal toast
-  * show at bottom(default position)
+  * show at bottom
   * show in center
   * show at top
 * emotion toast
