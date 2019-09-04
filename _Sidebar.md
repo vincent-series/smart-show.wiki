@@ -5,9 +5,10 @@
 ## SmartToast
 
 * [normal toast](https://github.com/the-pig-of-jungle/smart-show/wiki/NormalToast)
-  * show at bottom
-  * show in center
-  * [show at top](https://github.com/the-pig-of-jungle/smart-show/wiki/NormalToast#顶部显示)
+  * [show at bottom](https://github.com/the-pig-of-jungle/smart-show/wiki/NormalToast#%E9%BB%98%E8%AE%A4%E4%BD%8D%E7%BD%AE%E6%98%BE%E7%A4%BA)
+  * [show in center](https://github.com/the-pig-of-jungle/smart-show/wiki/NormalToast#%E4%B8%AD%E5%A4%AE%E6%98%BE%E7%A4%BA)
+  * [show at top](https://github.com/the-pig-of-jungle/smart-show/wiki/NormalToast#%E9%A1%B6%E9%83%A8%E6%98%BE%E7%A4%BA)
+  * [somewhere](https://github.com/the-pig-of-jungle/smart-show/wiki/NormalToast#%E4%BB%BB%E6%84%8F%E4%BD%8D%E7%BD%AE%E6%98%BE%E7%A4%BA)
 * emotion toast
   * info
   * warning
