@@ -55,7 +55,7 @@
   * 背景
   * 消息文本颜色、大小
   * 动作文本颜色、大小
-  * 进一步处理topbar的View
+  * 进一步处理
 ## Smart Snackbar
 
 * [Change Log]
