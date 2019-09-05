@@ -47,9 +47,15 @@
   * [SimpleBranchDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/SimpleBranchDialog)
 
 ## Smart Topbar
-
-* [Change Log]
-
+* normal topbar
+  * short tobbar
+  * long topbar
+  * indefinite topbar
+* 定制化
+  * 背景
+  * 消息文本颜色、大小
+  * 动作文本颜色、大小
+  * 进一步处理topbar的View
 ## Smart Snackbar
 
 * [Change Log]
