@@ -48,9 +48,9 @@
 
 ## Smart Topbar
 * normal topbar
-  * short tobbar
-  * long topbar
-  * indefinite topbar
+  * show msg
+  * msg with icon
+  * msg with action listener
 * 定制化
   * 背景
   * 消息文本颜色、大小
