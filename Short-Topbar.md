@@ -10,10 +10,11 @@ SmartTopbar.get(activityContext).show("one message","ok");
 
 //显示传入动作监听器，执行特定逻辑
 
-SmartTopbar.get(activityContext).show("one message", "see it", new View.OnClickListener() {
-    @Override
-    public void onClick(View v) {
-        // to message detail page
-    }
-});
+SmartTopbar.get(activityContext).show("one message", "see it",
+        new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                // do something
+            }
+        });
 ```
