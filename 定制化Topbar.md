@@ -42,7 +42,7 @@ SmartTopbar.setting()
         .processView(new IProcessBarCallback() {
             @Override
             public void processBarView(ViewGroup layout, TextView msgView, Button actionView) {
-
+                 //process
             }
         });
 ```
