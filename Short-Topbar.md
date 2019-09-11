@@ -19,7 +19,7 @@ SmartTopbar.get(activityContext).show(R.string.message,R.string.action_text);
 
 //显示传入动作监听器，执行特定逻辑
 
-SmartTopbar.get(this).show("one message", "see it", new View.OnClickListener() {
+SmartTopbar.get(activityContext).show("one message", "see it", new View.OnClickListener() {
     @Override
     public void onClick(View v) {
         //do something
@@ -28,7 +28,7 @@ SmartTopbar.get(this).show("one message", "see it", new View.OnClickListener() {
 
 //or
 
-SmartTopbar.get(this).show(R.string.message,R.string.action_text, new View.OnClickListener() {
+SmartTopbar.get(activityContext).show(R.string.message,R.string.action_text, new View.OnClickListener() {
     @Override
     public void onClick(View v) {
         //do something
