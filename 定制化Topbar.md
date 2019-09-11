@@ -32,6 +32,20 @@ SmartTopbar.setting()
         .actionColorRes(R.color.colorAccent)
         .actionSizeSp(14);
 ```
+### 进一步处理UI
+``` java
+//对布局进一步处理，callback中会传入布局的根View和显示消息文本的TextView以及动作文本的Button，
+                 
+//callback中的处理和以上配置方法的处理有冲突时，将覆盖掉以上的配置
+
+SmartTopbar.setting()
+        .processView(new IProcessBarCallback() {
+            @Override
+            public void processBarView(ViewGroup layout, TextView msgView, Button actionView) {
+
+            }
+        });
+```
 ### 设置离开当前activity时，是否立即隐藏正在显示的Topbar，默认false
 ``` java
 //例如,在Activity A上显示了一个Indefinite Topbar，启动Activity B，然后按返回键回到A，原先的Topkbar依然存在，设置为true后，在进入B之前就会消失
