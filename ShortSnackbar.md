@@ -8,7 +8,7 @@ SmartSnackbar.get(activityContext).show(R.string.message);
 ```
 ### 指定动作按钮，响应点击
 ``` java
-//不传入动作监听器，点击动作按钮时执行默认逻辑——Topbar消失
+//不传入动作监听器，点击动作按钮时执行默认逻辑——Snackbar消失
 
 SmartSnackbar.get(activityContext).show("one message","ok");
 
