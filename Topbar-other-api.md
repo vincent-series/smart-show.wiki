@@ -15,12 +15,12 @@ public class SnackbarActivity implements ITopbarShowCallback {
 
         @Override
         public void onShown(Topbar tb) {
-            
+            //do something when shown
         }
     
         @Override
         public void onDismissed(Topbar tb, int event) {
-    
+          //do something when dimissed
         }
         
        ...
