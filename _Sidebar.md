@@ -48,18 +48,21 @@
 
 ## Smart Topbar
 * normal topbar
-  * show msg
-  * msg with icon
-  * msg with action listener
-* 定制化
-  * 背景
-  * 消息文本颜色、大小
-  * 动作文本颜色、大小
+  * short topbar
+    * show message
+    * show message and aciton
+    * message with icon
+  * long topbar
+  * indefinite topbar
+* custom topbar
+  * background
+  * msg text color and size
+  * action text color and size
   * 进一步处理
 * other API
   * isShowing
   * dismiss
-  * 监听显示和隐藏
+  * callback when shown and dismissed
 
 ## Smart Snackbar
 
