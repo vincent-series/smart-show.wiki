@@ -56,6 +56,11 @@
   * 消息文本颜色、大小
   * 动作文本颜色、大小
   * 进一步处理
+* other API
+  * isShowing
+  * dismiss
+  * 监听显示和隐藏
+
 ## Smart Snackbar
 
 * [Change Log]
