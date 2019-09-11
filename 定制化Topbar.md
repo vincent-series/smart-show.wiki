@@ -1,0 +1,41 @@
+### 设置背景颜色
+``` java
+SmartTopbar.setting()
+        .backgroundColor(Color.BLUE);
+
+//or
+
+SmartTopbar.setting()
+        .backgroundColorRes(R.color.colorPrimary);
+```
+### 设置消息文本颜色及大小
+``` java
+SmartTopbar.setting()
+        .msgTextColor(Color.WHITE)
+        .msgTextSizeSp(14);
+
+//or
+
+SmartTopbar.setting()
+        .msgTextColorRes(R.color.white)
+        .msgTextSizeSp(14);
+```
+## 设置动作文本颜色及大小
+``` java
+SmartTopbar.setting()
+        .actionColor(Color.RED)
+        .actionSizeSp(14);
+
+//or
+
+SmartTopbar.setting()
+        .actionColorRes(R.color.colorAccent)
+        .actionSizeSp(14);
+``` java
+### 设置离开当前activity时，是否立即隐藏正在显示的Topbar，默认false
+``` java
+//例如,在Activity A上显示了一个Indefinite Topbar，启动Activity B，然后按返回键回到A，原先的Topkbar依然存在，设置为true后，在进入B之前就会消失
+
+SmartTopbar.setting()
+        .dismissOnLeave(true);
+```
