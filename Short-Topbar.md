@@ -35,3 +35,9 @@ SmartTopbar.get(this).show(R.string.message,R.string.action_text, new View.OnCli
     }
 });
 ```
+### 为消息文本指定icon
+``` java
+//调用showXXX方法前，先调用icon方法，如：
+
+SmartTopbar.get(activityContext)icon(R.drawable.my_icon).show("one message");
+```
