@@ -66,5 +66,20 @@
   * [callback when shown and dismissed](https://github.com/the-pig-of-jungle/smart-show/wiki/Topbar-other-api#%E7%9B%91%E5%90%AC%E6%98%BE%E7%A4%BA%E5%92%8C%E9%9A%90%E8%97%8F)
 
 ## Smart Snackbar
-
-* [Change Log]
+* normal snackbar
+  * [short snackbar]()
+    * [show message]()
+    * [show message and aciton]()
+    * [message with icon]()
+  * [long snackbar]()
+  * [indefinite snackbar]()
+* [custom snackbar]()
+  * [background]()
+  * [msg text color and size]()
+  * [action text color and size]()
+  * [进一步处理UI]()
+  * [离开页面时自动消失]()
+* [other API]()
+  * [isShowing]()
+  * [dismiss]()
+  * [callback when shown and dismissed]()
