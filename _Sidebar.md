@@ -1,4 +1,4 @@
-## Getting Started
+## 概览
 
 * [初始化](https://github.com/the-pig-of-jungle/smart-show/wiki)
 
