@@ -1,6 +1,6 @@
 ## Get Start
 
-* [初始化](https://github.com/the-pig-of-jungle/smart-show/wiki)
+* [初始化](https://github.com/the-pig-of-jungle/smart-show/wiki/initialize)
 
 ## SmartToast
 
