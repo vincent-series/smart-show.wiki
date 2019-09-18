@@ -47,7 +47,7 @@
   * [SimpleBranchDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/SimpleBranchDialog)
 
 ## Smart Topbar
-* normal topbar
+* [normal topbar](https://github.com/the-pig-of-jungle/smart-show/wiki/Short-Topbar)
   * [short topbar](https://github.com/the-pig-of-jungle/smart-show/wiki/Short-Topbar)
     * [show message](https://github.com/the-pig-of-jungle/smart-show/wiki/Short-Topbar#%E6%98%BE%E7%A4%BA%E4%B8%80%E6%9D%A1%E6%B6%88%E6%81%AF)
     * [show message and aciton](https://github.com/the-pig-of-jungle/smart-show/wiki/Short-Topbar#%E6%8C%87%E5%AE%9A%E5%8A%A8%E4%BD%9C%E6%8C%89%E9%92%AE%E5%93%8D%E5%BA%94%E7%82%B9%E5%87%BB)
@@ -66,7 +66,7 @@
   * [callback when shown and dismissed](https://github.com/the-pig-of-jungle/smart-show/wiki/Topbar-other-api#%E7%9B%91%E5%90%AC%E6%98%BE%E7%A4%BA%E5%92%8C%E9%9A%90%E8%97%8F)
 
 ## Smart Snackbar
-* normal snackbar
+* [normal snackbar](https://github.com/the-pig-of-jungle/smart-show/wiki/Short-Snackbar)
   * [short snackbar](https://github.com/the-pig-of-jungle/smart-show/wiki/Short-Snackbar)
     * [show message](https://github.com/the-pig-of-jungle/smart-show/wiki/Short-Snackbar#%E6%98%BE%E7%A4%BA%E4%B8%80%E6%9D%A1%E6%B6%88%E6%81%AF)
     * [show message and aciton](https://github.com/the-pig-of-jungle/smart-show/wiki/Short-Snackbar#%E6%8C%87%E5%AE%9A%E5%8A%A8%E4%BD%9C%E6%8C%89%E9%92%AE%E5%93%8D%E5%BA%94%E7%82%B9%E5%87%BB)
