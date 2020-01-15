@@ -90,3 +90,12 @@ SrcToastDecorator可在原生Toast的基础上进行改造。
                 .textBold(true)
                 .textColorRes(R.color.white);
 ```
+配置完毕，调用apply方法生成Toast
+```java
+        SrcToastDecorator.create()
+                .backgroundColorRes(R.color.colorPrimary)
+                .textSizeSp(14)
+                .textBold(true)
+                .textColor(Color.WHITE)
+                .apply();
+```
