@@ -14,15 +14,19 @@ public static final int CUSTOM_TOAST_TWO = 2;
                         Toast toast = null;
                         switch (toastTag) {
                             case CUSTOM_TOAST_ONE:
-                                View toastView = 
-                                LayoutInflater.from(applicationContext).inflate(R.layout.toast_layout,null);
-                                toast = new Toast(applicationContext);
-                                toast.setView(toastView);
+                                //如果只是想在原生Toast基础上修改背景及文字大小的话，可借助SrcToastDecorator工具类
+                                toast = SrcToastDecorator.create()
+                                        .backgroundColorRes(R.color.colorPrimary)
+                                        .textSizeSp(14)
+                                        .apply();
                                 break;
 
                             case CUSTOM_TOAST_TWO:
-                                //...
+                                //设置自定义View
+                                View toastView = LayoutInflater.from(applicationContext).inflate(R.layout.toast_layout,null);
+                                toast.setView(toastView);
                                 break;
+                        }
                         }
                         return toast;
                     }
