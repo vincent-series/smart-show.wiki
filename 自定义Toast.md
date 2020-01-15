@@ -14,7 +14,10 @@ public static final int CUSTOM_TOAST_TWO = 2;
                         Toast toast = null;
                         switch (toastTag) {
                             case CUSTOM_TOAST_ONE:
-                                //...
+                                View toastView = 
+                                LayoutInflater.from(applicationContext).inflate(R.layout.toast_layout,null);
+                                toast = new Toast(applicationContext);
+                                toast.setView(toastView);
                                 break;
 
                             case CUSTOM_TOAST_TWO:
@@ -51,4 +54,5 @@ public static final int CUSTOM_TOAST_TWO = 2;
         SmartToast.get(CUSTOM_TOAST_ONE).show("custom toast one");
 ```
 
+### 基于原生Toast改造
 
