@@ -7,31 +7,37 @@ public static final int CUSTOM_TOAST_TWO = 2;
 ```
 2. 配置ToastProvider。
 ``` java
-SmartToast.setting()
-        .toastProvide(new IToastProvider() {
-            @Override
-            public Toast createCustomToast(int toastTag, Context applicationContext) {
-                Toast toast = null;
-                switch (toastTag) {
-                    case CUSTOM_TOAST_ONE:
-                        //...
-                        break;
+        SmartToast.setting()
+                .toastProvide(new IToastProvider() {
+                    @Override
+                    public Toast createCustomToast(int toastTag, Context applicationContext) {
+                        Toast toast = null;
+                        switch (toastTag) {
+                            case CUSTOM_TOAST_ONE:
+                                //...
+                                break;
 
-                    case CUSTOM_TOAST_TWO:
-                        //...
-                        break;
-                }
-                return toast;
-            }
-
-            @Override
-            public int[] toastTags() {
-                return new int[]{
-                        CUSTOM_TOAST_ONE, CUSTOM_TOAST_TWO
-                };
-            }
-        });
+                            case CUSTOM_TOAST_TWO:
+                                //...
+                                break;
+                        }
+                        return toast;
+                    }
+                });
 ```
+3. 显示特定的Toast
+```java
+        SmartToast.get(CUSTOM_TOAST_ONE).show("自定义Toast");
+```
+默认情况下，不指定tag时，取用ToastTags.TOAST_TAG_SRC。
+```java
+        SmartToast.show("toast");
+```
+等价于：
+```java
+        SmartToast.get(ToastTags.TOAST_TAG_SRC).show("toast");
+```
+若想改变默认的tag，可如下配置：
 
 
 
