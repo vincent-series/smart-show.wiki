@@ -29,6 +29,7 @@ public static final int CUSTOM_TOAST_TWO = 2;
 ```java
         SmartToast.get(CUSTOM_TOAST_ONE).show("自定义Toast");
 ```
+### 修改默认的Toast
 默认情况下，不指定tag时，取用ToastTags.TOAST_TAG_SRC。
 ```java
         SmartToast.show("toast");
