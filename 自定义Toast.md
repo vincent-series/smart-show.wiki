@@ -71,3 +71,22 @@ SrcToastDecorator可在原生Toast的基础上进行改造。
         SrcToastDecorator.create()
                 .backgroundColorRes(R.color.colorPrimary);
 ```
+2. 设置背景图片
+```java
+        SrcToastDecorator.create()
+                .backgroundColorRes(R.drawable.toast_bg);
+```
+3. 修改文本大小、颜色及加粗
+```java
+        SrcToastDecorator.create()
+                .textSizeSp(14)
+                .textBold(true)
+                .textColor(Color.WHITE);
+        
+        //or
+
+        SrcToastDecorator.create()
+                .textSizeSp(14)
+                .textBold(true)
+                .textColorRes(R.color.white);
+```
