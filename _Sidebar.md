@@ -19,8 +19,6 @@
   * [forbid](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast#forbid)
   * [waiting](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast#waiting)
 * [自定义Toast](https://github.com/the-pig-of-jungle/smart-show/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89Toast)
-  * [基于原生Toast改造]()
-  * 自定义View
 * 其他api
 ## SmartDialog
 
