@@ -59,5 +59,15 @@ public static final int CUSTOM_TOAST_TWO = 2;
 ```
 
 ### 使用SrcToastDecorator工具类，修改原生Toast的背景及文本风格
+SrcToastDecorator可在原生Toast的基础上进行改造。
 
-
+1. 修改背景颜色
+```java
+        SrcToastDecorator.create()
+                .backgroundColor(Color.BLUE);
+        
+        //or
+        
+        SrcToastDecorator.create()
+                .backgroundColorRes(R.color.colorPrimary);
+```
