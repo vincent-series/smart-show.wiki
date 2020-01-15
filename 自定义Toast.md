@@ -58,5 +58,6 @@ public static final int CUSTOM_TOAST_TWO = 2;
         SmartToast.get(CUSTOM_TOAST_ONE).show("custom toast one");
 ```
 
-### 基于原生Toast改造
+### 使用SrcToastDecorator工具类，修改原生Toast的背景及文本风格
+
 
