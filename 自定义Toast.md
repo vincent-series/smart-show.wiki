@@ -38,6 +38,16 @@ public static final int CUSTOM_TOAST_TWO = 2;
         SmartToast.get(ToastTags.TOAST_TAG_SRC).show("toast");
 ```
 若想改变默认的tag，可如下配置：
-
+```java
+        SmartToast.setting().defaultToastTag(CUSTOM_TOAST_ONE);
+```
+那么
+```java
+        SmartToast.show("custom toast one");
+```
+等价于：
+```java
+        SmartToast.get(CUSTOM_TOAST_ONE).show("custom toast one");
+```
 
 
