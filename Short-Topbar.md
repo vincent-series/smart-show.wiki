@@ -39,5 +39,5 @@ SmartTopbar.get(activityContext).show(R.string.message,R.string.action_text, new
 ``` java
 //调用showXXX方法前，先调用icon方法，如：
 
-SmartTopbar.get(activityContext)icon(R.drawable.my_icon).show("one message");
+SmartTopbar.get(activityContext).icon(R.drawable.my_icon).show("one message");
 ```
