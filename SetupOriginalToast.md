@@ -21,3 +21,17 @@ SmartToast.original()
         .apply()
         .show("设置icon及icon位置");
 ```
+### 设置文本颜色
+```java
+SmartToast.original()
+        .textColor(Color.RED)
+        .apply()
+        .show("设置文本颜色");
+
+或
+
+SmartToast.original()
+        .textColorRes(R.color.colorAccent)
+        .apply()
+        .show("设置文本颜色");
+```
