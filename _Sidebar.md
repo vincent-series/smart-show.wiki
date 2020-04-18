@@ -9,9 +9,9 @@
   * [somewhere](https://github.com/the-pig-of-jungle/smart-show/wiki/NormalToast#%E4%BB%BB%E6%84%8F%E4%BD%8D%E7%BD%AE%E6%98%BE%E7%A4%BA)
   * [set up](https://github.com/the-pig-of-jungle/smart-show/wiki/SetupOriginalToast)
     * [background color](https://github.com/the-pig-of-jungle/smart-show/wiki/SetupOriginalToast#设置背景颜色)
-    * [icon]
-    * [text color]
-    * [text size]
+    * [icon](https://github.com/the-pig-of-jungle/smart-show/wiki/SetupOriginalToast#设置icon及icon相对于文本的位置)
+    * [text color](https://github.com/the-pig-of-jungle/smart-show/wiki/SetupOriginalToast#设置文本颜色)
+    * [text size](https://github.com/the-pig-of-jungle/smart-show/wiki/SetupOriginalToast#设置文本大小)
     * [go for another page]
     * [force dismiss when leave]
 * [emotion toast](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast)
