@@ -43,7 +43,7 @@ SmartToast.original()
         .apply()
         .show("设置文本大小");
 ```
-### 设置离开页面时，强制隐藏正在显示的Toast
+### 设置离开页面时强制隐藏正在显示的Toast
 如果你的业务场景是离开当前界面，不要继续显示该业务场景下的消息提示，可设置该属性
 ```java
 SmartToast.original()
