@@ -1,16 +1,16 @@
 ## Get Start
 
-* [初始化](https://github.com/the-pig-of-jungle/smart-show/wiki/initialize)
+* [initialize](https://github.com/the-pig-of-jungle/smart-show/wiki/initialize)
 
 ## SmartToast
 
 * original toast
   * [show a toast](https://github.com/the-pig-of-jungle/smart-show/wiki/NormalToast#%E4%BB%BB%E6%84%8F%E4%BD%8D%E7%BD%AE%E6%98%BE%E7%A4%BA)
 * set up original toast
-  * [background color]
-  * [icon]
-  * [text color]
-  * [text size]
+  1. [background color]
+  2. [icon]
+  3. [text color]
+  4. [text size]
 * [emotion toast](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast)
   * [info](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast#info)
   * [warning](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast#warning)
