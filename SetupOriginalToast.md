@@ -43,3 +43,21 @@ SmartToast.original()
         .apply()
         .show("设置文本大小");
 ```
+### 设置离开页面时，强制隐藏正在显示的Toast
+```java
+SmartToast.original()
+        .forceDismissWhenLeave(true)
+        .apply()
+        .show("finish当前页面或启动新的页面时隐藏当前正在显示的Toast");
+
+```
+### 显示标识该Toast在页面跳转的场合下显示
+如果系统关闭了app的通知权限，SmartToast会使用Dialog承载Toast的View来显示。如果在某个业务场景，你需要弹出一个Toast，并同时跳转到新的页面，如finish当前页面或者start新的页面，那么Toast会因为Activity的销毁而不展示。通过显示通知SmartToast该调用场景可解决该问题。
+```java
+SmartToast.original()
+        .goForAnotherPage()
+        .apply()
+        .show("密码修改成功！");
+//finish 当前页面
+finish();
+``
