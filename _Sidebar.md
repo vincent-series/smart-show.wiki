@@ -12,7 +12,7 @@
     * [icon](https://github.com/the-pig-of-jungle/smart-show/wiki/SetupOriginalToast#设置icon及icon相对于文本的位置)
     * [text color](https://github.com/the-pig-of-jungle/smart-show/wiki/SetupOriginalToast#设置文本颜色)
     * [text size](https://github.com/the-pig-of-jungle/smart-show/wiki/SetupOriginalToast#设置文本大小)
-    * [go for another page](https://github.com/the-pig-of-jungle/smart-show/wiki/SetupOriginalToast#设置离开页面时，强制隐藏正在显示的Toast)
+    * [go for another page](https://github.com/the-pig-of-jungle/smart-show/wiki/SetupOriginalToast#设置离开页面时强制隐藏正在显示的Toast)
     * [force dismiss when leave](https://github.com/the-pig-of-jungle/smart-show/wiki/SetupOriginalToast#显示标识该Toast在页面跳转的场合下显示)
 * [emotion toast](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast)
   * [info](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast#info)
