@@ -1,3 +1,4 @@
+使用系统默认样式的Toast，SmartToast称之为OriginalToast。
 ### 默认位置显示
 ```java
 SmartToast.show("我是朱志强");
