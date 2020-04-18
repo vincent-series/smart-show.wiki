@@ -1,6 +1,23 @@
 ### 设置背景颜色
 ```java
-SmartToast.original().backgroundColor(Color.BLUE);
+SmartToast.original()
+        .backgroundColor(Color.BLUE)
+        .apply()
+        .show("设置背景颜色");
+
 或
-SmartToast.original().backgroundColorRes(R.color.colorPrimary);
+
+SmartToast.original()
+        .backgroundColorRes(R.color.colorPrimary)
+        .apply()
+        .show("设置背景颜色");
+```
+### 设置icon及icon相对于文本的位置
+```java
+SmartToast.original()
+        .icon(R.drawable.my_toast_icon)
+         //icon默认位于文本左边
+        .iconPosition(IOriginalToast.ICON_POSITION_RIGHT)
+        .apply()
+        .show("设置icon及icon位置");
 ```
