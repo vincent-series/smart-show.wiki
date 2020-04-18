@@ -1,3 +1,4 @@
+调用`SmartToast.original()`方法对系统默认Toast的样式进行更改，修改完毕调用apply提交更改。
 ### 设置背景颜色
 ```java
 SmartToast.original()
@@ -34,4 +35,11 @@ SmartToast.original()
         .textColorRes(R.color.colorAccent)
         .apply()
         .show("设置文本颜色");
+```
+### 设置文本大小
+```java
+SmartToast.original()
+        .textSizeSp(14)
+        .apply()
+        .show("设置文本大小");
 ```
