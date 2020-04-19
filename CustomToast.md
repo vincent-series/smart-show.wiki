@@ -12,6 +12,28 @@ SmartToast.toastUI(toastUI)
         .apply()
         .show("自定义toast");
 ```
+### 添加构建参数
+如果Toast的UI构建除了文本之外，还有其他参数也需要动态传入，可以通过addArg方法添加，在createUI里通过UIArguments取回。
+例如，动态传入一个icon。
+```java
+ToastUI toastUI = new ToastUI() {
+    @Override
+    protected View createUI(CharSequence msg, UIArguments uiArguments) {
+        //取出参数值并设置
+        Object argValue = uiArguments.getArg(UIArguments.ARGUMENT_ICON);
+        View toastView = Utils.inflate(R.layout.my_custom_toast);
+        ImageView imageView = toastView.findViewById(R.id.icon);
+        imageView.setImageResource((int) argValue);
+        return toastView;
+    }
+};
+
+SmartToast.toastUI(toastUI)
+         //参数名任意设置，取回时保持一致即可，UIArguments中预定义了一些参数名
+        .addArg(UIArguments.ARGUMENT_ICON, R.drawable.toast_icon)
+        .apply()
+        .show("自定义toast");
+```
 ### 设置离开页面时强制隐藏正在显示的Toast
 如果你的业务场景是离开当前界面，不要继续显示该业务场景下的消息提示，可设置该属性
 ```java
