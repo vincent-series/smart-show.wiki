@@ -33,7 +33,10 @@
   * [add create arguments](https://github.com/the-pig-of-jungle/smart-show/wiki/CustomToast#添加构建参数)
   * [go for another page](https://github.com/the-pig-of-jungle/smart-show/wiki/SetupCustomToast#设置离开页面时强制隐藏正在显示的Toast)
   * [force dismiss when leave](https://github.com/the-pig-of-jungle/smart-show/wiki/CustomToast#显示标识该Toast在页面跳转的场合下显示)
-* 其他api
+* [其他api](https://github.com/the-pig-of-jungle/smart-show/wiki/SmartToastOtherApi)
+  * [isShowing](https://github.com/the-pig-of-jungle/smart-show/wiki/SmartToastOtherApi#当前是否有Toast在显示
+)
+  * [dismiss](https://github.com/the-pig-of-jungle/smart-show/wiki/SmartToastOtherApi#隐藏当前显示的Toast)
 ## SmartDialog
 
 * 预定义的SmartDialog实现
