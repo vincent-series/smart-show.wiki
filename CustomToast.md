@@ -29,7 +29,7 @@ ToastUI toastUI = new ToastUI() {
 };
 
 SmartToast.toastUI(toastUI)
-         //参数名任意设置，取回时保持一致即可，UIArguments中预定义了一些参数名
+         //添加参数，参数名任意设置，取回时保持一致即可，UIArguments中预定义了一些参数名
         .addArg(UIArguments.ARGUMENT_ICON, R.drawable.toast_icon)
         .apply()
         .show("自定义toast");
