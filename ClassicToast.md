@@ -1,40 +1,28 @@
 Classic Toast是经典风格的Toast。
 ### 默认位置显示
-传递CharSequence对象
 ```java
-SmartToast.show("默认位置");
+//short toast
+SmartToast.show("默认位置"); or SmartToast.show(R.string.bottom_msg);
       
-SmartToast.showLong("默认位置");
-```
-传递字符串资源
-```java
-SmartToast.show(R.string.default_position);
-      
-SmartToast.showLong(R.string.default_position);
+SmartToast.showLong("默认位置"); or SmartToast.showLong(R.string.bottom_msg);
 ```
 ### 顶部显示
+CharSequence对象作为参数
 ```java
-//在屏幕顶部显示，水平居中，距离顶部距离与在默认位置显示时，距离底部的距离一致
-
-SmartToast.showAtTop("顶部显示");
+SmartToast.showAtTop("顶部显示"); or SmartToast.showAtTop(R.string.top_msg);
         
-SmartToast.showLongAtTop("顶部显示");
+SmartToast.showLongAtTop("顶部显示"); or SmartToast.showLongAtTop(R.string.top_msg);
 ```
-
-
-### 中央显示
+### 居中显示
 ```java
-SmartToast.showInCenter("居中显示");
+SmartToast.showInCenter("居中显示"); or SmartToast.showInCenter(R.string.center_msg);
         
-SmartToast.showLongInCenter("居中显示");
+SmartToast.showLongInCenter("居中显示"); or SmartToast.showLongInCenter(R.string.center_msg);
 ```
-
-
 ### 任意位置显示
+x,y偏移量的单位为dp
 ```java
-//如，在左上角，x，y偏移量为10dp的位置显示
-
-SmartToast.showAtLocation("我是朱志强",Gravity.LEFT | Gravity.TOP,10,10);
+SmartToast.showAtLocation("我是朱志强",Gravity.LEFT | Gravity.TOP,10,10); or SmartToast.showAtLocation(R.string.some_msg,Gravity.LEFT | Gravity.TOP,10,10);
         
 SmartToast.showLongAtLocation("我是朱志强",Gravity.LEFT | Gravity.TOP,10,10);
 ```
