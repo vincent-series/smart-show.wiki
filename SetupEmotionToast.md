@@ -15,7 +15,7 @@ SmartToast.emotion()
         .apply()
         .info("设置背景颜色");
 ```
-### 设置自定义图标
+### 设置自定义图标及大小
 ```java
 SmartToast.emotion()
         .config()
