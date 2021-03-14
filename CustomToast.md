@@ -1,68 +1,92 @@
-通过调用SmartToast.toastUI方法创建自定义Toast。传入ToastUI对象，ToastUI负责提供Toast的创建逻辑。
-### 自定义View
+### 第一步
+新建一个类，并用@customToast注解标注，通过alias参数指定一个别名，别名用来唯一标识该Toast。
 ```java
-ToastUI toastUI = new ToastUI() {
-    @Override
-    protected View createUI(CharSequence msg, UIArguments uiArguments) {
-        return Utils.inflate(R.layout.my_custom_toast);
-    }
-};
+@CustomToast(alias = "sample")
+public class SampleToast {
 
-SmartToast.toastUI(toastUI)
-        .apply()
-        .show("自定义toast");
+}
 ```
-### 添加构建参数
-如果Toast的UI构建除了文本之外，还有其他参数也需要动态传入，可以通过addArg方法添加，在createUI里通过UIArguments取回。
-例如，动态传入一个icon。
+### 第二步，定义一个方法，方法名不限，用@ToastView注解标注
+@ToastView注解标注的方法用于返回自定义Toast所需的View。
+注意两点：①rootView存在复用机制
 ```java
-ToastUI toastUI = new ToastUI() {
-    @Override
-    protected View createUI(CharSequence msg, UIArguments uiArguments) {
-        //取出参数值并设置
-        Object argValue = uiArguments.getArg(UIArguments.ARGUMENT_ICON);
-        View toastView = Utils.inflate(R.layout.my_custom_toast);
-        ImageView imageView = toastView.findViewById(R.id.icon);
-        imageView.setImageResource((int) argValue);
-        return toastView;
-    }
-};
+@CustomToast(alias = "sample")
+public class SampleToast {
+    @ToastView
+    public View provideToastView(View rootView, LayoutInflater inflater, BaseToastConfig config) {
 
-SmartToast.toastUI(toastUI)
-         //添加参数，参数名任意设置，取回时保持一致即可，UIArguments中预定义了一些参数名
-        .addArg(UIArguments.ARGUMENT_ICON, R.drawable.toast_icon)
-        .apply()
-        .show("自定义toast");
+        //rootView为自定义Toast的View，由于复用机制，需要先判断其是否为null，为null的情况下，加载一个新的View
+
+        if (rootView == null) {
+            rootView = inflater.inflate(R.layout.sample_toast_layout, null);
+        }
+
+        //配置ToastView，如设置所显示的message，BaseToastConfig里可获取要显示的message
+
+        TextView msgView = rootView.findViewById(R.id.sample_toast_msg_view);
+
+        //设置msg
+
+        msgView.setText(config.mMsg);
+        
+        ...
+
+        //返回rootView
+        return rootView;
+    }
+}
+```java
+
+### 第三步（非必须），定义内部类Config，用于自定义构建ToastView时所需的参数
+@ToastView标记的方法，框架会将配置信息作为第三个参数传入，默认类型为BaseToastConfig，其包含信息如下：
+```java
+public class BaseToastConfig {
+    //要显示的message
+    public CharSequence mMsg = "";
+    public int mDuration = Toast.LENGTH_SHORT;
+    public int mGravity;
+    public int mXOffset;
+    public int mYOffset;
+    //退出当前页面时是否隐藏当前正在显示的Toast
+    public boolean mCancelOnActivityExit;
+}
 ```
-### 设置离开页面时强制隐藏正在显示的Toast
-如果你的业务场景是离开当前界面，不要继续显示该业务场景下的消息提示，可设置该属性
+上述参数，除了mMsg以外，框架会自动配置其值，你只需配置mMsg。如果你的自定义Toast需要配置如外的参数，
+可自定义Config内部类，继承BaseToastConfig，并用@ToastConfig标记
 ```java
-ToastUI toastUI = new ToastUI() {
-    @Override
-    protected View createUI(CharSequence msg, UIArguments uiArguments) {
-        return Utils.inflate(R.layout.my_custom_toast);
-    }
-};
+@CustomToast(alias = "sample")
+public class SampleToast {
 
-SmartToast.toastUI(toastUI)
-        .forceDismissWhenLeave(true)
-        .apply()
-        .show("finish当前页面或启动新的页面时隐藏当前正在显示的Toast");
-```
-### 显示标识该Toast在页面跳转的场合下显示
-如果系统关闭了app的通知权限，SmartToast会使用Dialog承载Toast的View来显示。如果在某个业务场景，你需要弹出一个Toast，并同时跳转到新的页面，如finish当前页面或者start新的页面，那么Toast会因为Activity的销毁而不展示。通过显示通知SmartToast该调用场景可解决该问题。
-```java
-ToastUI toastUI = new ToastUI() {
-    @Override
-    protected View createUI(CharSequence msg, UIArguments uiArguments) {
-        return Utils.inflate(R.layout.my_custom_toast);
+    @ToastConfig(withPrefix_m = true)
+    public static class Config {
+        //定义一个icon参数，int类型
+        @DrawableRes
+        public int mIcon;
     }
-};
 
-SmartToast.toastUI(toastUI)
-        .goForAnotherPage()
-        .apply()
-        .show("自定义密码修改成功！");
-//finish 当前页面
-finish();
+
+    @ToastView
+    public View provideToastView(View rootView, LayoutInflater inflater, BaseToastConfig config) {
+
+        //rootView为自定义Toast的View，由于复用机制，需要先判断其是否为null，为null的情况下，加载一个新的View
+
+        if (rootView == null) {
+            rootView = inflater.inflate(R.layout.sample_toast_layout, null);
+        }
+
+        //配置ToastView，如设置所显示的message，BaseToastConfig里可获取要显示的message
+
+        TextView msgView = rootView.findViewById(R.id.sample_toast_msg_view);
+
+        //设置msg
+
+        msgView.setText(config.mMsg);
+
+        ...
+
+        //返回rootView
+        return rootView;
+    }
+}
+
 ```
