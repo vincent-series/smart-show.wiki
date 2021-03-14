@@ -2,7 +2,7 @@
 * [initialise](https://github.com/the-pig-of-jungle/smart-show/wiki/initialize)
 ## SmartToast
 
-* classic toast
+* Classic Toast
   * [default style](https://github.com/zhiqiang-series/smart-show/wiki/ClassicToast)
     * [show at bottom](https://github.com/zhiqiang-series/smart-show/wiki/ClassicToast#%E5%BA%95%E9%83%A8%E6%98%BE%E7%A4%BA)
     * [show at top](https://github.com/zhiqiang-series/smart-show/wiki/ClassicToast#%E9%A1%B6%E9%83%A8%E6%98%BE%E7%A4%BA)
@@ -15,16 +15,17 @@
     * [msg color](https://github.com/zhiqiang-series/smart-show/wiki/SetupClassicToast#%E8%AE%BE%E7%BD%AE%E6%96%87%E6%9C%AC%E9%A2%9C%E8%89%B2)
     * [msg size、msg bold](https://github.com/zhiqiang-series/smart-show/wiki/SetupClassicToast#%E8%AE%BE%E7%BD%AE%E6%96%87%E6%9C%AC%E5%A4%A7%E5%B0%8F%E7%B2%97%E7%BB%86)
     * [force dismiss when leave](https://github.com/zhiqiang-series/smart-show/wiki/SetupClassicToast#%E8%AE%BE%E7%BD%AE%E7%A6%BB%E5%BC%80%E5%BD%93%E5%89%8D%E9%A1%B5%E9%9D%A2%E6%97%B6%E5%BC%BA%E5%88%B6%E9%9A%90%E8%97%8F%E6%AD%A3%E5%9C%A8%E6%98%BE%E7%A4%BA%E7%9A%84toast)
-* [emotion toast](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast)
-  * [info](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast#info)
-  * [warning](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast#warning)
-  * [success](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast#success)
-  * [error](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast#error)
-  * [fail](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast#fail)
-  * [complete](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast#complete)
-  * [forbid](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast#forbid)
-  * [waiting](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast#waiting)
-  * [set up](https://github.com/the-pig-of-jungle/smart-show/wiki/SetupEmotionToast)
+* Emotion Toast
+  * [default style]((https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast))
+    * [info](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast#info)
+    * [warning](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast#warning)
+    * [success](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast#success)
+    * [error](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast#error)
+    * [fail](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast#fail)
+    * [complete](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast#complete)
+    * [forbid](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast#forbid)
+    * [waiting](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast#waiting)
+  * [setup style](https://github.com/the-pig-of-jungle/smart-show/wiki/SetupEmotionToast)
     * [background color](https://github.com/the-pig-of-jungle/smart-show/wiki/SetupEmotionToast#设置背景颜色)
     * [icon](https://github.com/the-pig-of-jungle/smart-show/wiki/SetupEmotionToast#设置自定义图标)
     * [force dismiss when leave](https://github.com/the-pig-of-jungle/smart-show/wiki/SetupEmotionToast#设置离开页面时强制隐藏正在显示的Toast)
