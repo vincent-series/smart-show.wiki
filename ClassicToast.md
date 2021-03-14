@@ -1,9 +1,16 @@
 Classic Toast是经典风格的Toast。
 ### 默认位置显示
+传递CharSequence对象
 ```java
 SmartToast.show("默认位置");
       
 SmartToast.showLong("默认位置");
+```
+传递字符串资源
+```java
+SmartToast.show(R.string.default_position);
+      
+SmartToast.showLong(R.string.default_position);
 ```
 ### 顶部显示
 ```java
