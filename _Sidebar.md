@@ -16,7 +16,7 @@
     * [msg size、msg bold](https://github.com/zhiqiang-series/smart-show/wiki/SetupClassicToast#%E8%AE%BE%E7%BD%AE%E6%96%87%E6%9C%AC%E5%A4%A7%E5%B0%8F%E7%B2%97%E7%BB%86)
     * [force dismiss when leave](https://github.com/zhiqiang-series/smart-show/wiki/SetupClassicToast#%E8%AE%BE%E7%BD%AE%E7%A6%BB%E5%BC%80%E5%BD%93%E5%89%8D%E9%A1%B5%E9%9D%A2%E6%97%B6%E5%BC%BA%E5%88%B6%E9%9A%90%E8%97%8F%E6%AD%A3%E5%9C%A8%E6%98%BE%E7%A4%BA%E7%9A%84toast)
 * Emotion Toast
-  * [default style]((https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast))
+  * [default style](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast)
     * [info](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast#info)
     * [warning](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast#warning)
     * [success](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast#success)
@@ -34,7 +34,7 @@
   * [add create arguments](https://github.com/the-pig-of-jungle/smart-show/wiki/CustomToast#添加构建参数)
   * [force dismiss when leave](https://github.com/the-pig-of-jungle/smart-show/wiki/CustomToast#设置离开页面时强制隐藏正在显示的Toast)
   * [go for another page](https://github.com/the-pig-of-jungle/smart-show/wiki/CustomToast#显示标识该Toast在页面跳转的场合下显示)
-* [其他api](https://github.com/the-pig-of-jungle/smart-show/wiki/SmartToastOtherApi)
+* [other api](https://github.com/the-pig-of-jungle/smart-show/wiki/SmartToastOtherApi)
   * [isShowing](https://github.com/the-pig-of-jungle/smart-show/wiki/SmartToastOtherApi#当前是否有Toast在显示
 )
   * [dismiss](https://github.com/the-pig-of-jungle/smart-show/wiki/SmartToastOtherApi#隐藏当前显示的Toast)
