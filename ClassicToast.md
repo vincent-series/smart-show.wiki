@@ -17,22 +17,53 @@ SmartToast.showLong("bottom msg");
 SmartToast.showLong(R.string.bottom_msg);
 ```
 ### 顶部显示
-CharSequence对象作为参数
+short toast
 ```java
-SmartToast.showAtTop("顶部显示"); or SmartToast.showAtTop(R.string.top_msg);
-        
-SmartToast.showLongAtTop("顶部显示"); or SmartToast.showLongAtTop(R.string.top_msg);
+SmartToast.showAtTop("top msg"); 
+
+//or
+
+SmartToast.showAtTop(R.string.top_msg);
+```
+long toast
+```java
+SmartToast.showLongAtTop("top msg");
+
+//or
+
+SmartToast.showLongAtTop(R.string.top_msg);
 ```
 ### 居中显示
+short toast
 ```java
-SmartToast.showInCenter("居中显示"); or SmartToast.showInCenter(R.string.center_msg);
-        
-SmartToast.showLongInCenter("居中显示"); or SmartToast.showLongInCenter(R.string.center_msg);
+SmartToast.showInCenter("top msg");
+
+//or
+
+SmartToast.showInCenter(R.string.center_msg);
+```
+long toast
+```java
+SmartToast.showLongInCenter("top msg");
+
+//or
+
+SmartToast.showLongInCenter(R.string.center_msg);
 ```
 ### 任意位置显示
-x,y偏移量的单位为dp
+short toast, x,y偏移量的单位为dp
 ```java
-SmartToast.showAtLocation("我是朱志强",Gravity.LEFT | Gravity.TOP,10,10); or SmartToast.showAtLocation(R.string.some_msg,Gravity.LEFT | Gravity.TOP,10,10);
-        
-SmartToast.showLongAtLocation("我是朱志强",Gravity.LEFT | Gravity.TOP,10,10);
+SmartToast.showAtLocation("certain msg",Gravity.LEFT | Gravity.TOP,10,10);
+
+//or
+
+SmartToast.showAtLocation(R.string.certain_msg,Gravity.LEFT | Gravity.TOP,10,10);
+```
+long toast, x,y偏移量的单位为dp
+```java
+SmartToast.showLongAtLocation("certain msg",Gravity.LEFT | Gravity.TOP,10,10);
+
+//or
+
+SmartToast.showLongAtLocation(R.string.certain_msg,Gravity.LEFT | Gravity.TOP,10,10);
 ```
