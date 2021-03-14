@@ -3,10 +3,10 @@
 ## SmartToast
 
 * [classicl toast](https://github.com/the-pig-of-jungle/smart-show/wiki/ClassicToast)
-  * [show at bottom](https://github.com/the-pig-of-jungle/smart-show/wiki/OriginalToast#%E9%BB%98%E8%AE%A4%E4%BD%8D%E7%BD%AE%E6%98%BE%E7%A4%BA)
-  * [show in center](https://github.com/the-pig-of-jungle/smart-show/wiki/OriginalToast#%E4%B8%AD%E5%A4%AE%E6%98%BE%E7%A4%BA)
-  * [show at top](https://github.com/the-pig-of-jungle/smart-show/wiki/OriginalToast#%E9%A1%B6%E9%83%A8%E6%98%BE%E7%A4%BA)
-  * [somewhere](https://github.com/the-pig-of-jungle/smart-show/wiki/OriginalToast#%E4%BB%BB%E6%84%8F%E4%BD%8D%E7%BD%AE%E6%98%BE%E7%A4%BA)
+  * [show at bottom](https://github.com/zhiqiang-series/smart-show/wiki/ClassicToast#%E5%BA%95%E9%83%A8%E6%98%BE%E7%A4%BA)
+  * [show at top](https://github.com/zhiqiang-series/smart-show/wiki/ClassicToast#%E9%A1%B6%E9%83%A8%E6%98%BE%E7%A4%BA)
+  * [show in center](https://github.com/zhiqiang-series/smart-show/wiki/ClassicToast#%E5%B1%85%E4%B8%AD%E6%98%BE%E7%A4%BA)
+  * [somewhere](https://github.com/zhiqiang-series/smart-show/wiki/ClassicToast#%E4%BB%BB%E6%84%8F%E4%BD%8D%E7%BD%AE%E6%98%BE%E7%A4%BA)
   * [set up](https://github.com/zhiqiang-series/smart-show/wiki/SetupClassicToast)
     * [background](https://github.com/zhiqiang-series/smart-show/wiki/SetupClassicToast#%E8%AE%BE%E7%BD%AE%E8%83%8C%E6%99%AF)
     * [background color](https://github.com/zhiqiang-series/smart-show/wiki/SetupClassicToast#%E8%AE%BE%E7%BD%AE%E8%83%8C%E6%99%AF%E9%A2%9C%E8%89%B2)
