@@ -1,5 +1,5 @@
-### 第一步
-新建一个类，并用@CustomToast标注，通过alias参数指定一个别名，用来唯一标识该Toast。
+### 第一步,新建一个类，并用@CustomToast标注，
+通过alias参数指定一个别名，用来唯一标识该Toast。
 ```java
 @CustomToast(alias = "sample")
 public class SampleToast {
@@ -8,14 +8,16 @@ public class SampleToast {
 ```
 ### 第二步，定义一个方法，方法名不限，用@ToastView标注
 @ToastView标注的方法用于返回自定义Toast所需的View。<br/>
-注意两点：①rootView存在复用机制
+注意两点：①rootView存在复用机制，为null则重新创建，否则复用之。
+         ②该方法参数个数和类型固定，即（View，LayoutInflater，BaseToastConfig）
 ```java
 @CustomToast(alias = "sample")
 public class SampleToast {
+
     @ToastView
     public View provideToastView(View rootView, LayoutInflater inflater, BaseToastConfig config) {
 
-        //rootView为自定义Toast的View，由于复用机制，需要先判断其是否为null，为null的情况下，加载一个新的View
+        //rootView为自定义Toast的View，由于复用机制，只有为null的情况下，才需要重新创建一个新的View
 
         if (rootView == null) {
             rootView = inflater.inflate(R.layout.sample_toast_layout, null);
