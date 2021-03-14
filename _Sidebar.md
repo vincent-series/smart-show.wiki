@@ -10,7 +10,7 @@
   * [set up](https://github.com/zhiqiang-series/smart-show/wiki/SetupClassicToast)
     * [background](https://github.com/zhiqiang-series/smart-show/wiki/SetupClassicToast#%E8%AE%BE%E7%BD%AE%E8%83%8C%E6%99%AF)
     * [background color](https://github.com/zhiqiang-series/smart-show/wiki/SetupClassicToast#%E8%AE%BE%E7%BD%AE%E8%83%8C%E6%99%AF%E9%A2%9C%E8%89%B2)
-    * [icon、icon size、icon position、icon padding](https://github.com/zhiqiang-series/smart-show/wiki/SetupClassicToast#%E8%AE%BE%E7%BD%AEicon%E5%8F%8Aicon%E4%BD%8D%E7%BD%AE%E5%A4%A7%E5%B0%8F%E9%97%B4%E8%B7%9D)
+    * [icon、icon size、icon position、icon padding](https://github.com/zhiqiang-series/smart-show/wiki/SetupClassicToast#%E8%AE%BE%E7%BD%AEicon%E5%8F%8A%E5%85%B6%E4%BD%8D%E7%BD%AE%E5%A4%A7%E5%B0%8F%E9%97%B4%E8%B7%9D)
     * [msg color](https://github.com/zhiqiang-series/smart-show/wiki/SetupClassicToast#%E8%AE%BE%E7%BD%AE%E6%96%87%E6%9C%AC%E9%A2%9C%E8%89%B2)
     * [msg size、msg bold](https://github.com/zhiqiang-series/smart-show/wiki/SetupClassicToast#%E8%AE%BE%E7%BD%AE%E6%96%87%E6%9C%AC%E5%A4%A7%E5%B0%8F%E7%B2%97%E7%BB%86)
     * [force dismiss when leave](https://github.com/zhiqiang-series/smart-show/wiki/SetupClassicToast#%E8%AE%BE%E7%BD%AE%E7%A6%BB%E5%BC%80%E5%BD%93%E5%89%8D%E9%A1%B5%E9%9D%A2%E6%97%B6%E5%BC%BA%E5%88%B6%E9%9A%90%E8%97%8F%E6%AD%A3%E5%9C%A8%E6%98%BE%E7%A4%BA%E7%9A%84toast)
