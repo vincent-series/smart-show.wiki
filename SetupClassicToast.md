@@ -23,7 +23,7 @@ SmartToast.classic()
         .apply()
         .show("设置背景颜色");
 ```
-### 设置icon及icon位置、大小
+### 设置icon及icon位置、大小、padding
 ```java
 SmartToast.classic()
         .config()
@@ -33,6 +33,8 @@ SmartToast.classic()
         .iconSizeDp(30)
         //设置icon位置，默认为文本左边，可设置为文本右边
         .iconPosition(ClassicToast.Config.ICON_POSITION_RIGHT)
+        //icon与文本的间距，默认10dp
+        .iconPaddingDp(12)
         .apply()
         .show("设置toast图标");
 ```
