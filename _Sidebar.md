@@ -2,7 +2,7 @@
 * [initialise](https://github.com/the-pig-of-jungle/smart-show/wiki/initialize)
 ## SmartToast
 
-* [classicl toast](https://github.com/the-pig-of-jungle/smart-show/wiki/ClassicToast)
+* [classicl toast]
   * [show at bottom](https://github.com/zhiqiang-series/smart-show/wiki/ClassicToast#%E5%BA%95%E9%83%A8%E6%98%BE%E7%A4%BA)
   * [show at top](https://github.com/zhiqiang-series/smart-show/wiki/ClassicToast#%E9%A1%B6%E9%83%A8%E6%98%BE%E7%A4%BA)
   * [show in center](https://github.com/zhiqiang-series/smart-show/wiki/ClassicToast#%E5%B1%85%E4%B8%AD%E6%98%BE%E7%A4%BA)
