@@ -42,46 +42,60 @@ public class SampleToast {
 @ToastView标记的方法，框架会将配置信息作为第三个参数传入，默认类型为BaseToastConfig，其包含信息如下：
 ```java
 public class BaseToastConfig {
+
     //要显示的message
+
     public CharSequence mMsg = "";
     public int mDuration = Toast.LENGTH_SHORT;
     public int mGravity;
     public int mXOffset;
     public int mYOffset;
+
     //退出当前页面时是否隐藏当前正在显示的Toast
+
     public boolean mCancelOnActivityExit;
 }
 ```
 上述参数，除了mMsg以外，框架会自动配置其值，你只需配置mMsg。如果你的自定义Toast需要配置如外的参数，
-可自定义Config内部类，继承BaseToastConfig，并用@ToastConfig标记
+可自定义Config内部类，继承BaseToastConfig，并用@ToastConfig标记。
+<br/>注意三点：
+<br/>①只需要定义Field即可，无需定义setter或getter方法，框架会自动生成代理类供调用方使用
+<br/>②框架只会为public且非static的Field生成代理配置方法
+<br/>③当定义了自己的Config类，那么@ToastView标记的方法的第三个参数需与此保持一致
 ```java
 @CustomToast(alias = "sample")
 public class SampleToast {
 
     @ToastConfig(withPrefix_m = true)
-    public static class Config {
-        //定义一个icon参数，int类型
+    public static class Config extends BaseToastConfig {
         @DrawableRes
         public int mIcon;
     }
 
 
     @ToastView
-    public View provideToastView(View rootView, LayoutInflater inflater, BaseToastConfig config) {
+    public static View provideToastView(View rootView, LayoutInflater inflater, Config config) {
 
         //rootView为自定义Toast的View，由于复用机制，需要先判断其是否为null，为null的情况下，加载一个新的View
 
         if (rootView == null) {
             rootView = inflater.inflate(R.layout.sample_toast_layout, null);
         }
-
-        //配置ToastView，如设置所显示的message，BaseToastConfig里可获取要显示的message
+        
 
         TextView msgView = rootView.findViewById(R.id.sample_toast_msg_view);
 
         //设置msg
 
         msgView.setText(config.mMsg);
+        
+        //设置icon
+
+        ImageView iconView = rootView.findViewById(R.id.sample_toast_icon_view);
+        
+        //设置icon
+        
+        iconView.setImageResource(config.mIcon);
 
         ...
 
@@ -89,5 +103,7 @@ public class SampleToast {
         return rootView;
     }
 }
-
 ```
+若上面的注意事项存在错误，编译时框架会报错，并给出改正方法，无需过于担心。
+### 第四步，点击Android Studio绿色锤子，编译一下，框架会帮你生成必要的代码。
+编译过后，通过
