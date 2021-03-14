@@ -1,5 +1,5 @@
 调用`SmartToast.classic().config()`方法配置ClassicToast的风格，修改完毕调用apply提交更改。
-### 设置背景drawable
+### 设置背景
 ```java
 SmartToast.classic()
         .config()
