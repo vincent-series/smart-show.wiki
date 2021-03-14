@@ -1,25 +1,25 @@
-使用系统默认样式的Toast，SmartToast称之为OriginalToast。
+Classic Toast是经典风格的Toast。
 ### 默认位置显示
 ```java
-SmartToast.show("我是朱志强");
+SmartToast.show("默认位置");
       
-SmartToast.showLong("我是朱志强");
+SmartToast.showLong("默认位置");
 ```
 ### 顶部显示
 ```java
 //在屏幕顶部显示，水平居中，距离顶部距离与在默认位置显示时，距离底部的距离一致
 
-SmartToast.showAtTop("我是朱志强");
+SmartToast.showAtTop("顶部显示");
         
-SmartToast.showLongAtTop("我是朱志强");
+SmartToast.showLongAtTop("顶部显示");
 ```
 
 
 ### 中央显示
 ```java
-SmartToast.showInCenter("我是朱志强");
+SmartToast.showInCenter("居中显示");
         
-SmartToast.showLongInCenter("我是朱志强");
+SmartToast.showLongInCenter("居中显示");
 ```
 
 
