@@ -26,7 +26,7 @@
     * [forbid](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast#forbid)
     * [waiting](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast#waiting)
   * [setup style](https://github.com/the-pig-of-jungle/smart-show/wiki/SetupEmotionToast)
-    * [background color](https://github.com/the-pig-of-jungle/smart-show/wiki/SetupEmotionToast#设置背景颜色)
+    * [background color](https://github.com/zhiqiang-series/smart-show/wiki/SetupEmotionToast#%E8%AE%BE%E7%BD%AE%E8%83%8C%E6%99%AF%E9%A2%9C%E8%89%B2)
     * [icon、icon size、icon padding](https://github.com/zhiqiang-series/smart-show/wiki/SetupEmotionToast#%E8%AE%BE%E7%BD%AE%E8%87%AA%E5%AE%9A%E4%B9%89%E5%9B%BE%E6%A0%87%E5%8F%8A%E5%85%B6%E5%A4%A7%E5%B0%8F%E9%97%B4%E8%B7%9D)
     * [force dismiss when leave](https://github.com/the-pig-of-jungle/smart-show/wiki/SetupEmotionToast#设置离开页面时强制隐藏正在显示的Toast)
 * [custom toast](https://github.com/the-pig-of-jungle/smart-show/wiki/CustomToast)
