@@ -49,7 +49,7 @@ SmartToast.classic()
 
 SmartToast.classic()
         .config()
-        //设置文本颜色
+        //设置文本颜色，默认为白色
         .msgColorResource(R.color.colorAccent)
         .apply()
         .show("设置toast文本颜色");
