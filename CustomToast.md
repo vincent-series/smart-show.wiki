@@ -64,7 +64,7 @@ public class BaseToastConfig {
 public class SampleToast {
 
     //自定义的Config类必须继承BaseToastConfig 
-    //如果你定义的Field时习惯带前缀m，则指定withPrefix_m参数为true，那么生成的代理配置方法会自动去除m前缀，默认值为false
+    //如果你定义Field时习惯带前缀m，则指定withPrefix_m参数为true，那么生成的代理配置方法会自动去除m前缀，默认值为false
     @ToastConfig(withPrefix_m = true)
     public static class Config extends BaseToastConfig {
         @DrawableRes
