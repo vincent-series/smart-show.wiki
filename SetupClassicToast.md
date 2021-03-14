@@ -23,52 +23,56 @@ SmartToast.classic()
         .apply()
         .show("设置背景颜色");
 ```
-### 设置icon及icon相对于文本的位置
+### 设置icon及icon位置、大小
 ```java
 SmartToast.classic()
-        .icon(R.drawable.my_toast_icon)
-         //icon默认位于文本左边
-        .iconPosition(IOriginalToast.ICON_POSITION_RIGHT)
+SmartToast.classic()
+        .config()
+        //设置icon
+        .iconResource(R.drawable.toast_icon)
+        //设置icon大小，不设置则为原始大小
+        .iconSizeDp(30)
+        //设置icon位置，默认为文本左边，可设置为文本右边
+        .iconPosition(ClassicToast.Config.ICON_POSITION_RIGHT)
         .apply()
-        .show("设置icon及icon位置");
+        .show("设置toast图标");
 ```
 ### 设置文本颜色
 ```java
 SmartToast.classic()
-        .textColor(Color.RED)
+        .config()
+        //设置文本颜色，默认为白色
+        .msgColor(Color.RED)
         .apply()
-        .show("设置文本颜色");
+        .show("设置toast文本颜色");
 
 或
 
 SmartToast.classic()
-        .textColorRes(R.color.colorAccent)
+        .config()
+        //设置文本颜色
+        .msgColorResource(R.color.colorAccent)
         .apply()
-        .show("设置文本颜色");
+        .show("设置toast文本颜色");
 ```
-### 设置文本大小
+### 设置文本大小、粗细
 ```java
 SmartToast.classic()
-        .textSizeSp(14)
+        .config()
+        //设置文本大小，单位sp，默认14sp
+        .msgSize(18)
+        //设置文本为粗体，默认false
+        .msgBold(true)
         .apply()
-        .show("设置文本大小");
+        .show("设置toast文本大小、粗细");
 ```
-### 设置离开页面时强制隐藏正在显示的Toast
-如果你的业务场景是离开当前界面，不要继续显示该业务场景下的消息提示，可设置该属性
+### 设置离开当前页面时强制隐藏正在显示的Toast
+如果你的业务场景是：离开当前界面，不要继续显示该业务场景下的消息提示，可设置该属性
 ```java
 SmartToast.classic()
-        .forceDismissWhenLeave(true)
+        .config()
+        //设置当前页面退出时，新进入的页面不会依旧显示还未消失的Toast
+        .cancelOnActivityExit(true)
         .apply()
-        .show("finish当前页面或启动新的页面时隐藏当前正在显示的Toast");
-
-```
-### 显示标识该Toast在页面跳转的场合下显示
-如果系统关闭了app的通知权限，SmartToast会使用Dialog承载Toast的View来显示。如果在某个业务场景，你需要弹出一个Toast，并同时跳转到新的页面，如finish当前页面或者start新的页面，那么Toast会因为Activity的销毁而不展示。通过显示通知SmartToast该调用场景可解决该问题。
-```java
-SmartToast.classic()
-        .goForAnotherPage()
-        .apply()
-        .show("密码修改成功！");
-//finish 当前页面
-finish();
+        .show("不会在新跳转的页面继续显示");
 ```
