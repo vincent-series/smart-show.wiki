@@ -8,8 +8,8 @@ public class SampleToast {
 ```
 ### 第二步，定义一个方法，方法名不限，用@ToastView标注
 @ToastView标注的方法用于返回自定义Toast所需的View。<br/>
-注意两点：①rootView存在复用机制，为null则重新创建，否则复用之。
-         ②该方法参数个数和类型固定，即（View，LayoutInflater，BaseToastConfig）
+注意两点：<br/>①rootView存在复用机制，为null则重新创建，否则复用之。
+         <br/>②该方法参数个数和类型固定，即（View，LayoutInflater，BaseToastConfig）
 ```java
 @CustomToast(alias = "sample")
 public class SampleToast {
