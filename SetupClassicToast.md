@@ -23,7 +23,7 @@ SmartToast.classic()
         .apply()
         .show("设置背景颜色");
 ```
-### 设置icon及icon位置、大小、间距
+### 设置icon及其位置、大小、间距
 ```java
 SmartToast.classic()
         .config()
