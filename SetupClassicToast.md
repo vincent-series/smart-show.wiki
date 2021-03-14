@@ -1,15 +1,25 @@
 调用`SmartToast.classic().config()`方法配置ClassicToast的风格，修改完毕调用apply提交更改。
+### 设置背景drawable
+```java
+SmartToast.classic()
+        .config()
+        .backgroundDrawableResource(R.drawable.my_toast_bg)
+        .apply()
+        .show("设置背景drawable");
+```
 ### 设置背景颜色
 ```java
 SmartToast.classic()
+        .config()
         .backgroundColor(Color.BLUE)
         .apply()
         .show("设置背景颜色");
 
-或
+//or
 
 SmartToast.classic()
-        .backgroundColorRes(R.color.colorPrimary)
+        .config()
+        .backgroundColorResource(R.color.toast_bg_color)
         .apply()
         .show("设置背景颜色");
 ```
