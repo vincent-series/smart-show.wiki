@@ -2,11 +2,19 @@ Classic Toast是经典风格的Toast。
 ### 底部显示
 short toast
 ```java
-SmartToast.show("底部显示");
+SmartToast.show("bottom");
 
 //or
 
 SmartToast.show(R.string.bottom_msg);    
+```
+long toast
+```java
+SmartToast.showLong("bottom msg"); 
+
+//or 
+
+SmartToast.showLong(R.string.bottom_msg);
 ```
 ### 顶部显示
 CharSequence对象作为参数
