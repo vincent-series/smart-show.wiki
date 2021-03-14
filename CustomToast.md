@@ -102,10 +102,10 @@ public class SampleToast {
 ```
 若上面的注意事项存在错误，编译时框架会报错，并给出改正方法，无需过于担心。
 ### 第四步，点击Android Studio绿色锤子，编译一下，框架会帮你生成必要的代码。
-编译过后，通过`VariousToastRetriever`类访问自定义Toast
+编译过后，通过`VariousToastRetriever`类访问自定义Toast。`VariousToastRetriever`会为所有自定义Toast生成一个与其别名一致的方法，通过获取该种Toast。
 ```java
 VariousToastRetriever.get()
-        //VariousToastRetriever会为每个自定义Toast生成一个与其别名一致的方法，以获取该Toast
+        //获取别名为sample的Toast
         .sample()
         //调用config方法进行配置
         .config()
