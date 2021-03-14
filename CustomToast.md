@@ -7,7 +7,7 @@ public class SampleToast {
 }
 ```
 ### 第二步，定义一个方法，方法名不限，用@ToastView标注
-@ToastView标注的方法用于返回自定义Toast所需的View。\br
+@ToastView标注的方法用于返回自定义Toast所需的View。<br/>
 注意两点：①rootView存在复用机制
 ```java
 @CustomToast(alias = "sample")
