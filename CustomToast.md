@@ -37,8 +37,6 @@ public class SampleToast {
         return rootView;
     }
 }
-```java
-
 ### 第三步（非必须），定义内部类Config，用于自定义构建ToastView时所需的参数
 @ToastView标记的方法，框架会将配置信息作为第三个参数传入，默认类型为BaseToastConfig，其包含信息如下：
 ```java
