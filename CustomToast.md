@@ -62,7 +62,8 @@ public class BaseToastConfig {
 ```java
 @CustomToast(alias = "sample")
 public class SampleToast {
-
+    //自定义的Config类必须继承BaseToastConfig 
+    //如果你定义的Field时习惯带前缀m，则指定withPrefix_m参数为true，那么生成的代理配置方法会自动去除m前缀，默认值为false
     @ToastConfig(withPrefix_m = true)
     public static class Config extends BaseToastConfig {
         @DrawableRes
@@ -102,7 +103,7 @@ public class SampleToast {
 ```
 若上面的注意事项存在错误，编译时框架会报错，并给出改正方法，无需过于担心。
 ### 第四步，点击Android Studio绿色锤子，编译一下，框架会帮你生成必要的代码。
-编译过后，通过`VariousToastRetriever`类访问自定义Toast。`VariousToastRetriever`会为所有自定义Toast生成一个与其别名一致的方法，通过获取该种Toast。
+编译过后，通过`VariousToastRetriever`类访问自定义Toast。`VariousToastRetriever`会为所有自定义Toast生成一个与其别名一致的方法获取以获取该种Toast。
 ```java
 VariousToastRetriever.get()
         //获取别名为sample的Toast
@@ -113,5 +114,6 @@ VariousToastRetriever.get()
         .icon(R.drawable.my_sample_icon)
         //提交配置
         .apply()
+        //显示该Toast
         .show("sample custom toast");
 ```
