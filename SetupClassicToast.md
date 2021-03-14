@@ -70,7 +70,7 @@ SmartToast.classic()
 ```java
 SmartToast.classic()
         .config()
-        //设置当前页面退出时，新进入的页面不会依旧显示还未消失的Toast
+        //设置当前页面退出时，新进入的页面不会依旧显示还未消失的Toast，默认false
         .cancelOnActivityExit(true)
         .apply()
         .show("不会在新跳转的页面继续显示");
