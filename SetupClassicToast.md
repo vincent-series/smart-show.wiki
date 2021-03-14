@@ -1,4 +1,4 @@
-调用`SmartToast.original()`方法对系统默认Toast的样式进行更改，修改完毕调用apply提交更改。
+调用`SmartToast.classic().config()`方法配置ClassicToast的风格，修改完毕调用apply提交更改。
 ### 设置背景颜色
 ```java
 SmartToast.original()
