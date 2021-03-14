@@ -29,7 +29,6 @@
     * [background color](https://github.com/the-pig-of-jungle/smart-show/wiki/SetupEmotionToast#设置背景颜色)
     * [icon](https://github.com/the-pig-of-jungle/smart-show/wiki/SetupEmotionToast#设置自定义图标)
     * [force dismiss when leave](https://github.com/the-pig-of-jungle/smart-show/wiki/SetupEmotionToast#设置离开页面时强制隐藏正在显示的Toast)
-    * [go for another page](https://github.com/the-pig-of-jungle/smart-show/wiki/SetupEmotionToast#显示标识该Toast在页面跳转的场合下显示)
 * [custom toast](https://github.com/the-pig-of-jungle/smart-show/wiki/CustomToast)
   * [custom view](https://github.com/the-pig-of-jungle/smart-show/wiki/CustomToast#自定义View)
   * [add create arguments](https://github.com/the-pig-of-jungle/smart-show/wiki/CustomToast#添加构建参数)
