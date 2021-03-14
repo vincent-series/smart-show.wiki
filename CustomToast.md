@@ -1,4 +1,4 @@
-### 第一步,新建一个类，并用@CustomToast标注，
+### 第一步,新建一个类，类名不限，并用@CustomToast标注，
 通过alias参数指定一个别名，用来唯一标识该Toast。
 ```java
 @CustomToast(alias = "sample")
@@ -9,7 +9,7 @@ public class SampleToast {
 ### 第二步，定义一个方法，方法名不限，用@ToastView标注
 @ToastView标注的方法用于返回自定义Toast所需的View。<br/>
 注意两点：<br/>①rootView存在复用机制，为null则重新创建，否则复用之。
-         <br/>②该方法参数个数和类型固定，即（View，LayoutInflater，BaseToastConfig）
+         <br/>②该方法的参数个数和类型固定，即（View，LayoutInflater，BaseToastConfig）
 ```java
 @CustomToast(alias = "sample")
 public class SampleToast {
@@ -44,25 +44,21 @@ public class SampleToast {
 public class BaseToastConfig {
 
     //要显示的message
-
     public CharSequence mMsg = "";
     public int mDuration = Toast.LENGTH_SHORT;
     public int mGravity;
     public int mXOffset;
     public int mYOffset;
-
     //退出当前页面时是否隐藏当前正在显示的Toast
-
     public boolean mCancelOnActivityExit;
 }
 ```
 上述参数，除了mMsg以外，框架会自动配置其值，你只需配置mMsg。如果你的自定义Toast需要如外的配置参数，
-可自定义Config内部类，继承BaseToastConfig，并用@ToastConfig标记。
+可自定义Config内部类，需继承BaseToastConfig基类，并用@ToastConfig标记。
 <br/>注意三点：
 <br/>①只需要定义Field即可，无需定义setter或getter方法，框架会自动生成代理类供调用方使用
 <br/>②框架只会为public且非static的Field生成代理配置方法
-<br/>③当定义了自己的Config类，那么@ToastView标记的方法的第三个参数的类型必须为该类，
-<br/>以便获取自定义的配置参数
+<br/>③当定义了自己的Config类，那么@ToastView标记的方法的第三个参数的类型必须为该类，以便获取自定义的配置参数
 ```java
 @CustomToast(alias = "sample")
 public class SampleToast {
@@ -73,7 +69,7 @@ public class SampleToast {
         public int mIcon;
     }
 
-    //第三个参数的类型必须为自定义的Config类
+    //如果自定义了Config类，那么第三个参数的类型必须为自定义的Config类
     @ToastView
     public static View provideToastView(View rootView, LayoutInflater inflater, Config config) {
 
@@ -90,11 +86,10 @@ public class SampleToast {
 
         msgView.setText(config.mMsg);
         
-        //设置icon
 
         ImageView iconView = rootView.findViewById(R.id.sample_toast_icon_view);
         
-        //设置icon
+        //设置自定义参数icon
         
         iconView.setImageResource(config.mIcon);
 
