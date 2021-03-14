@@ -26,7 +26,6 @@ SmartToast.classic()
 ### 设置icon及icon位置、大小
 ```java
 SmartToast.classic()
-SmartToast.classic()
         .config()
         //设置icon
         .iconResource(R.drawable.toast_icon)
