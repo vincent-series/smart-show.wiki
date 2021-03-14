@@ -45,7 +45,7 @@ SmartToast.classic()
         .apply()
         .show("设置toast文本颜色");
 
-或
+//or
 
 SmartToast.classic()
         .config()
