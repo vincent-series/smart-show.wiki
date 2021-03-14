@@ -1,14 +1,12 @@
 Classic Toast是经典风格的Toast。
-### 默认位置显示
+### 底部显示
 short toast
 ```java
-SmartToast.show("默认位置");
+SmartToast.show("底部显示");
 
 //or
 
-SmartToast.show(R.string.bottom_msg);
-      
-SmartToast.showLong("默认位置"); or SmartToast.showLong(R.string.bottom_msg);
+SmartToast.show(R.string.bottom_msg);    
 ```
 ### 顶部显示
 CharSequence对象作为参数
