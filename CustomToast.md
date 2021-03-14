@@ -55,10 +55,11 @@ public class BaseToastConfig {
 ```
 上述参数，除了mMsg以外，框架会自动配置其值，你只需配置mMsg。如果你的自定义Toast需要如外的配置参数，
 可自定义Config内部类，需继承BaseToastConfig基类，并用@ToastConfig标记。
-<br/>注意三点：
+<br/>注意四点：
 <br/>①只需要定义Field即可，无需定义setter或getter方法，框架会自动生成代理类供调用方使用
 <br/>②框架只会为public且非static的Field生成代理配置方法
 <br/>③当定义了自己的Config类，那么@ToastView标记的方法的第三个参数的类型必须为该类，以便获取自定义的配置参数
+<br/>④如果你定义Field时习惯带前缀m，则指定withPrefix_m参数为true，那么生成的代理配置方法会自动去除m前缀，默认值为false
 ```java
 @CustomToast(alias = "sample")
 public class SampleToast {
@@ -104,7 +105,7 @@ public class SampleToast {
 ```
 若上面的注意事项存在错误，编译时框架会报错，并给出改正方法，无需过于担心。
 ### 第四步，点击Android Studio绿色锤子，编译一下，框架会帮你生成必要的代码。
-编译过后，通过`VariousToastRetriever`类访问自定义Toast。`VariousToastRetriever`会为所有自定义Toast生成一个与其别名一致的方法获取以获取该种Toast。
+编译过后，通过`VariousToastRetriever`类访问自定义Toast。`VariousToastRetriever`会为所有自定义Toast生成一个与其别名一致的方法以获取该种Toast。
 ```java
 VariousToastRetriever.get()
         //获取别名为sample的Toast
