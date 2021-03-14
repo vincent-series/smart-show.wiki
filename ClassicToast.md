@@ -3,7 +3,9 @@ Classic Toast是经典风格的Toast。
 short toast
 ```java
 SmartToast.show("默认位置");
-or
+
+//or
+
 SmartToast.show(R.string.bottom_msg);
       
 SmartToast.showLong("默认位置"); or SmartToast.showLong(R.string.bottom_msg);
