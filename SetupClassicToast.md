@@ -79,9 +79,9 @@ SmartToast.classic()
 ```
 ### 页面跳转的同时显示Toast常常无法显示问题
 原理：Toast的显示机制依赖通知，关闭app系统通知权限后将无法正常显示。SmartToast在内部实现上，
- 如果发现无通知权限，则会使用Dialog代替，而页面跳转是，当前页面要么被盖在下面，要么被finish，
-所以导致dialog不可见。此时需要告知SmartToast目前的业务场景以做特殊处理。只需指定transition
-属性为true即可。
+ 如果发现无通知权限，则会使用Dialog代替，而页面跳转时，当前页面要么被盖在下面，要么被finish，
+所以导致dialog不可见。此时需要告知SmartToast目前的业务场景，以便做特殊处理。
+只需指定transition属性为true即可。
 ```java
         SmartToast.classic()
                 .config()
