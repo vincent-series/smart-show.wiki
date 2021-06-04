@@ -57,13 +57,29 @@ SmartToast.emotion()
         .apply()
         .info("设置文本大小及颜色");
 ```
-### 设置离开页面时强制隐藏正在显示的Toast
-如果你的业务场景是：离开当前界面，不要继续显示该业务场景下的消息提示，可设置该属性
+### 禁止跨页面显示Toast
+当前页面退出或启动新的页面时，新进入的页面是否自动取消还未消失的Toast。
 ```java
 SmartToast.emotion()
         .config()
-        //设置离开当前页面时，新跳转的界面上不会继续显示还未消失的Toast，默认false
+        //新进入的页面是否自动取消还未消失的Toast，默认false
         .cancelOnActivityExit(true)
         .apply()
-        .info("不在新跳转的页面继续显示");
+        .info("不会在新跳转的页面继续显示");
+```
+### 页面跳转的同时显示Toast常常无法显示问题
+原理：Toast的显示机制依赖通知，关闭app系统通知权限后将无法正常显示。SmartToast在内部实现上，
+ 如果发现无通知权限，则会使用Dialog代替，而页面跳转时，当前页面要么被盖在下面，要么被finish，
+所以导致dialog不可见。此时需要告知SmartToast目前的业务场景，以便做特殊处理。
+只需指定transition属性为true即可。
+```java
+        SmartToast.emotion()
+                .config()
+                //告知SmartToast页面即将跳转,默认false
+                .transition(true)
+                .apply()
+                .info("我要跳转啦");
+
+        //finish掉当前页面或start新页面
+        finish();
 ```
