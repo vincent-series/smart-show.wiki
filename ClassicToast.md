@@ -2,7 +2,7 @@ Classic Toast是经典风格的Toast。
 ### 底部显示
 short toast
 ```java
-SmartToast.classic().show("bottom");
+SmartToast.classic().show("bottom msg");
 
 //or
 
