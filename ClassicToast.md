@@ -36,7 +36,7 @@ SmartToast.classic().showLongAtTop(R.string.top_msg);
 ### 居中显示
 short toast
 ```java
-SmartToast.classic().showInCenter("top msg");
+SmartToast.classic().showInCenter("center msg");
 
 //or
 
@@ -44,7 +44,7 @@ SmartToast.classic().showInCenter(R.string.center_msg);
 ```
 long toast
 ```java
-SmartToast.classic().showLongInCenter("top msg");
+SmartToast.classic().showLongInCenter("center msg");
 
 //or
 
