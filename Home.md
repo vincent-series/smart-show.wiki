@@ -1,5 +1,3 @@
-## Get Start
-* [initialise](https://github.com/the-pig-of-jungle/smart-show/wiki/initialize)
 ## SmartToast
 
 * Classic Toast
