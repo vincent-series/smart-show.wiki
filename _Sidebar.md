@@ -29,7 +29,7 @@
     * [msg color](https://github.com/vincent-series/smart-show/wiki/SetupEmotionToast#%E8%AE%BE%E7%BD%AE%E6%96%87%E6%9C%AC%E9%A2%9C%E8%89%B2)
     * [msg size、msg bold](https://github.com/vincent-series/smart-show/wiki/SetupEmotionToast#%E8%AE%BE%E7%BD%AE%E6%9C%AC%E6%96%87%E5%A4%A7%E5%B0%8F%E5%8F%8A%E7%B2%97%E7%BB%86)
     * [target page](https://github.com/vincent-series/smart-show/wiki/SetupEmotionToast#%E6%8C%87%E5%AE%9Atarget-page)
-* [Define new Toast](https://github.com/vincent-series/smart-show/wiki/CustomToast)
+* [Define New Type of Toast](https://github.com/vincent-series/smart-show/wiki/CustomToast)
 * [Other Api](https://github.com/vincent-series/smart-show/wiki/SmartToastOtherApi)
   * [isShowing](https://github.com/vincent-series/smart-show/wiki/SmartToastOtherApi#当前是否有Toast在显示
 )
