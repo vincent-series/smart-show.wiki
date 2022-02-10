@@ -15,40 +15,33 @@ class Config : DefaultToastConfig(alias = "sample")
 config用来存储渲染Toast所需的数据信息，DefaultToastConfig已定义了message变量，如果还需要如外的数据信息，可定义在子类中,需要哪些如外的数据信息取决于你的Toast布局实现。
 ```kotlin
 @ToastConfig
-class Config : DefaultToastConfig(alias = "Sample"){
+class Config : DefaultToastConfig(alias = "sample"){
     var iconResource: Int = R.drawable.sample_icon
 }
 ```
 注意：变量必须为var类型，且访问权限为public，无需为其定义任何setter/getter方法
 ### 第三步，定义一个方法，方法名不限，用@ToastView标注
-@ToastView标注的方法用于返回自定义Toast所需的View。<br/>
-注意两点：<br/>①rootView存在复用机制，为null则重新创建，否则复用之。
-         <br/>②该方法的参数个数和类型固定，即（View，LayoutInflater，BaseToastConfig）
-```java
+```kotlin
 @CustomToast(alias = "sample")
-public class SampleToast {
-
+class SampleToast {
     @ToastView
-    public View provideToastView(View rootView, LayoutInflater inflater, BaseToastConfig config) {
+    fun provideToastView(cachedView: View?, config: Config): View {
+      //provideToastView返回自定义Toast的布局
+      //由于复用机制，只有cachedView为null的情况下，才需要重新创建一个新的View
+      val toastView = cachedView?: layoutInflater.inflate(R.layout.sample_toast,null)
 
-        //rootView为自定义Toast的View，由于复用机制，只有为null的情况下，才需要重新创建一个新的View
+      //配置toastView，如设置所显示的message
 
-        if (rootView == null) {
-            rootView = inflater.inflate(R.layout.sample_toast_layout, null);
-        }
+      TextView msgView = rootView.findViewById(R.id.sample_toast_msg_view);
 
-        //配置ToastView，如设置所显示的message，BaseToastConfig里可获取要显示的message
+      //设置msg
 
-        TextView msgView = rootView.findViewById(R.id.sample_toast_msg_view);
-
-        //设置msg
-
-        msgView.setText(config.mMsg);
+      msgView.setText(config.mMsg);
         
-        ...
+      ...
 
-        //返回rootView
-        return rootView;
+      //返回toastView
+      return rootView;
     }
 }
 ```
