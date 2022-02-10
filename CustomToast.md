@@ -1,28 +1,26 @@
 ### 第一步,新建一个类，类名不限，并用`@ToastDefinition`标注，
-通过alias参数指定一个别名，用来唯一标识该Toast。
+通过alias参数指定一个别名，用来唯一标识该Toast，alias的命名规则与普通变量命名规则一致。
 ```kotlin
 @ToastDefinition(alias = "sample")
-public class SampleToast {
+class SampleToast {
 
 }
 ```
 ### 第二步，定义一个config类，继承`DefaultToastConfig`
 ```kotlin
 @ToastConfig
-class Config : DefaultToastConfig(alias = "Sample")
+//此处的alias的值应与`@ToastDefinition`处指定的值一致。
+class Config : DefaultToastConfig(alias = "sample")
 ```
-注意：
-1. 此处的alias的值应与`@ToastDefinition`处指定的值一致。
-2. config用来存储Toast的配置信息，DefaultToastConfig已定义了Toast所需的基本信息(message、dutation、location(gravity、xOffset、yOffset))，
-   如果还需要如外的配置信息，可定义在子类中,需要哪些如外的配置信息取决于你的Toast实现。
+config用来存储渲染Toast所需的数据信息，DefaultToastConfig已定义了message变量，如果还需要如外的数据信息，可定义在子类中,需要哪些如外的数据信息取决于你的Toast布局实现。
 ```kotlin
 @ToastConfig
 class Config : DefaultToastConfig(alias = "Sample"){
-    //在config中定义的数据项必须为var类型
     var iconResource: Int = R.drawable.sample_icon
 }
 ```
-### 第二步，定义一个方法，方法名不限，用@ToastView标注
+注意：变量必须为var类型，且访问权限为public，无需为其定义任何setter/getter方法
+### 第三步，定义一个方法，方法名不限，用@ToastView标注
 @ToastView标注的方法用于返回自定义Toast所需的View。<br/>
 注意两点：<br/>①rootView存在复用机制，为null则重新创建，否则复用之。
          <br/>②该方法的参数个数和类型固定，即（View，LayoutInflater，BaseToastConfig）
