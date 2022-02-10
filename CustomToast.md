@@ -1,4 +1,4 @@
-## 第一步,新建一个类，类名不限，并用`@ToastDefinition`标注，
+### 第一步,新建一个类，类名不限，并用`@ToastDefinition`标注，
 通过alias参数指定一个别名，用来唯一标识该Toast。
 ```kotlin
 @ToastDefinition(alias = "sample")
@@ -6,7 +6,7 @@ public class SampleToast {
 
 }
 ```
-## 第二步，定义一个config类，继承`DefaultToastConfig`
+### 第二步，定义一个config类，继承`DefaultToastConfig`
 ```kotlin
 @ToastConfig
 class Config : DefaultToastConfig(alias = "Sample")
