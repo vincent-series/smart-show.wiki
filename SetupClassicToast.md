@@ -18,19 +18,19 @@ SmartToast.classic()
     .show("set background color")
 ```
 ### 设置icon及其位置、大小、间距
-```java
+```kotlin
 SmartToast.classic()
-        .config()
-        //设置icon
-        .iconResource(R.drawable.toast_icon)
-        //设置icon大小，不设置则为原始大小
-        .iconSizeDp(30)
-        //设置icon位置，默认为文本左边，可设置为文本右边
-        .iconPosition(ClassicToast.Config.ICON_POSITION_RIGHT)
-        //icon与文本的间距，默认10dp
-        .iconPaddingDp(12)
-        .apply()
-        .show("设置toast图标");
+    .config()
+    //设置icon
+    .iconResource(R.drawable.check_mark)
+    //设置icon大小，不设置则为原始大小
+    .iconSizeDp(20f)
+    //设置icon位置，默认为文本左边，可设置为文本右边
+    .iconPosition(TOAST_ICON_POSITION_LEFT)
+    //icon与文本的间距，默认10dp
+    .iconPaddingDp(12f)
+    .apply()
+    .show("set icon")
 ```
 ### 设置文本颜色
 ```java
