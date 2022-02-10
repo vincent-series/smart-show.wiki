@@ -68,7 +68,7 @@ SmartToast.classic()
     .show("jump")
 startActivity(targetPage)
 ```
-注意：startActivity的执行必须置于SmartShow的执行之后！！
+注意：startActivity的执行必须置于SmartToast的执行之后！！
 #### Case 2: 仅仅finish当前页面
 当仅仅finish当前页面时，使用`com.coder.vincent.smart_toast.compact.PageAfterFinishingCurrent`
 ```kotlin
@@ -81,3 +81,4 @@ SmartToast.classic()
 
     finish()
 ```
+注意finish的执行必须置于SmartToast的执行之后！！
