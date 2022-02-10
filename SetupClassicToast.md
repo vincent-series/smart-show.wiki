@@ -2,10 +2,10 @@
 ### 设置背景
 ```kotlin
 SmartToast.classic()
-        .config()
-        .backgroundDrawableResource(R.drawable.my_toast_bg)
-        .apply()
-        .show("设置背景drawable");
+    .config()
+    .backgroundResource(R.drawable.custom_toast_bg)
+    .apply()
+    .show("set background resource")
 ```
 ### 设置背景颜色
 ```kotlin
