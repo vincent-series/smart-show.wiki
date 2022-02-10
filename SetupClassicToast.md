@@ -1,4 +1,4 @@
-调用`SmartToast.classic().config()`方法配置ClassicToast的风格，修改完毕调用apply提交更改。
+调用`SmartToast.classic().config()`配置ClassicToast的风格，修改完毕调用apply提交更改。
 ### 设置背景
 ```kotlin
 SmartToast.classic()
@@ -54,3 +54,4 @@ SmartToast.classic()
     .apply()
     .show("set message size and bold")
 ```
+### 指定target page
