@@ -53,15 +53,13 @@ kapt "io.github.vincent-series:annotation-compiler:1.0.2"
 </code></pre>
 点击android studio的绿色锤子，生成模板代码。编译过后，通过生成的`ExtendedSmartToast`类访问自定义Toast。`ExtendedSmartToast`会为所有自定义Toast生成一个与其别名一致的方法以获取该Toast。
 ```kotlin
-VariousToastRetriever.get()
-        //获取别名为sample的Toast
-        .sample()
-        //调用config方法进行配置
-        .config()
-        //设置自定义的参数
-        .iconResource(R.drawable.my_sample_icon)
-        //提交配置
-        .apply()
-        //显示该Toast
-        .show("sample custom toast");
+ExtendedSmartToast.sample()
+                  //调用config方法进行配置
+                  .config()
+                  //设置自定义的参数
+                  .iconResource(R.drawable.my_sample_icon)
+                  //提交配置
+                  .apply()
+                 //显示该Toast
+                  .show("sample custom toast");
 ```
