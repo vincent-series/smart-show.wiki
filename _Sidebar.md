@@ -1,4 +1,3 @@
-# SmartShow
 ## SmartToast
 
 * Classic Toast
