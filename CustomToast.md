@@ -1,9 +1,25 @@
-### 第一步,新建一个类，类名不限，并用@CustomToast标注，
+### 第一步,新建一个类，类名不限，并用`@ToastDefinition`标注，
 通过alias参数指定一个别名，用来唯一标识该Toast。
-```java
-@CustomToast(alias = "sample")
+```kotlin
+@ToastDefinition(alias = "sample")
 public class SampleToast {
 
+}
+```
+### 第二步，定义一个config类，继承`com.coder.vincent.smart_toast.factory.DefaultToastConfig`
+```kotlin
+@ToastConfig
+class Config : DefaultToastConfig(alias = "Sample")
+```
+注意：
+1. 此处的alias的值应与`@ToastDefinition`处指定的值一致。
+2. config用来存储Toast的配置信息，DefaultToastConfig已定义了Toast所需的基本信息(message、dutation、location(gravity、xOffset、yOffset))，
+   如果还需要如外的配置信息，可定义在子类中,需要哪些如外的配置信息取决于你的Toast实现。
+```kotlin
+@ToastConfig
+class Config : DefaultToastConfig(alias = "Sample"){
+    //在config中定义的数据项必须为var类型
+    var iconResource: Int = R.drawable.sample_icon
 }
 ```
 ### 第二步，定义一个方法，方法名不限，用@ToastView标注
