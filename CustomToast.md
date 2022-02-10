@@ -45,17 +45,21 @@ class SampleToast {
     }
 }
 ```
-注意：被`@ToastView`修饰的方法返回值必须为View，行参列表必须为`(View?,Config)`，其中Config类为`@ToastConfig`所标注的类
-#### 第四步，点击Android Studio绿色锤子，编译一下，框架会帮你生成必要的代码。
-编译过后，通过`VariousToastRetriever`类访问自定义Toast。`VariousToastRetriever`会为所有自定义Toast生成一个与其别名一致的方法以获取该种Toast。
-```java
+注意：被`@ToastView`修饰的方法返回值必须为`View`，形参列表必须为`(View?,Config)`，其中`Config`类为`@ToastConfig`所标注的类
+#### 第四步，通过注解处理器生成模板代码
+引入注解处理库
+<pre><code>
+kapt "io.github.vincent-series:annotation-compiler:1.0.2"
+</code></pre>
+点击android studio的绿色锤子，生成模板代码。编译过后，通过生成的`ExtendedSmartToast`类访问自定义Toast。`ExtendedSmartToast`会为所有自定义Toast生成一个与其别名一致的方法以获取该Toast。
+```kotlin
 VariousToastRetriever.get()
         //获取别名为sample的Toast
         .sample()
         //调用config方法进行配置
         .config()
         //设置自定义的参数
-        .icon(R.drawable.my_sample_icon)
+        .iconResource(R.drawable.my_sample_icon)
         //提交配置
         .apply()
         //显示该Toast
