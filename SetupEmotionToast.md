@@ -7,7 +7,7 @@ SmartToast.emotion()
         //or
         .backgroundColorResource(R.color.emotion_toast_bg_color)
         .apply()
-        .info("set background color");
+        .info("set background color")
 ```
 ### 设置自定义图标及其大小、间距
 ```kotlin
@@ -20,7 +20,7 @@ SmartToast.emotion()
         //设置icon与文本的间距，默认10dp
         .iconPaddingDp(12f)
         .apply()
-        .info("set icon");
+        .info("set icon")
 ```
 ### 设置文本颜色
 ```kotlin
@@ -31,7 +31,7 @@ SmartToast.emotion()
         //or
         .messageColorResource(R.color.colorAccent)
         .apply()
-        .info("set message color");
+        .info("set message color")
 ```
 ### 设置本文大小及粗细
 ```kotlin
@@ -42,7 +42,7 @@ SmartToast.emotion()
         //设置粗体，默认false
         .messageBold(true)
         .apply()
-        .info("set message size and bold");
+        .info("set message size and bold")
 ```
 ### 指定Target Page
 跳转页面和显示SmartToast的代码同时执行时，SmartToast偶尔会“看不见”或一闪而逝，原因如下：
