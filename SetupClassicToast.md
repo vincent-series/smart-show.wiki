@@ -61,29 +61,3 @@ SmartToast.classic()
         .apply()
         .show("设置toast文本大小、粗细");
 ```
-### 禁止跨页面显示Toast
-当前页面退出或启动新的页面时，新进入的页面是否自动取消还未消失的Toast。
-```java
-SmartToast.classic()
-        .config()
-        //新进入的页面是否自动取消还未消失的Toast，默认false
-        .cancelOnActivityExit(true)
-        .apply()
-        .show("不会在新跳转的页面继续显示");
-```
-### 页面跳转的同时显示Toast常常无法显示问题
-原理：Toast的显示机制依赖通知，关闭app系统通知权限后将无法正常显示。SmartToast在内部实现上，
- 如果发现无通知权限，则会使用Dialog代替，而页面跳转时，当前页面要么被盖在下面，要么被finish，
-所以导致dialog不可见。此时需要告知SmartToast目前的业务场景，以便做特殊处理。
-只需指定transition属性为true即可。
-```java
-        SmartToast.classic()
-                .config()
-                //告知SmartToast页面即将跳转,默认false
-                .transition(true)
-                .apply()
-                .show("我要跳转啦");
-
-        //finish掉当前页面或start新页面
-        finish();
-```
