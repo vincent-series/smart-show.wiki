@@ -10,18 +10,12 @@ SmartToast.classic()
 ### 设置背景颜色
 ```kotlin
 SmartToast.classic()
-        .config()
-        .backgroundColor(Color.BLUE)
-        .apply()
-        .show("设置背景颜色");
-
-//or
-
-SmartToast.classic()
-        .config()
-        .backgroundColorResource(R.color.toast_bg_color)
-        .apply()
-        .show("设置背景颜色");
+    .config()
+    .backgroundColor(Color.RED)
+    //or
+    .backgroundColorResource(R.color.toast_bg_color)
+    .apply()
+    .show("set background color")
 ```
 ### 设置icon及其位置、大小、间距
 ```java
