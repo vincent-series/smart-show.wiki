@@ -32,7 +32,7 @@ class SampleToast {
 
       //配置toastView，如设置所显示的message
 
-      TextView msgView = rootView.findViewById(R.id.sample_toast_msg_view);
+      TextView msgView = toastView.findViewById(R.id.sample_toast_msg_view);
 
       //设置msg
 
