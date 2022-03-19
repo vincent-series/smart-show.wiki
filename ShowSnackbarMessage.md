@@ -1,5 +1,5 @@
 ### show message
-底部显示
+1. 底部显示
 ``` kotlin
 //short
 SmartSnackBar.create(this).showAtBottom("one message")
@@ -9,6 +9,17 @@ SmartSnackBar.create(this).showLongAtBottom("one message")
 
 //indefinite
 SmartSnackBar.create(this).showIndefiniteAtBottom("one message")
+```
+2. 顶部显示
+``` kotlin
+//short
+SmartSnackBar.create(this).showAtTop("one message")
+
+//long
+SmartSnackBar.create(this).showLongAtTop("one message")
+
+//indefinite
+SmartSnackBar.create(this).showIndefiniteAtTop("one message")
 ```
 ### 指定动作按钮，响应点击
 ``` java
