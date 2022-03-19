@@ -1,10 +1,10 @@
-### 显示一条消息
-``` java
-SmartSnackbar.get(activityContext).show("one message");
+### show message at bottom of screen
 
-//or
-
-SmartSnackbar.get(activityContext).show(R.string.message);
+``` kotlin
+//short
+SmartSnackBar.create(this).showAtBottom("one message")
+//long
+SmartSnackBar.create(this).showLongAtBottom("one message")
 ```
 ### 指定动作按钮，响应点击
 ``` java
@@ -34,10 +34,4 @@ SmartSnackbar.get(activityContext).show(R.string.message,R.string.action_text, n
         //do something
     }
 });
-```
-### 为消息文本指定icon
-``` java
-//调用showXXX方法前，先调用icon方法，如：
-
-SmartSnackbar.get(activityContext)icon(R.drawable.my_icon).show("one message");
 ```
