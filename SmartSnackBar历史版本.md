@@ -5,5 +5,5 @@
 
 
 ### 更多历史版本
-4.0.0之前的历史版本发布于jitpack.io,可在github的release列表查看，[查看release列表](https://github.com/vincent-series/smart-show/releases)
+4.0.0之前的历史版本基于jitpack.io,直接发布于github，可在github的release列表查看，[查看release列表]。(https://github.com/vincent-series/smart-show/releases)
 
