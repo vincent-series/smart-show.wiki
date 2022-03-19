@@ -1,6 +1,6 @@
 * 4.0.0
 
-  首次发布于MavenCentral采用新的依赖方式。<br/>
+  首次发布于MavenCentral,采用新的依赖方式。<br/>
   基于kotlin开发。<br/>
   将SmartTopBar整合进去，使SmartSnackBar既支持底部显示，也支持顶部显示。<br/>
 
