@@ -1,4 +1,5 @@
 * 4.0.1
+
   可设置snackbar背景颜色
   可设置icon及icon位置
   可设置message的风格（字体大小，颜色，粗细）
