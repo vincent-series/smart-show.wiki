@@ -1,9 +1,9 @@
 * 4.0.1
 
-  可设置snackbar背景颜色
-  可设置icon及icon位置
-  可设置message的风格（字体大小，颜色，粗细）
-  可设置actionLabel的风格（字体大小，颜色，粗细）
+  可设置snackbar背景颜色<br/>
+  可设置icon及icon位置<br/>
+  可设置message的风格（字体大小，颜色，粗细）<br/>
+  可设置actionLabel的风格（字体大小，颜色，粗细）<br/>
 * 4.0.0
 
   首次发布于MavenCentral,采用新的依赖方式。<br/>
