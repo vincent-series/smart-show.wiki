@@ -1,10 +1,14 @@
-### show message at bottom of screen
-
+### show message
+底部显示
 ``` kotlin
 //short
 SmartSnackBar.create(this).showAtBottom("one message")
+
 //long
 SmartSnackBar.create(this).showLongAtBottom("one message")
+
+//indefinite
+SmartSnackBar.create(this).showIndefiniteAtBottom("one message")
 ```
 ### 指定动作按钮，响应点击
 ``` java
