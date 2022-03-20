@@ -29,7 +29,9 @@ SmartSnackBar.bottom(this)
 SmartSnackBar.bottom(this)
     .config()
     //设置message颜色，可传入颜色值或颜色资源
-    .messageColor(Color.RED) or .messageColorResource(R.color.colorAccent)
+    .messageColor(Color.RED) 
+    //or 
+    .messageColorResource(R.color.colorAccent)
     //设置message大小
     .messageSizeSp(16f)
     //message粗细，默认为false
