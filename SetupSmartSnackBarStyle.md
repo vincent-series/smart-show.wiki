@@ -24,7 +24,7 @@ SmartSnackBar.bottom(this)
     .apply()
     .show("setup icon")
 ```
-### 设置message颜色
+### 设置message颜色、大小、粗细
 ```kotlin
 SmartSnackBar.bottom(this)
     .config()
@@ -38,4 +38,19 @@ SmartSnackBar.bottom(this)
     .messageBold(true)
     .apply()
     .show("setup message color")
+```
+### 设置actionLabe颜色、大小、粗细
+```kotlin
+SmartSnackBar.bottom(this)
+    .config()
+    //设置actionLable颜色，可传入颜色值或颜色资源
+    .actionLabelColor(Color.CYAN)
+    //or
+    .actionLabelColorResource(R.color.colorAccent)
+    //设置actionLabel大小
+    .actionLabelSizeSp(15f)
+    //设置actionLabel粗细，默认false
+    .actionLabelBold(true)
+    .apply()
+    .show("setup action text style")
 ```
