@@ -1,4 +1,4 @@
-### create snackbar
+## create snackbar
 1. 创建一个显示在界面顶部的`snackbar`，传入`activity`参数。
 ```kotlin
 SmartSnackBar.top(this)
@@ -11,7 +11,7 @@ SmartSnackBar.bottom(this)
 ```kotlin
 SmartSnackBar.bottom(coordinatorLayout)
 ```
-### show message
+## show message
 ```kotlin
 //short
 SmartSnackBar.bottom(this)
@@ -25,7 +25,7 @@ SmartSnackBar.bottom(this)
 SmartSnackBar.bottom(this)
     .showIndefinite("one message")
 ```
-### show message with action
+## show message with action
 1. 只指定message和actionLabel，点击actionLabel后snackbar消失
 ```kotlin
 //short
