@@ -11,6 +11,7 @@ SmartSnackBar.bottom(this)
 ```
 ### 设置icon及其大小、位置、间距
 ```kotlin
+SmartSnackBar.bottom(this)
     .config()
     //设置icon
     .icon(R.drawable.icon)
