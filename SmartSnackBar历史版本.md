@@ -1,3 +1,8 @@
+* 4.0.2
+
+  SmartSnackBar创建api变更
+  TopSnackBar支持手滑消失
+  BottomSnackBar支持传入Coordinator容器
 * 4.0.1
 
   可设置snackbar背景颜色<br/>
