@@ -35,13 +35,9 @@
 )
   * [dismiss](https://github.com/vincent-series/smart-show/wiki/SmartToastOtherApi#隐藏当前显示的Toast)
 ## Smart Snackbar
-* [normal snackbar](https://github.com/the-pig-of-jungle/smart-show/wiki/Short-Snackbar)
-  * [short snackbar](https://github.com/the-pig-of-jungle/smart-show/wiki/Short-Snackbar)
-    * [show message](https://github.com/the-pig-of-jungle/smart-show/wiki/Short-Snackbar#%E6%98%BE%E7%A4%BA%E4%B8%80%E6%9D%A1%E6%B6%88%E6%81%AF)
-    * [show message and aciton](https://github.com/the-pig-of-jungle/smart-show/wiki/Short-Snackbar#%E6%8C%87%E5%AE%9A%E5%8A%A8%E4%BD%9C%E6%8C%89%E9%92%AE%E5%93%8D%E5%BA%94%E7%82%B9%E5%87%BB)
-    * [message with icon](https://github.com/the-pig-of-jungle/smart-show/wiki/Short-Snackbar#%E4%B8%BA%E6%B6%88%E6%81%AF%E6%96%87%E6%9C%AC%E6%8C%87%E5%AE%9Aicon)
-  * [long snackbar](https://github.com/the-pig-of-jungle/smart-show/wiki/Long-Snackbar)
-  * [indefinite snackbar](https://github.com/the-pig-of-jungle/smart-show/wiki/Indefinite-Snackbar)
+* [create snackbar](https://github.com/vincent-series/smart-show/wiki/CreateAndShowSmartSnackBar#create-snackbar)
+  * top snackbar
+  * bottom snackbar
 * [custom snackbar](https://github.com/the-pig-of-jungle/smart-show/wiki/%E5%AE%9A%E5%88%B6%E5%8C%96Snackbar)
   * [background](https://github.com/the-pig-of-jungle/smart-show/wiki/%E5%AE%9A%E5%88%B6%E5%8C%96Snackbar#%E8%AE%BE%E7%BD%AE%E8%83%8C%E6%99%AF%E9%A2%9C%E8%89%B2)
   * [msg text color and size](https://github.com/the-pig-of-jungle/smart-show/wiki/%E5%AE%9A%E5%88%B6%E5%8C%96Snackbar#%E8%AE%BE%E7%BD%AE%E6%B6%88%E6%81%AF%E6%96%87%E6%9C%AC%E9%A2%9C%E8%89%B2%E5%8F%8A%E5%A4%A7%E5%B0%8F)
