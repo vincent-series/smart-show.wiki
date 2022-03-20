@@ -1,3 +1,6 @@
+* 4.0.4
+
+  更新common-lib版本
 * 4.0.3
 
   调整iconPosition为right时，icon的位置
