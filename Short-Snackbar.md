@@ -1,13 +1,13 @@
 ### 创建snackbar
-1. 创建一个显示在界面顶部的snackbar，传入activity参数。
+1. 创建一个显示在界面顶部的`snackbar`，传入`activity`参数。
 ```kotlin
 SmartSnackBar.top(this)
 ```
-2. 创建一个显示在界面底部的snackbar，传入activity参数。
+2. 创建一个显示在界面底部的`snackbar`，传入`activity`参数。
 ```kotlin
 SmartSnackBar.bottom(this)
 ```
-3. 创建一个显示在界面底部的snackbar，传入coordinator参数。snackbar会表现出在coordinator中的独有特性，如弹出时，FloatingActionButton会升高，手滑会消失等，适用于根布局为coordinator的情形。
+3. 创建一个显示在界面底部的`snackbar`，传入`coordinator`参数。`snackbar`会表现出在`coordinator`中的独有特性，如弹出时，`FloatingActionButton`会升高，手滑会消失等，适用于根布局为`coordinator`的情形。
 ```kotlin
 SmartSnackBar.bottom(coordinatorLayout)
 ```
