@@ -67,10 +67,3 @@ SmartToast.classic().showLongAtLocation("certain msg",Gravity.LEFT | Gravity.TOP
 
 SmartToast.classic().showLongAtLocation(R.string.certain_msg,Gravity.LEFT | Gravity.TOP,10f,10f);
 ```
-### 当前是否有Toast在显示
-```kotlin
-SmartToast.isShowing()
-```
-### 隐藏当前显示的Toast
-```kotlin
-SmartToast.dismiss()
