@@ -1,1 +1,25 @@
-1
+调用config方法配置snackbar的风格，然后调用apply方法生效。
+### 设置背景颜色
+```kotlin
+SmartSnackBar.bottom(this)
+    .config()
+    .backgroundColor(Color.BLACK)
+    //or
+    .backgroundColorResource(R.color.colorPrimary)
+    .apply()
+    .show("set background color")
+```
+### 设置icon及其大小、位置、间距
+```kotlin
+    .config()
+    //设置icon
+    .icon(R.drawable.icon)
+    //设置icon大小，默认为drawable原始大小
+    .iconSizeDp(24f)
+    //icon位置，默认为message左侧
+    .iconPosition(SNACK_BAR_ICON_POSITION_RIGHT)
+    //icon与message的间距，默认为10dp
+    .iconPaddingDp(12f)
+    .apply()
+    .show("setup icon")
+```
