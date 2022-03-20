@@ -60,3 +60,16 @@ SmartSnackBar.bottom(this)
         //do something
     }
 ```
+## dismiss snackbar
+1. 隐藏当前显示的snackbar
+```kotlin
+SmartSnackBar.dismiss()
+```
+2. 只隐藏当前显示在顶部的snackbar
+```kotlin
+SmartSnackBar.dismissTop()
+```
+3. 只隐藏当前显示在底部的snackbar
+```kotlin
+SmartSnackBar.dismissBottom()
+```
