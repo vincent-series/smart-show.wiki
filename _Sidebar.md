@@ -38,13 +38,15 @@
 * [create snackbar](https://github.com/vincent-series/smart-show/wiki/CreateAndShowSmartSnackBar#create-snackbar)
   * top snackbar
   * bottom snackbar
-* show api
+* show & dismiss api
   * [show message](https://github.com/vincent-series/smart-show/wiki/CreateAndShowSmartSnackBar#show-message)
   * [show message with action](https://github.com/vincent-series/smart-show/wiki/CreateAndShowSmartSnackBar#show-message-with-action)
-* [other API](https://github.com/the-pig-of-jungle/smart-show/wiki/Snackbar-other-api)
-  * [isShowing](https://github.com/the-pig-of-jungle/smart-show/wiki/Snackbar-other-api#%E5%BD%93%E5%89%8D%E6%98%AF%E5%90%A6%E6%9C%89snackbar%E5%9C%A8%E6%98%BE%E7%A4%BA)
-  * [dismiss](https://github.com/the-pig-of-jungle/smart-show/wiki/Snackbar-other-api#%E9%9A%90%E8%97%8F%E5%BD%93%E5%89%8D%E6%AD%A3%E5%9C%A8%E6%98%BE%E7%A4%BA%E7%9A%84snackbar)
-  * [callback when shown and dismissed](https://github.com/the-pig-of-jungle/smart-show/wiki/Snackbar-other-api#%E7%9B%91%E5%90%AC%E6%98%BE%E7%A4%BA%E5%92%8C%E9%9A%90%E8%97%8F)
+  * [dismiss](https://github.com/vincent-series/smart-show/wiki/CreateAndShowSmartSnackBar#dismiss-snackbar)
+* [setup style](https://github.com/vincent-series/smart-show/wiki/SetupSmartSnackBarStyle)
+  * [background color](https://github.com/vincent-series/smart-show/wiki/SetupSmartSnackBarStyle#%E8%AE%BE%E7%BD%AE%E8%83%8C%E6%99%AF%E9%A2%9C%E8%89%B2)
+  * [icon and its size、positon、padding](https://github.com/vincent-series/smart-show/wiki/SetupSmartSnackBarStyle#%E8%AE%BE%E7%BD%AEicon%E5%8F%8A%E5%85%B6%E5%A4%A7%E5%B0%8F%E4%BD%8D%E7%BD%AE%E9%97%B4%E8%B7%9D)
+  * [message color、size、bold](https://github.com/vincent-series/smart-show/wiki/SetupSmartSnackBarStyle#%E8%AE%BE%E7%BD%AEmessage%E9%A2%9C%E8%89%B2%E5%A4%A7%E5%B0%8F%E7%B2%97%E7%BB%86)
+  * [action label color、size、bold](https://github.com/vincent-series/smart-show/wiki/SetupSmartSnackBarStyle#%E8%AE%BE%E7%BD%AEactionlabe%E9%A2%9C%E8%89%B2%E5%A4%A7%E5%B0%8F%E7%B2%97%E7%BB%86)
 ## SmartDialog
 
 * 预定义的SmartDialog实现
