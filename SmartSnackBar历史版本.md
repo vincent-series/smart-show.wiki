@@ -1,3 +1,6 @@
+* 4.0.3
+
+  调整iconPosition为right时，icon的位置
 * 4.0.2
 
   SmartSnackBar创建api变更<br/>
