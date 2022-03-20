@@ -25,3 +25,18 @@ SmartSnackBar.bottom(this)
 SmartSnackBar.bottom(this)
     .showIndefinite("one message")
 ```
+### show message with action
+1. 只指定message和actionLabel，点击actionLabel后snackbar消失
+```kotlin
+//short
+SmartSnackBar.bottom(this)
+    .show("one message with action","confirm")
+
+//long 
+SmartSnackBar.bottom(this)
+    .showLong("one message with action","confirm")
+
+//indefinite
+SmartSnackBar.bottom(this)
+    .showIndefinite("one message with action","confirm")
+```
