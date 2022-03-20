@@ -24,3 +24,24 @@ SmartSnackBar.bottom(this)
     .apply()
     .show("setup icon")
 ```
+### 设置message颜色
+```kotlin
+SmartSnackBar.bottom(this)
+    .config()
+    .messageColor(Color.RED)
+    //or
+    .messageColorResource(R.color.colorAccent)
+    .apply()
+    .show("setup message color")
+```
+### 设置message大小、粗细
+```kotlin
+SmartSnackBar.bottom(this)
+    .config()
+    //设置message大小
+    .messageSizeSp(16f)
+    //message粗细，默认为false
+    .messageBold(true)
+    .apply()
+    .show("setup message text size and bold")
+```
