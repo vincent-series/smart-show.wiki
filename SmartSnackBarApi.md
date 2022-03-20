@@ -40,3 +40,23 @@ SmartSnackBar.bottom(this)
 SmartSnackBar.bottom(this)
     .showIndefinite("one message with action","confirm")
 ```
+2. 指定message、actionLabel、actionListener
+```kotlin
+//short
+SmartSnackBar.bottom(this)
+    .show("one message with action", "confirm") {
+        //do something
+    }
+
+//long
+SmartSnackBar.bottom(this)
+    .showLong("one message with action", "confirm") {
+        //do something
+    }
+
+//indefinite
+SmartSnackBar.bottom(this)
+    .showIndefinite("one message with action", "confirm") {
+        //do something
+    }
+```
