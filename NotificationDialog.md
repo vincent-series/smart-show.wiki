@@ -1,4 +1,4 @@
-## 创建显示dialog
+## 创建并显示dialog
 ```kotlin
 SmartDialog.notification()
     .config {
