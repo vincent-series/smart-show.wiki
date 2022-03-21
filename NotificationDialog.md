@@ -7,6 +7,7 @@ SmartDialog.notification()
     .create(this)
     .show()
 ```
+### 更多定制化API
 ```kotlin
 SmartDialog.notification()
     //调用config方法对dialog进行配置
