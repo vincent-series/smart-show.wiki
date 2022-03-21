@@ -22,7 +22,7 @@
 ## SmartDialog
 
 * 预定义的SmartDialog实现
-  * [NotificationDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/NotificationDialog)
+  * [NotificationDialog](https://github.com/vincent-series/smart-show/wiki/NotificationDialog)
   * [EnsureDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/EnsureDialog)
   * [InputTextDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/InputTextDialog)
   * [ClickListDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/ClickListDialog)
