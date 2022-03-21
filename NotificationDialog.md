@@ -1,4 +1,12 @@
-## 示例代码
+## 创建显示dialog
+```kotlin
+SmartDialog.notification()
+    .config {
+        it.message("充值成功")
+    }
+    .create(this)
+    .show()
+```
 ```kotlin
 SmartDialog.notification()
     //调用config方法对dialog进行配置
