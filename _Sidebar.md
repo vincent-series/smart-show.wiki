@@ -5,7 +5,7 @@
 * Emotion Toast
   * [show emotion toast](https://github.com/the-pig-of-jungle/smart-show/wiki/EmotionToast)
   * [setup style](https://github.com/the-pig-of-jungle/smart-show/wiki/SetupEmotionToast)
-* [define new toast](https://github.com/vincent-series/smart-show/wiki/CustomToast)
+* [Define New Toast](https://github.com/vincent-series/smart-show/wiki/CustomToast)
 ## Smart Snackbar
 * [create snackbar](https://github.com/vincent-series/smart-show/wiki/CreateAndShowSmartSnackBar#create-snackbar)
   * top snackbar
