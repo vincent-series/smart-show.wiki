@@ -9,7 +9,7 @@ SmartDialog.notification()
 ```
 create方法会返回一个DialogHandle对象，可通过DialogHandle控制Dialog对象。
 ```kotlin
-val dialog :DialogHandle= SmartDialog.notification()
+val dialog: DialogHandle = SmartDialog.notification()
     .config {
         it.message("充值成功")
     }
