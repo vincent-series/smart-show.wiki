@@ -1,3 +1,7 @@
+* 4.0.3
+
+  去除ChooseListDialog中iconStyle的配置
+  增加InputNumberDialog中的titleStyle配置
 * 4.0.2
 
   重命名一些类名
