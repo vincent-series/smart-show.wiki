@@ -1,19 +1,34 @@
 ### 创建并显示dialog
 ```kotlin
-SmartDialog.notification()
+SmartDialog.chooseList()
     .config {
-        it.message("充值成功")
+        it.title("请选择语言")
+        it.defaultChoosePos(listOf(0))
+        it.choiceMode(LIST_CHOICE_MODE_SINGLE)
+        it.items(listOf("Java", "Kotlin", "C", "C++", "C#", "Html"))
+        it.confirmBtnListener { appCompatDialog, list ->
+            appCompatDialog.dismiss()
+            SmartToast.classic().showInCenter(list.toString())
+        }
     }
     .create(this)
     .show()
 ```
 create方法会返回一个DialogHandle对象，可通过DialogHandle控制Dialog对象。
 ```kotlin
-val dialog: DialogHandle = SmartDialog.notification()
+val dialog: DialogHandle = SmartDialog.chooseList()
     .config {
-        it.message("充值成功")
+        it.title("请选择语言")
+        it.defaultChoosePos(listOf(0))
+        it.choiceMode(LIST_CHOICE_MODE_SINGLE)
+        it.items(listOf("Java", "Kotlin", "C", "C++", "C#", "Html"))
+        it.confirmBtnListener { appCompatDialog, list ->
+            appCompatDialog.dismiss()
+            SmartToast.classic().showInCenter(list.toString())
+        }
     }
     .create(this)
+    .show()
 //显示
 dialog.show()
 //隐藏
