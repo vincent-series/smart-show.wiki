@@ -20,11 +20,9 @@
   * [message color、size、bold](https://github.com/vincent-series/smart-show/wiki/SetupSmartSnackBarStyle#%E8%AE%BE%E7%BD%AEmessage%E9%A2%9C%E8%89%B2%E5%A4%A7%E5%B0%8F%E7%B2%97%E7%BB%86)
   * [action label color、size、bold](https://github.com/vincent-series/smart-show/wiki/SetupSmartSnackBarStyle#%E8%AE%BE%E7%BD%AEactionlabe%E9%A2%9C%E8%89%B2%E5%A4%A7%E5%B0%8F%E7%B2%97%E7%BB%86)
 ## SmartDialog
-
-* 预定义的SmartDialog实现
-  * [NotificationDialog](https://github.com/vincent-series/smart-show/wiki/NotificationDialog)
-  * [EnsureDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/EnsureDialog)
-  * [InputTextDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/InputTextDialog)
-  * [ClickListDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/ClickListDialog)
-  * [ChooseListDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/ChooseListDialog)
-  * [LoadingDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/LoadingDialog)
+* [NotificationDialog](https://github.com/vincent-series/smart-show/wiki/NotificationDialog)
+* [EnsureDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/EnsureDialog)
+* [InputTextDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/InputTextDialog)
+* [ClickListDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/ClickListDialog)
+* [ChooseListDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/ChooseListDialog)
+* [LoadingDialog](https://github.com/the-pig-of-jungle/smart-show/wiki/LoadingDialog)
