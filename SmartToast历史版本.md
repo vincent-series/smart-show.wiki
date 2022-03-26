@@ -1,3 +1,6 @@
+* 4.0.3
+
+  drawable、string、color等资源加载失败时返回默认值。
 * 4.0.2
 
   为一些property添加诸如@ColorRes的注解，增强语义<br/>
