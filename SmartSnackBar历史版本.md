@@ -1,3 +1,6 @@
+* 4.0.5
+
+  适配MaterialComponent主题风格的snackbar。可强制指定snackbar风格为经典风格或随主题自适应。
 * 4.0.4
 
   更新common-lib版本
