@@ -1,3 +1,6 @@
+* 4.0.6
+
+  show api 优化，便于java项目调用。
 * 4.0.5
 
   适配MaterialComponent主题风格的snackbar。可强制指定snackbar风格为经典风格或随主题自适应。
