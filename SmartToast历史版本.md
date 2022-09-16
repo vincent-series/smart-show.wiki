@@ -1,3 +1,6 @@
+* 4.0.4
+
+  修复bug：是否使用system window toast，对于api 23以下需判断是否具有system alert权限
 * 4.0.3
 
   drawable、string、color等资源加载失败时返回默认值。
