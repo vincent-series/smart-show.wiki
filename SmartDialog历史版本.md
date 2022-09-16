@@ -1,3 +1,6 @@
+* 4.0.4
+
+  input number dialog，数量无单位时，隐藏圆括号
 * 4.0.3
 
   去除ChooseListDialog中iconStyle的配置
