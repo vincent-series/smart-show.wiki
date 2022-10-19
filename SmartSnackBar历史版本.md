@@ -1,3 +1,6 @@
+* 4.0.7
+  
+  升级common lib。
 * 4.0.6
 
   show api 优化，便于java项目调用。
