@@ -1,3 +1,6 @@
+* 4.0.5
+
+  升级common lib。
 * 4.0.4
 
   修复bug：是否使用system window toast，对于api 23以下需判断是否具有system alert权限
