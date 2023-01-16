@@ -1,3 +1,6 @@
+* 4.0.6
+
+  部分设备，如红米k50Pro，无法通过代码清除dialog的dim flog，导致loading dialog无法取消黑色蒙层背景。
 * 4.0.5
 
   升级common lib。
