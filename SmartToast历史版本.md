@@ -1,4 +1,7 @@
 
+* 4.0.7
+  
+  解决与其他库InitializationProvider的冲突
 * 4.0.6
   
   部分设备，如红米k50Pro，无法通过代码清除dialog的dim flag，导致dialog toast策略下，无法取消黑色蒙层背景。
