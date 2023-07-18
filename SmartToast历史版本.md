@@ -1,4 +1,7 @@
 
+* 4.0.8
+  
+  解决toast long duration无效的问题
 * 4.0.7
   
   解决与其他库InitializationProvider的冲突
