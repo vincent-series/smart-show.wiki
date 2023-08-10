@@ -1,8 +1,8 @@
 * 4.1.0
   
-  1.升级common lib
-  2.大幅重构代码
-  3. 当内部采用dialog显示toast时，如果显示toast的同时finish 当前activity或跳转新的activity，toast不显示的问题，框架内部解决，不再需要使用者配置target page等。
+  1.升级common lib<br/>
+  2.大幅重构代码<br/>
+  3. 当内部采用dialog显示toast时，如果显示toast的同时finish 当前activity或跳转新的activity，toast不显示的问题，框架内部解决，不再需要使用者配置target page等。<br/>
 * 4.0.8
   
   解决toast long duration无效的问题
