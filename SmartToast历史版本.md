@@ -1,3 +1,6 @@
+* 4.1.1
+  
+  将classic toast得msg view的gravity设为center
 * 4.1.0
   
   升级common lib<br/>
