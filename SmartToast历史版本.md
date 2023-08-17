@@ -1,3 +1,6 @@
+* 4.1.2
+  
+  调整classic toast的布局
 * 4.1.1
   
   将classic toast得msg view的gravity设为center
