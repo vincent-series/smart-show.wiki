@@ -1,3 +1,10 @@
+* 4.1.1
+
+  升级common lib
+  重构部分代码
+* 4.1.0
+
+  api重构，对java用户更友好
 * 4.0.7
 
   解决与其他库InitializationProvider的冲突
