@@ -1,3 +1,7 @@
+* 4.1.3
+  
+  升级common lib
+  重构部分代码
 * 4.1.2
   
   调整classic toast的布局
