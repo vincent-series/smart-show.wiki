@@ -95,3 +95,19 @@ SmartDialog.builderOfNotification()
         .build(activity)
         .show();
 ```
+### 设置是否dim（显示时周围背景是否变暗）
+```java
+SmartDialog.builderOfNotification()
+        //默认为true，也就是常见的配置，dialog显示时，周围背景是灰色蒙层
+        .dimBehind(true)
+        .build(activity)
+        .show();
+```
+### 设置是否可通过BACK建取消
+```java
+SmartDialog.builderOfNotification()
+        //默认为true
+        .cancelable(true)
+        .build(activity)
+        .show();
+```
