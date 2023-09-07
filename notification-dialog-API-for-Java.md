@@ -60,3 +60,38 @@ SmartDialog.builderOfNotification()
         .build(activity)
         .show();
 ```
+### 设置确定按钮的文本
+```java
+SmartDialog.builderOfNotification()
+        .confirmBtnLabel("确定")
+        .build(activity)
+        .show();
+```
+或者，
+```java
+SmartDialog.builderOfNotification()
+        .confirmBtnLabelResource(R.string.confirm_label)
+        .build(activity)
+        .show();
+```
+### 设置确定按钮的文本风格
+```java
+SmartDialog.builderOfNotification()
+        //颜色，大小（单位sp），是否加粗
+        .confirmBtnLabelStyle(Color.BLUE,14,false)
+        .build(activity)
+        .show();
+```
+### 设置确定按钮监听器
+可以不设置监听器，默认监听器的效果是隐藏对话框。如想设置监听器，则通过函数confirmBtnListener：
+```java
+SmartDialog.builderOfNotification()
+        .confirmBtnListener(dialog -> {
+            //do something
+            //...
+            dialog.dismiss();
+            return Unit.INSTANCE;
+        })
+        .build(activity)
+        .show();
+```
