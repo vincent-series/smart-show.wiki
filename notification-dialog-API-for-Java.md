@@ -103,7 +103,7 @@ SmartDialog.builderOfNotification()
         .build(activity)
         .show();
 ```
-### 设置是否可通过BACK建取消
+### 设置是否可通过BACK键取消
 ```java
 SmartDialog.builderOfNotification()
         //默认为true
