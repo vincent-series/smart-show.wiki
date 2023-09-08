@@ -111,3 +111,36 @@ SmartDialog.builderOfNotification()
         .build(activity)
         .show();
 ```
+### 设置是否可通过触碰周边区域取消dialog
+```java
+SmartDialog.builderOfNotification()
+        //默认false
+        .cancelOnTouchOutside(false)
+        .build(activity)
+        .show();
+```
+### dialog显示监听器
+```java
+SmartDialog.builderOfNotification()
+        .dialogShowListener(dialog -> {
+            //do something
+        })
+```
+### dialog隐藏监听器
+```java
+SmartDialog.builderOfNotification()
+        .dialogDismissListener(dialog -> {
+            //do something
+        })
+        .build(activity)
+        .show();
+```
+### dialoig取消监听器
+```java
+SmartDialog.builderOfNotification()
+        .dialogCancelListener(dialog -> {
+            //do something
+        })
+        .build(activity)
+        .show();
+```
