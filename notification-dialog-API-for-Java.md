@@ -18,6 +18,7 @@
   * [dialoig取消监听器](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#dialoig%E5%8F%96%E6%B6%88%E7%9B%91%E5%90%AC%E5%99%A8)
 ## 快速上手
 ### 创建并显示dialog
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfNotification()
         .message("I'm a notification")
