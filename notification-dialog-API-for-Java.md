@@ -26,6 +26,7 @@ SmartDialog.builderOfNotification()
         .show();
 ```
 ### 复用dialog
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 NotificationDialogFacade.Handle handle = SmartDialog.builderOfNotification()
         .message("I'm a notification")
@@ -36,6 +37,7 @@ handle.show();
 ```
 ## 详细API
 ### 设置title
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfNotification()
         .title("title")
@@ -50,6 +52,7 @@ SmartDialog.builderOfNotification()
         .show();
 ```
 ### 设置title的文本风格
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfNotification()
         //颜色，大小（单位sp），是否加粗
@@ -58,6 +61,7 @@ SmartDialog.builderOfNotification()
         .show();
 ```
 ### 设置message
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfNotification()
         .message("I'm a notification")
@@ -72,6 +76,7 @@ SmartDialog.builderOfNotification()
         .show();
 ```
 ### 设置message的文本风格
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfNotification()
         //颜色，大小（单位sp），是否加粗
@@ -80,6 +85,7 @@ SmartDialog.builderOfNotification()
         .show();
 ```
 ### 设置确定按钮的文本
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfNotification()
         .confirmBtnLabel("确定")
@@ -94,6 +100,7 @@ SmartDialog.builderOfNotification()
         .show();
 ```
 ### 设置确定按钮的文本风格
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfNotification()
         //颜色，大小（单位sp），是否加粗
@@ -102,6 +109,7 @@ SmartDialog.builderOfNotification()
         .show();
 ```
 ### 设置确定按钮监听器
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 可以不设置监听器，默认监听器的效果是隐藏对话框。如想设置监听器，则通过函数confirmBtnListener：
 ```java
 SmartDialog.builderOfNotification()
@@ -115,6 +123,7 @@ SmartDialog.builderOfNotification()
         .show();
 ```
 ### 设置是否dim（显示时周围背景是否变暗）
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfNotification()
         //默认为true，也就是常见的配置，dialog显示时，周围背景是灰色蒙层
@@ -123,6 +132,7 @@ SmartDialog.builderOfNotification()
         .show();
 ```
 ### 设置是否可通过BACK键取消
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfNotification()
         //默认为true
@@ -131,6 +141,7 @@ SmartDialog.builderOfNotification()
         .show();
 ```
 ### 设置是否可通过触碰周边区域取消dialog
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfNotification()
         //默认false
@@ -139,6 +150,7 @@ SmartDialog.builderOfNotification()
         .show();
 ```
 ### dialog显示监听器
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfNotification()
         .dialogShowListener(dialog -> {
@@ -146,6 +158,7 @@ SmartDialog.builderOfNotification()
         })
 ```
 ### dialog隐藏监听器
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfNotification()
         .dialogDismissListener(dialog -> {
@@ -155,6 +168,7 @@ SmartDialog.builderOfNotification()
         .show();
 ```
 ### dialoig取消监听器
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfNotification()
         .dialogCancelListener(dialog -> {
