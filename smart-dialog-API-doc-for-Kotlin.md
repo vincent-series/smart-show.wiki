@@ -1,4 +1,4 @@
-## Smart Dialog API DOC
+## 内置Dialog
 * [NotificationDialog](https://github.com/vincent-series/smart-show/wiki/NotificationDialog)
 * [EnsureDialog](https://github.com/vincent-series/smart-show/wiki/EnsureDialog)
 * [InputTextDialog](https://github.com/vincent-series/smart-show/wiki/InputTextDialog)
@@ -6,3 +6,4 @@
 * [ClickListDialog](https://github.com/vincent-series/smart-show/wiki/ClickListDialog)
 * [ChooseListDialog](https://github.com/vincent-series/smart-show/wiki/ChooseListDialog)
 * [LoadingDialog](https://github.com/vincent-series/smart-show/wiki/LoadingDialog)
+## 自定义Dialog
