@@ -1,3 +1,20 @@
+* [快速上手](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B)
+  * [创建并显示dialog](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E5%88%9B%E5%BB%BA%E5%B9%B6%E6%98%BE%E7%A4%BAdialog)
+  * [复用dialog](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E5%A4%8D%E7%94%A8dialog)
+* [详细API](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E8%AF%A6%E7%BB%86api)
+  * [设置title](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E8%AE%BE%E7%BD%AEtitle)
+  * [设置title的文本风格](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E8%AE%BE%E7%BD%AEtitle%E7%9A%84%E6%96%87%E6%9C%AC%E9%A3%8E%E6%A0%BC)
+  * [设置message](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E8%AE%BE%E7%BD%AEmessage)
+  * [设置message的文本风格](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E8%AE%BE%E7%BD%AEmessage%E7%9A%84%E6%96%87%E6%9C%AC%E9%A3%8E%E6%A0%BC)
+  * [设置确定按钮的文本风格](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E8%AE%BE%E7%BD%AE%E7%A1%AE%E5%AE%9A%E6%8C%89%E9%92%AE%E7%9A%84%E6%96%87%E6%9C%AC)](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E5%88%9B%E5%BB%BA%E5%B9%B6%E6%98%BE%E7%A4%BAdialog)
+  * [创建并显示dialog](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E5%88%9B%E5%BB%BA%E5%B9%B6%E6%98%BE%E7%A4%BAdialog)
+  * [创建并显示dialog](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E5%88%9B%E5%BB%BA%E5%B9%B6%E6%98%BE%E7%A4%BAdialog)
+  * [创建并显示dialog](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E5%88%9B%E5%BB%BA%E5%B9%B6%E6%98%BE%E7%A4%BAdialog)
+  * [创建并显示dialog](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E5%88%9B%E5%BB%BA%E5%B9%B6%E6%98%BE%E7%A4%BAdialog)
+  * [创建并显示dialog](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E5%88%9B%E5%BB%BA%E5%B9%B6%E6%98%BE%E7%A4%BAdialog)
+  * [创建并显示dialog](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E5%88%9B%E5%BB%BA%E5%B9%B6%E6%98%BE%E7%A4%BAdialog)
+  * [创建并显示dialog](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E5%88%9B%E5%BB%BA%E5%B9%B6%E6%98%BE%E7%A4%BAdialog)
+  * [创建并显示dialog](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E5%88%9B%E5%BB%BA%E5%B9%B6%E6%98%BE%E7%A4%BAdialog)
 ## 快速上手
 ### 创建并显示dialog
 ```java
