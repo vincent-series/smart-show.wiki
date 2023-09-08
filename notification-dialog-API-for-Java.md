@@ -115,7 +115,6 @@ SmartDialog.builderOfNotification()
 SmartDialog.builderOfNotification()
         .confirmBtnListener(dialog -> {
             //do something
-            //...
             dialog.dismiss();
             return Unit.INSTANCE;
         })
