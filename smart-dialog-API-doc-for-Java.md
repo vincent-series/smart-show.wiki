@@ -1,0 +1,9 @@
+## 内置Dialog
+* [NotificationDialog](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java)
+* [EnsureDialog]()
+* [InputTextDialog]()
+* [InputNumberDialog]()
+* [ClickListDialog]()
+* [ChooseListDialog]()
+* [LoadingDialog]()
+## 自定义Dialog
