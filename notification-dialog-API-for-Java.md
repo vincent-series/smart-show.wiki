@@ -12,9 +12,9 @@
   * [设置是否dim（显示时周围背景是否变暗）](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E8%AE%BE%E7%BD%AE%E6%98%AF%E5%90%A6dim%E6%98%BE%E7%A4%BA%E6%97%B6%E5%91%A8%E5%9B%B4%E8%83%8C%E6%99%AF%E6%98%AF%E5%90%A6%E5%8F%98%E6%9A%97)
   * [设置是否可通过BACK键取消](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E8%AE%BE%E7%BD%AE%E6%98%AF%E5%90%A6%E5%8F%AF%E9%80%9A%E8%BF%87back%E9%94%AE%E5%8F%96%E6%B6%88)
   * [设置是否可通过触碰周边区域取消dialog](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E8%AE%BE%E7%BD%AE%E6%98%AF%E5%90%A6%E5%8F%AF%E9%80%9A%E8%BF%87%E8%A7%A6%E7%A2%B0%E5%91%A8%E8%BE%B9%E5%8C%BA%E5%9F%9F%E5%8F%96%E6%B6%88dialog)
-  * [创建并显示dialog](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E5%88%9B%E5%BB%BA%E5%B9%B6%E6%98%BE%E7%A4%BAdialog)
-  * [创建并显示dialog](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E5%88%9B%E5%BB%BA%E5%B9%B6%E6%98%BE%E7%A4%BAdialog)
-  * [创建并显示dialog](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E5%88%9B%E5%BB%BA%E5%B9%B6%E6%98%BE%E7%A4%BAdialog)
+  * [dialog显示监听器](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#dialog%E6%98%BE%E7%A4%BA%E7%9B%91%E5%90%AC%E5%99%A8)
+  * [dialog隐藏监听器](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#dialog%E9%9A%90%E8%97%8F%E7%9B%91%E5%90%AC%E5%99%A8)
+  * [dialoig取消监听器](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#dialoig%E5%8F%96%E6%B6%88%E7%9B%91%E5%90%AC%E5%99%A8)
 ## 快速上手
 ### 创建并显示dialog
 ```java
