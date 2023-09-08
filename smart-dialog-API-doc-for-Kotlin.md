@@ -1,6 +1,6 @@
 ## 内置Dialog
 * [NotificationDialog](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Kotlin)
-* [EnsureDialog]()
+* [EnsureDialog](https://github.com/vincent-series/smart-show/wiki/ensure-dialog-API-for-Kotlin)
 * [InputTextDialog]()
 * [InputNumberDialog]()
 * [ClickListDialog]()
