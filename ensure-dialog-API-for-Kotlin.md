@@ -120,6 +120,42 @@ SmartDialog.builderOfEnsure()
 .build(activity)
 .show()
 ```
+### 设置确定按钮的文本
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/ensure-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
+```kotlin
+SmartDialog.builderOfEnsure()
+.confirmBtnLabel("确定")
+.build(activity)
+.show()
+```
+或者，
+```kotlin
+SmartDialog.builderOfEnsure()
+.CancelBtnLabelResource(R.string.cancel_label)
+.build(activity)
+.show()
+```
+### 设置确定按钮的文本风格
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/ensure-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
+```kotlin
+SmartDialog.builderOfEnsure()
+//颜色，大小（单位sp），是否加粗
+.CancelBtnLabelStyle(Color.BLUE,14f,false)
+.build(activity)
+.show()
+```
+### 设置确定按钮监听器
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/ensure-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
+可以不设置监听器，默认监听器的效果是隐藏对话框。如想设置监听器，则通过函数confirmBtnListener：
+```kotlin
+SmartDialog.builderOfEnsure()
+.CancelBtnListener {
+    //do something
+    it.dismiss()
+}
+.build(activity)
+.show()
+```
 ### 设置是否dim（显示时周围背景是否变暗）
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/ensure-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
