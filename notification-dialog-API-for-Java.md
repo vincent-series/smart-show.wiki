@@ -1,12 +1,12 @@
 ## 快速上手
-### 创建并显示NotificationDialog
+### 创建并显示dialog
 ```java
 SmartDialog.builderOfNotification()
         .message("I'm a notification")
         .build(activity)
         .show();
 ```
-### 复用NotificationDialog
+### 复用dialog
 ```java
 NotificationDialogFacade.Handle handle = SmartDialog.builderOfNotification()
         .message("I'm a notification")
