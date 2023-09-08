@@ -115,7 +115,6 @@ SmartDialog.builderOfNotification()
 SmartDialog.builderOfNotification()
     .confirmBtnListener {
         //do something
-        //...
         it.dismiss()
     }
     .build(activity)
