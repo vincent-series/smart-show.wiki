@@ -1,3 +1,4 @@
+## 目录导航
 * 快速上手
   * [创建并显示dialog](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E5%88%9B%E5%BB%BA%E5%B9%B6%E6%98%BE%E7%A4%BAdialog)
   * [复用dialog](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E5%A4%8D%E7%94%A8dialog)
