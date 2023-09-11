@@ -1,9 +1,11 @@
 ## 内置Dialog
-* [NotificationDialog](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Kotlin)
+* [NotificationDialog](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Kotlin)<br/>
+  通知对话框，显示一条通知消息。
 * [EnsureDialog](https://github.com/vincent-series/smart-show/wiki/ensure-dialog-API-for-Kotlin)
 * [InputTextDialog]()
 * [InputNumberDialog]()
 * [ClickListDialog]()
-* [ChooseListDialog](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Kotlin)
+* [ChooseListDialog](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Kotlin)<br/>
+  列表选择对话框，支持单选和多选。
 * [LoadingDialog]()
 ## 自定义Dialog
