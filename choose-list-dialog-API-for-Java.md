@@ -245,7 +245,8 @@ SmartDialog.builderOfChooseList()
         .cancelBtnListener(new CancelBtnListener() {
             @Override
             public void onCancelBtnClicked(DialogInterface dialog) {
-        
+                //do something
+                dialog.dismiss();
             }
         })
         .build(activity)
