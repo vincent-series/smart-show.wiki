@@ -252,7 +252,6 @@ SmartDialog.builderOfChooseList()
         .build(activity)
         .show();
 ```
-```
 ### 设置是否dim（显示时周围背景是否变暗）
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
