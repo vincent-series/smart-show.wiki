@@ -1,3 +1,4 @@
+[回到API首页](https://github.com/vincent-series/smart-show/wiki/smart-dialog-API-doc-for-Java)
 ## 目录导航
 * 快速上手
   * [创建并显示dialog](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Java#%E5%88%9B%E5%BB%BA%E5%B9%B6%E6%98%BE%E7%A4%BAdialog)
@@ -29,29 +30,29 @@
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfChooseList()
-    .title("请选择语言")
-    .items(listOf("Java", "Kotlin", "C", "C++", "C#", "Html"))
-    .confirmBtnListener { dialog, chosenItems ->
-        dialog.dismiss()
-        SmartToast.classic().showInCenter(chosenItems.toString())
-    }
-    .build(activity)
-    .show()
+        .title("请选择语言")
+        .items(Arrays.asList("Java", "Kotlin", "C", "C++", "C#", "Html"))
+        .confirmBtnListener((ItemChosenListener) (dialog, chosenItems) -> {
+            dialog.dismiss();
+            SmartToast.classic().showInCenter(chosenItems.toString());
+        })
+        .build(activity)
+        .show();
 ```
 ### 复用dialog
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
-val handle = SmartDialog.builderOfChooseList()
-    .title("请选择语言")
-    .items(listOf("Java", "Kotlin", "C", "C++", "C#", "Html"))
-    .confirmBtnListener { dialog, chosenItems ->
-        dialog.dismiss()
-        SmartToast.classic().showInCenter(chosenItems.toString())
-    }
-    .build(activity)
+ChooseListDialogFacade.Handle handle = SmartDialog.builderOfChooseList()
+        .title("请选择语言")
+        .itemsResource(R.array.test_dialog_in_fragment_items)
+        .confirmBtnListener((ItemChosenListener) (dialog, chosenItems) -> {
+            dialog.dismiss();
+            SmartToast.classic().showInCenter(chosenItems.toString());
+        })
+        .build(activity);
 ```
 ```java
-handle.show()
+handle.show();
 ```
 ## 详细API
 ### 设置title
@@ -60,14 +61,14 @@ handle.show()
 SmartDialog.builderOfChooseList()
 .title("title")
 .build(activity)
-.show()
+.show();
 ```
 或者，
 ```java
 SmartDialog.builderOfChooseList()
 .titleResource(R.string.choose_list_title)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置title的文本风格
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -76,22 +77,22 @@ SmartDialog.builderOfChooseList()
     //颜色，大小（单位sp），是否加粗
     .titleStyle(Color.BLUE,18f,false)
     .build(activity)
-    .show()
+    .show();
 ```
 ### 设置列表项
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfChooseList()
-    .items(listOf("Java", "Kotlin", "C", "C++", "C#", "Html"))
-    .build(activity)
-    .show()
+        .items(Arrays.asList("Java", "Kotlin", "C", "C++", "C#", "Html"))
+        .build(activity)
+        .show();
 ```
 或者，
 ```java
 SmartDialog.builderOfChooseList()
-    .itemsResource(R.array.choose_list_items)
-    .build(activity)
-    .show()
+        .itemsResource(R.array.choose_list_items)
+        .build(activity)
+        .show();
 ```
 ### 设置列表项的文本风格
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -100,7 +101,7 @@ SmartDialog.builderOfChooseList()
     //颜色，大小（sp），是否加粗
     .itemLabelStyle(Color.parseColor("#333333"), 14f, false)
     .build(activity)
-    .show()
+    .show();
 ```
 ### 设置列表项的文本是否居中显示
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
@@ -109,7 +110,7 @@ SmartDialog.builderOfChooseList()
 SmartDialog.builderOfChooseList()
     .itemCenter(false)
     .build(activity)
-    .show()
+    .show();
 ```
 ### 设置列表项是单选还是多选
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
@@ -118,16 +119,16 @@ SmartDialog.builderOfChooseList()
     //默认为true，即单选，false表示多选
     .singleChoice(false)
     .build(activity)
-    .show()
+    .show();
 ```
 ### 设置默认选中的项
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
 默认选中第一项
 ```java
 SmartDialog.builderOfChooseList()
-    .defaultChosenPos(listOf(0))
-    .build(activity)
-    .show()
+        .defaultChosenPos(Arrays.asList(0))
+        .build(activity)
+        .show();
 ```
 ### 设置选中图标位于列表项文本的左侧还是右侧
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
@@ -136,7 +137,7 @@ SmartDialog.builderOfChooseList()
 SmartDialog.builderOfChooseList()
     .iconPosition(IconPosition.LEFT)
     .build(activity)
-    .show()
+    .show();
 ```
 ### 设置选中图标的主题色
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
@@ -145,14 +146,14 @@ SmartDialog.builderOfChooseList()
 SmartDialog.builderOfChooseList()
     .iconColor(Color.BLUE)
     .build(activity)
-    .show()
+    .show();
 ```
 或者，
 ```java
 SmartDialog.builderOfChooseList()
     .iconColorResource(R.color.colorPrimary)
     .build(activity)
-    .show()
+    .show();
 ```
 ### 设置确定按钮的文本
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
@@ -161,14 +162,14 @@ SmartDialog.builderOfChooseList()
 SmartDialog.builderOfChooseList()
     .confirmBtnLabel("确定")
     .build(activity)
-    .show()
+    .show();
 ```
 或者，
 ```java
 SmartDialog.builderOfChooseList()
     .confirmBtnLabelResource(R.string.confirm_btn_label)
     .build(activity)
-    .show()
+    .show();
 ```
 ### 设置确定按钮的文本风格
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -177,18 +178,31 @@ SmartDialog.builderOfChooseList()
 //颜色，大小（单位sp），是否加粗
 .confirmBtnLabelStyle(Color.BLUE,14f,false)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置确定按钮监听器
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
 ```java
 SmartDialog.builderOfChooseList()
-    .confirmBtnListener { dialog, chosenItems -> 
-        dialog.dismiss()
-        //do something
-    }
-    .build(activity)
-    .show()
+        .confirmBtnListener((ItemChosenListener) (dialog, chosenItems) -> {
+            dialog.dismiss();
+            //do something
+        })
+        .build(activity)
+        .show();
+```
+或者，
+```java
+SmartDialog.builderOfChooseList()
+        .confirmBtnListener(new ItemChosenListener() {
+            @Override
+            public void onItemChosen(DialogInterface dialog, List<ChosenItem> chosenItems) {
+                dialog.dismiss();
+                //do something  
+            }
+        })
+        .build(activity)
+        .show();
 ```
 ### 设置取消按钮的文本
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -196,14 +210,14 @@ SmartDialog.builderOfChooseList()
 SmartDialog.builderOfChooseList()
 .cancelBtnLabel("取消")
 .build(activity)
-.show()
+.show();
 ```
 或者，
 ```java
 SmartDialog.builderOfChooseList()
 .cancelBtnLabelResource(R.string.cancel_btn_label)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置取消按钮的文本风格
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -212,19 +226,31 @@ SmartDialog.builderOfChooseList()
 //颜色，大小（单位sp），是否加粗
 .cancelBtnLabelStyle(Color.BLUE,14f,false)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置取消按钮监听器
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
 可以不设置监听器，默认监听器的效果是隐藏对话框。如想设置监听器，则通过函数confirmBtnListener：
 ```java
 SmartDialog.builderOfChooseList()
-.cancelBtnListener {
-    //do something
-    it.dismiss()
-}
-.build(activity)
-.show()
+        .cancelBtnListener((CancelBtnListener) dialog -> {
+            //do something
+            dialog.dismiss();
+        })
+        .build(activity)
+        .show();
+或者，
+```java
+SmartDialog.builderOfChooseList()
+        .cancelBtnListener(new CancelBtnListener() {
+            @Override
+            public void onCancelBtnClicked(DialogInterface dialog) {
+        
+            }
+        })
+        .build(activity)
+        .show();
+```
 ```
 ### 设置是否dim（显示时周围背景是否变暗）
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -233,7 +259,7 @@ SmartDialog.builderOfChooseList()
 //默认为true，也就是常见的配置，dialog显示时，周围背景是灰色蒙层
 .dimBehind(true)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置是否可通过BACK键取消
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -242,7 +268,7 @@ SmartDialog.builderOfChooseList()
 //默认为true
 .cancelable(true)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置是否可通过触碰周边区域取消dialog
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -251,35 +277,35 @@ SmartDialog.builderOfChooseList()
 //默认false
 .cancelOnTouchOutside(false)
 .build(activity)
-.show()
+.show();
 ```
 ### dialog显示监听器
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfChooseList()
-    .dialogShowListener {
-        //do something
-    }
-    .build(activity)
-    .show()
+        .dialogShowListener(dialog -> {
+            //do something
+        })
+        .build(activity)
+        .show();
 ```
 ### dialog隐藏监听器
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfChooseList()
-    .dialogDismissListener {
-        //do something
-    }
-    .build(activity)
-    .show()
+        .dialogDismissListener(dialog -> {
+            //do something
+        })
+        .build(activity)
+        .show();
 ```
 ### dialoig取消监听器
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfChooseList()
-    .dialogCancelListener {
-        //do something
-    }
-    .build(activity)
-    .show()
+        .dialogCancelListener(dialog -> {
+            //do something
+        })
+        .build(activity)
+        .show();
 ```
