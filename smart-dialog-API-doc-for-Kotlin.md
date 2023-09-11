@@ -7,5 +7,6 @@
 * [ClickListDialog]()
 * [ChooseListDialog](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Kotlin)<br/>
   列表选择对话框，支持单选和多选。
-* [LoadingDialog]()
+* [LoadingDialog](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin)<br/>
+  加载对话框。
 ## 自定义Dialog
