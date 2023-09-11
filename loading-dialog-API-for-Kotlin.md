@@ -1,0 +1,140 @@
+[回到API首页](https://github.com/vincent-series/smart-show/wiki/smart-dialog-API-doc-for-Kotlin)
+## 目录导航
+* 快速上手
+  * [创建并显示dialog](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin#%E5%88%9B%E5%BB%BA%E5%B9%B6%E6%98%BE%E7%A4%BAdialog)
+  * [复用dialog](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin#%E5%A4%8D%E7%94%A8dialog)
+* 详细API
+  * [设置title](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AEtitle)
+  * [设置title的文本风格](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AEtitle%E7%9A%84%E6%96%87%E6%9C%AC%E9%A3%8E%E6%A0%BC)
+  * [设置列表项](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E5%88%97%E8%A1%A8%E9%A1%B9)
+  * [设置列表项的文本风格](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E5%88%97%E8%A1%A8%E9%A1%B9%E7%9A%84%E6%96%87%E6%9C%AC%E9%A3%8E%E6%A0%BC)
+  * [设置列表项文本是否居中显示](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E5%88%97%E8%A1%A8%E9%A1%B9%E7%9A%84%E6%96%87%E6%9C%AC%E6%98%AF%E5%90%A6%E5%B1%85%E4%B8%AD%E6%98%BE%E7%A4%BA)
+  * [设置列表项是单选还是多选](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E5%88%97%E8%A1%A8%E9%A1%B9%E6%98%AF%E5%8D%95%E9%80%89%E8%BF%98%E6%98%AF%E5%A4%9A%E9%80%89)
+  * [设置默认选中的列表项](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E9%BB%98%E8%AE%A4%E9%80%89%E4%B8%AD%E7%9A%84%E9%A1%B9)
+  * [设置选中图标位于列表项文本的左侧还是右侧](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E9%80%89%E4%B8%AD%E5%9B%BE%E6%A0%87%E4%BD%8D%E4%BA%8E%E5%88%97%E8%A1%A8%E9%A1%B9%E6%96%87%E6%9C%AC%E7%9A%84%E5%B7%A6%E4%BE%A7%E8%BF%98%E6%98%AF%E5%8F%B3%E4%BE%A7)
+  * [设置选中图标的主题色](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E9%80%89%E4%B8%AD%E5%9B%BE%E6%A0%87%E7%9A%84%E4%B8%BB%E9%A2%98%E8%89%B2)
+  * [设置确定按钮的文本](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E7%A1%AE%E5%AE%9A%E6%8C%89%E9%92%AE%E7%9A%84%E6%96%87%E6%9C%AC)
+  * [设置确定按钮的文本风格](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E7%A1%AE%E5%AE%9A%E6%8C%89%E9%92%AE%E7%9A%84%E6%96%87%E6%9C%AC%E9%A3%8E%E6%A0%BC)
+  * [设置确定按钮监听器](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E7%A1%AE%E5%AE%9A%E6%8C%89%E9%92%AE%E7%9B%91%E5%90%AC%E5%99%A8)
+  * [设置取消按钮的文本](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E5%8F%96%E6%B6%88%E6%8C%89%E9%92%AE%E7%9A%84%E6%96%87%E6%9C%AC)
+  * [设置取消按钮的文本风格](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E5%8F%96%E6%B6%88%E6%8C%89%E9%92%AE%E7%9A%84%E6%96%87%E6%9C%AC%E9%A3%8E%E6%A0%BC)
+  * [设置取消按钮监听器](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E5%8F%96%E6%B6%88%E6%8C%89%E9%92%AE%E7%9B%91%E5%90%AC%E5%99%A8)
+  * [设置是否dim（显示时周围背景是否变暗）](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E6%98%AF%E5%90%A6dim%E6%98%BE%E7%A4%BA%E6%97%B6%E5%91%A8%E5%9B%B4%E8%83%8C%E6%99%AF%E6%98%AF%E5%90%A6%E5%8F%98%E6%9A%97)
+  * [设置是否可通过BACK键取消](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E6%98%AF%E5%90%A6%E5%8F%AF%E9%80%9A%E8%BF%87back%E9%94%AE%E5%8F%96%E6%B6%88)
+  * [设置是否可通过触碰周边区域取消dialog](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E6%98%AF%E5%90%A6%E5%8F%AF%E9%80%9A%E8%BF%87%E8%A7%A6%E7%A2%B0%E5%91%A8%E8%BE%B9%E5%8C%BA%E5%9F%9F%E5%8F%96%E6%B6%88dialog)
+  * [dialog显示监听器](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin#dialog%E6%98%BE%E7%A4%BA%E7%9B%91%E5%90%AC%E5%99%A8)
+  * [dialog隐藏监听器](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin#dialog%E9%9A%90%E8%97%8F%E7%9B%91%E5%90%AC%E5%99%A8)
+  * [dialoig取消监听器](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin#dialoig%E5%8F%96%E6%B6%88%E7%9B%91%E5%90%AC%E5%99%A8)
+## 快速上手
+### 创建并显示dialog
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
+```kotlin
+SmartDialog.builderOfLoading()
+    .message("正在加载")
+    .boxSize(BoxSize.LARGE)
+    .build(activity)
+    .show()
+```
+### 复用dialog
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
+```kotlin
+val handle = SmartDialog.builderOfLoading()
+    .message("正在加载")
+    .boxSize(BoxSize.LARGE)
+    .build(activity)
+handle.show()
+```
+```kotlin
+handle.show()
+```
+## 详细API
+### 设置加载提示文本
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
+```kotlin
+SmartDialog.builderOfLoading()
+    .message("正在加载")
+    .build(activity)
+    .show()
+```
+或者，
+```kotlin
+SmartDialog.builderOfLoading()
+    .messageResource(R.string.loading_tip)
+    .build(activity)
+    .show()
+```
+### 设置加载提示文本风格
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
+```kotlin
+SmartDialog.builderOfLoading()
+    //颜色，大小（sp），是否加粗
+    .messageStyle(Color.WHITE,15f,false)
+    .build(activity)
+    .show()
+```
+### 设置加载框的大小
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
+```kotlin
+SmartDialog.builderOfLoading()
+    //BoxSize.LARGE,BoxSize.MIDDLE,BoxSize.SMALL
+    .boxSize(BoxSize.LARGE)
+    .build(activity)
+    .show()
+```
+### 设置是否dim（显示时周围背景是否变暗）
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
+```kotlin
+SmartDialog.builderOfLoading()
+//默认为false
+.dimBehind(false)
+.build(activity)
+.show()
+```
+### 设置是否可通过BACK键取消
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
+```kotlin
+SmartDialog.builderOfLoading()
+//默认为true
+.cancelable(true)
+.build(activity)
+.show()
+```
+### 设置是否可通过触碰周边区域取消dialog
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
+```kotlin
+SmartDialog.builderOfLoading()
+//默认false
+.cancelOnTouchOutside(false)
+.build(activity)
+.show()
+```
+### dialog显示监听器
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
+```kotlin
+SmartDialog.builderOfLoading()
+    .dialogShowListener {
+        //do something
+    }
+    .build(activity)
+    .show()
+```
+### dialog隐藏监听器
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
+```kotlin
+SmartDialog.builderOfLoading()
+    .dialogDismissListener {
+        //do something
+    }
+    .build(activity)
+    .show()
+```
+### dialoig取消监听器
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
+```kotlin
+SmartDialog.builderOfLoading()
+    .dialogCancelListener {
+        //do something
+    }
+    .build(activity)
+    .show()
+```
