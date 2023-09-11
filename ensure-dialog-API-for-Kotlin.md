@@ -127,7 +127,7 @@ SmartDialog.builderOfEnsure()
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/ensure-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 SmartDialog.builderOfEnsure()
-.cancelBtnLabel("确定")
+.cancelBtnLabel("取消")
 .build(activity)
 .show()
 ```
