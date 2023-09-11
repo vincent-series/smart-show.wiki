@@ -8,7 +8,7 @@
   * [设置列表项](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E5%88%97%E8%A1%A8%E9%A1%B9)
   * [设置列表项的文本风格](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E5%88%97%E8%A1%A8%E9%A1%B9%E7%9A%84%E6%96%87%E6%9C%AC%E9%A3%8E%E6%A0%BC)
   * [设置列表项文本是否居中显示](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E5%88%97%E8%A1%A8%E9%A1%B9%E7%9A%84%E6%96%87%E6%9C%AC%E6%98%AF%E5%90%A6%E5%B1%85%E4%B8%AD%E6%98%BE%E7%A4%BA)
-  * [设置列表项是单选还是多选](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E5%88%97%E8%A1%A8%E9%A1%B9%E7%9A%84%E6%96%87%E6%9C%AC%E6%98%AF%E5%90%A6%E5%B1%85%E4%B8%AD%E6%98%BE%E7%A4%BA)
+  * [设置列表项是单选还是多选](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E5%88%97%E8%A1%A8%E9%A1%B9%E6%98%AF%E5%8D%95%E9%80%89%E8%BF%98%E6%98%AF%E5%A4%9A%E9%80%89)
   * [设置默认选中的列表项](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E9%BB%98%E8%AE%A4%E9%80%89%E4%B8%AD%E7%9A%84%E9%A1%B9)
   * [设置选中图标位于列表项文本的左侧还是右侧](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E9%80%89%E4%B8%AD%E5%9B%BE%E6%A0%87%E4%BD%8D%E4%BA%8E%E5%88%97%E8%A1%A8%E9%A1%B9%E6%96%87%E6%9C%AC%E7%9A%84%E5%B7%A6%E4%BE%A7%E8%BF%98%E6%98%AF%E5%8F%B3%E4%BE%A7)
   * [设置选中图标的主题色](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E9%80%89%E4%B8%AD%E5%9B%BE%E6%A0%87%E7%9A%84%E4%B8%BB%E9%A2%98%E8%89%B2)
