@@ -21,15 +21,25 @@
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 SmartDialog.builderOfChooseList()
-    .message("I'm a notification")
+    .title("请选择语言")
+    .items(listOf("Java", "Kotlin", "C", "C++", "C#", "Html"))
+    .confirmBtnListener { dialog, chosenItems ->
+        dialog.dismiss()
+        SmartToast.classic().showInCenter(chosenItems.toString())
+    }
     .build(activity)
     .show()
 ```
 ### 复用dialog
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
-val handle = builderOfChooseList()
-    .message("I'm a notification")
+val handle = SmartDialog.builderOfChooseList()
+    .title("请选择语言")
+    .items(listOf("Java", "Kotlin", "C", "C++", "C#", "Html"))
+    .confirmBtnListener { dialog, chosenItems ->
+        dialog.dismiss()
+        SmartToast.classic().showInCenter(chosenItems.toString())
+    }
     .build(activity)
 ```
 ```kotlin
@@ -47,7 +57,7 @@ SmartDialog.builderOfChooseList()
 或者，
 ```kotlin
 SmartDialog.builderOfChooseList()
-.titleResource(R.string.notification_title)
+.titleResource(R.string.choose_list_title)
 .build(activity)
 .show()
 ```
@@ -60,44 +70,97 @@ SmartDialog.builderOfChooseList()
     .build(activity)
     .show()
 ```
-### 设置message
+### 设置列表项
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 SmartDialog.builderOfChooseList()
-.message("I'm a notification")
-.build(activity)
-.show()
+    .items(listOf("Java", "Kotlin", "C", "C++", "C#", "Html"))
+    .build(activity)
+    .show()
 ```
 或者，
 ```kotlin
 SmartDialog.builderOfChooseList()
-.messageResource(R.string.notification)
-.build(activity)
-.show()
+    .itemsResource(R.array.choose_list_items)
+    .build(activity)
+    .show()
 ```
-### 设置message的文本风格
+### 设置列表项的文本风格
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 SmartDialog.builderOfChooseList()
-    //颜色，大小（单位sp），是否加粗
-    .messageStyle(Color.RED,14f,false)
+    //颜色，大小（sp），是否加粗
+    .itemLabelStyle(Color.parseColor("#333333"), 14f, false)
+    .build(activity)
+    .show()
+```
+### 设置列表项的文本是否居中显示
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
+默认为false，即靠左
+```kotlin
+SmartDialog.builderOfChooseList()
+    .itemCenter(false)
+    .build(activity)
+    .show()
+```
+### 设置列表项是单选还是多选
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
+```kotlin
+SmartDialog.builderOfChooseList()
+    //默认为true，即单选，false表示多选
+    .singleChoice(false)
+    .build(activity)
+    .show()
+```
+### 设置默认选中的项
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
+默认选中第一项
+```kotlin
+SmartDialog.builderOfChooseList()
+    .defaultChosenPos(listOf(0))
+    .build(activity)
+    .show()
+```
+### 设置选中图标位于列表项文本的左侧还是右侧
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
+默认在左侧
+```kotlin
+SmartDialog.builderOfChooseList()
+    .iconPosition(IconPosition.LEFT)
+    .build(activity)
+    .show()
+```
+### 设置选中图标的主题色
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
+默认为R.color.colorPrimary
+```kotlin
+SmartDialog.builderOfChooseList()
+    .iconColor(Color.BLUE)
+    .build(activity)
+    .show()
+```
+或者，
+```kotlin
+SmartDialog.builderOfChooseList()
+    .iconColorResource(R.color.colorPrimary)
     .build(activity)
     .show()
 ```
 ### 设置确定按钮的文本
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
+默认为“确定”
 ```kotlin
 SmartDialog.builderOfChooseList()
-.confirmBtnLabel("确定")
-.build(activity)
-.show()
+    .confirmBtnLabel("确定")
+    .build(activity)
+    .show()
 ```
 或者，
 ```kotlin
 SmartDialog.builderOfChooseList()
-.confirmBtnLabelResource(R.string.confirm_label)
-.build(activity)
-.show()
+    .confirmBtnLabelResource(R.string.confirm_btn_label)
+    .build(activity)
+    .show()
 ```
 ### 设置确定按钮的文本风格
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -110,15 +173,50 @@ SmartDialog.builderOfChooseList()
 ```
 ### 设置确定按钮监听器
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
-可以不设置监听器，默认监听器的效果是隐藏对话框。如想设置监听器，则通过函数confirmBtnListener：
 ```kotlin
 SmartDialog.builderOfChooseList()
-    .confirmBtnListener {
+    .confirmBtnListener { dialog, chosenItems -> 
+        dialog.dismiss()
         //do something
-        it.dismiss()
     }
     .build(activity)
     .show()
+```
+### 设置取消按钮的文本
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
+```kotlin
+SmartDialog.builderOfChooseList()
+.cancelBtnLabel("确定")
+.build(activity)
+.show()
+```
+或者，
+```kotlin
+SmartDialog.builderOfChooseList()
+.cancelBtnLabelResource(R.string.cancel_label)
+.build(activity)
+.show()
+```
+### 设置取消按钮的文本风格
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
+```kotlin
+SmartDialog.builderOfChooseList()
+//颜色，大小（单位sp），是否加粗
+.cancelBtnLabelStyle(Color.BLUE,14f,false)
+.build(activity)
+.show()
+```
+### 设置取消按钮监听器
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
+可以不设置监听器，默认监听器的效果是隐藏对话框。如想设置监听器，则通过函数confirmBtnListener：
+```kotlin
+SmartDialog.builderOfChooseList()
+.cancelBtnListener {
+    //do something
+    it.dismiss()
+}
+.build(activity)
+.show()
 ```
 ### 设置是否dim（显示时周围背景是否变暗）
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
