@@ -4,6 +4,6 @@
 * [InputTextDialog]()
 * [InputNumberDialog]()
 * [ClickListDialog]()
-* [ChooseListDialog](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
+* [ChooseListDialog](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Kotlin)
 * [LoadingDialog]()
 ## 自定义Dialog
