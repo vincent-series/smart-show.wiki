@@ -1,23 +1,23 @@
 [回到API首页](https://github.com/vincent-series/smart-show/wiki/smart-dialog-API-doc-for-Kotlin)
 ## 目录导航
 * 快速上手
-  * [创建并显示dialog](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E5%88%9B%E5%BB%BA%E5%B9%B6%E6%98%BE%E7%A4%BAdialog)
-  * [复用dialog](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E5%A4%8D%E7%94%A8dialog)
+  * [创建并显示dialog](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA#%E5%88%9B%E5%BB%BA%E5%B9%B6%E6%98%BE%E7%A4%BAdialog)
+  * [复用dialog](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA#%E5%A4%8D%E7%94%A8dialog)
 * 详细API
-  * [设置title](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AEtitle)
-  * [设置title的文本风格](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AEtitle%E7%9A%84%E6%96%87%E6%9C%AC%E9%A3%8E%E6%A0%BC)
-  * [设置列表项](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E5%88%97%E8%A1%A8%E9%A1%B9)
-  * [设置列表项的文本风格](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E5%88%97%E8%A1%A8%E9%A1%B9%E7%9A%84%E6%96%87%E6%9C%AC%E9%A3%8E%E6%A0%BC)
-  * [设置列表项点击选中监听器](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E5%88%97%E8%A1%A8%E9%A1%B9%E7%82%B9%E5%87%BB%E7%9B%91%E5%90%AC%E5%99%A8)
-  * [设置是否dim（显示时周围背景是否变暗）](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E6%98%AF%E5%90%A6dim%E6%98%BE%E7%A4%BA%E6%97%B6%E5%91%A8%E5%9B%B4%E8%83%8C%E6%99%AF%E6%98%AF%E5%90%A6%E5%8F%98%E6%9A%97)
-  * [设置是否可通过BACK键取消](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E6%98%AF%E5%90%A6%E5%8F%AF%E9%80%9A%E8%BF%87back%E9%94%AE%E5%8F%96%E6%B6%88)
-  * [设置是否可通过触碰周边区域取消dialog](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E6%98%AF%E5%90%A6%E5%8F%AF%E9%80%9A%E8%BF%87%E8%A7%A6%E7%A2%B0%E5%91%A8%E8%BE%B9%E5%8C%BA%E5%9F%9F%E5%8F%96%E6%B6%88dialog)
-  * [dialog显示监听器](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#dialog%E6%98%BE%E7%A4%BA%E7%9B%91%E5%90%AC%E5%99%A8)
-  * [dialog隐藏监听器](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#dialog%E9%9A%90%E8%97%8F%E7%9B%91%E5%90%AC%E5%99%A8)
-  * [dialoig取消监听器](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#dialoig%E5%8F%96%E6%B6%88%E7%9B%91%E5%90%AC%E5%99%A8)
+  * [设置title](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA#%E8%AE%BE%E7%BD%AEtitle)
+  * [设置title的文本风格](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA#%E8%AE%BE%E7%BD%AEtitle%E7%9A%84%E6%96%87%E6%9C%AC%E9%A3%8E%E6%A0%BC)
+  * [设置列表项](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA#%E8%AE%BE%E7%BD%AE%E5%88%97%E8%A1%A8%E9%A1%B9)
+  * [设置列表项的文本风格](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA#%E8%AE%BE%E7%BD%AE%E5%88%97%E8%A1%A8%E9%A1%B9%E7%9A%84%E6%96%87%E6%9C%AC%E9%A3%8E%E6%A0%BC)
+  * [设置列表项点击选中监听器](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA#%E8%AE%BE%E7%BD%AE%E5%88%97%E8%A1%A8%E9%A1%B9%E7%82%B9%E5%87%BB%E7%9B%91%E5%90%AC%E5%99%A8)
+  * [设置是否dim（显示时周围背景是否变暗）](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA#%E8%AE%BE%E7%BD%AE%E6%98%AF%E5%90%A6dim%E6%98%BE%E7%A4%BA%E6%97%B6%E5%91%A8%E5%9B%B4%E8%83%8C%E6%99%AF%E6%98%AF%E5%90%A6%E5%8F%98%E6%9A%97)
+  * [设置是否可通过BACK键取消](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA#%E8%AE%BE%E7%BD%AE%E6%98%AF%E5%90%A6%E5%8F%AF%E9%80%9A%E8%BF%87back%E9%94%AE%E5%8F%96%E6%B6%88)
+  * [设置是否可通过触碰周边区域取消dialog](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA#%E8%AE%BE%E7%BD%AE%E6%98%AF%E5%90%A6%E5%8F%AF%E9%80%9A%E8%BF%87%E8%A7%A6%E7%A2%B0%E5%91%A8%E8%BE%B9%E5%8C%BA%E5%9F%9F%E5%8F%96%E6%B6%88dialog)
+  * [dialog显示监听器](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA#dialog%E6%98%BE%E7%A4%BA%E7%9B%91%E5%90%AC%E5%99%A8)
+  * [dialog隐藏监听器](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA#dialog%E9%9A%90%E8%97%8F%E7%9B%91%E5%90%AC%E5%99%A8)
+  * [dialoig取消监听器](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA#dialoig%E5%8F%96%E6%B6%88%E7%9B%91%E5%90%AC%E5%99%A8)
 ## 快速上手
 ### 创建并显示dialog
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin)
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 SmartDialog.builderOfClickedList()
     .items(listOf("回复", "转发", "私信回复", "复制", "举报"))
@@ -29,7 +29,7 @@ SmartDialog.builderOfClickedList()
     .show()
 ```
 ### 复用dialog
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin)
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 val handle = SmartDialog.builderOfClickedList()
     .items(listOf("回复", "转发", "私信回复", "复制", "举报"))
@@ -44,7 +44,7 @@ handle.show()
 ```
 ## 详细API
 ### 设置title
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin)
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 SmartDialog.builderOfClickedList()
 .title("title")
@@ -59,7 +59,7 @@ SmartDialog.builderOfClickedList()
 .show()
 ```
 ### 设置title的文本风格
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin)
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 SmartDialog.builderOfClickedList()
     //颜色，大小（单位sp），是否加粗
@@ -68,7 +68,7 @@ SmartDialog.builderOfClickedList()
     .show()
 ```
 ### 设置列表项
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin)
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 SmartDialog.builderOfClickedList()
     .items(listOf("回复", "转发", "私信回复", "复制", "举报"))
@@ -83,7 +83,7 @@ SmartDialog.builderOfClickedList()
     .show()
 ```
 ### 设置列表项的文本风格
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin)
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 SmartDialog.builderOfClickedList()
     //颜色，大小（sp），是否加粗
@@ -92,7 +92,7 @@ SmartDialog.builderOfClickedList()
     .show()
 ```
 ### 设置列表项点击监听器
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin)
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 SmartDialog.builderOfClickedList()
     .itemClickedListener { dialog, clickedItem ->
@@ -103,7 +103,7 @@ SmartDialog.builderOfClickedList()
     .show()
 ```
 ### 设置是否dim（显示时周围背景是否变暗）
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin)
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 SmartDialog.builderOfClickedList()
 //默认为true，也就是常见的配置，dialog显示时，周围背景是灰色蒙层
@@ -112,7 +112,7 @@ SmartDialog.builderOfClickedList()
 .show()
 ```
 ### 设置是否可通过BACK键取消
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin)
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 SmartDialog.builderOfClickedList()
 //默认为true
@@ -121,7 +121,7 @@ SmartDialog.builderOfClickedList()
 .show()
 ```
 ### 设置是否可通过触碰周边区域取消dialog
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin)
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 SmartDialog.builderOfClickedList()
 //默认false
@@ -130,7 +130,7 @@ SmartDialog.builderOfClickedList()
 .show()
 ```
 ### dialog显示监听器
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin)
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 SmartDialog.builderOfClickedList()
     .dialogShowListener {
@@ -140,7 +140,7 @@ SmartDialog.builderOfClickedList()
     .show()
 ```
 ### dialog隐藏监听器
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin)
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 SmartDialog.builderOfClickedList()
     .dialogDismissListener {
@@ -150,7 +150,7 @@ SmartDialog.builderOfClickedList()
     .show()
 ```
 ### dialoig取消监听器
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin)
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 SmartDialog.builderOfClickedList()
     .dialogCancelListener {
