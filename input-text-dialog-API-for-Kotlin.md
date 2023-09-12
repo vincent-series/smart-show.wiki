@@ -82,7 +82,7 @@ SmartDialog.builderOfInputText()
 ```
 ### 设置默认填充的文本
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
-默认填充的文本并不hint，默认填充文本时dialog显示时，输入框内默认已填充的文本，可编辑，可删除。
+默认填充的文本并不hint，默认填充文本是指dialog显示时，输入框内默认已填充的文本，可编辑，可删除。
 ```kotlin
 SmartDialog.builderOfInputText()
     .defaultFilledText("默认填充的文本")
