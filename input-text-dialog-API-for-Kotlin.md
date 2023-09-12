@@ -8,7 +8,7 @@
   * [设置title的文本风格](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AEtitle%E7%9A%84%E6%96%87%E6%9C%AC%E9%A3%8E%E6%A0%BC)
   * [设置默认填充的文本](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E9%BB%98%E8%AE%A4%E5%A1%AB%E5%85%85%E7%9A%84%E6%96%87%E6%9C%AC)
   * [设置hint](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AEhint)
-  * [设置最大输入长度](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AEhint)
+  * [设置最大输入长度](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E6%9C%80%E5%A4%A7%E8%BE%93%E5%85%A5%E9%95%BF%E5%BA%A6)
   * [设置输入长度计数器的文本颜色](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E8%BE%93%E5%85%A5%E9%95%BF%E5%BA%A6%E8%AE%A1%E6%95%B0%E5%99%A8%E6%96%87%E6%9C%AC%E7%9A%84%E9%A2%9C%E8%89%B2)
   * [设置确定按钮的文本](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E7%A1%AE%E5%AE%9A%E6%8C%89%E9%92%AE%E7%9A%84%E6%96%87%E6%9C%AC)
   * [设置确定按钮的文本风格](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E7%A1%AE%E5%AE%9A%E6%8C%89%E9%92%AE%E7%9A%84%E6%96%87%E6%9C%AC%E9%A3%8E%E6%A0%BC)
