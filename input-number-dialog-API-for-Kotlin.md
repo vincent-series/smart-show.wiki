@@ -10,7 +10,7 @@
   * [设置hint](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AEhint)
   * [设置可输入的数字的类型](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E5%8F%AF%E8%BE%93%E5%85%A5%E7%9A%84%E6%95%B0%E5%AD%97%E7%9A%84%E7%B1%BB%E5%9E%8B)
   * [设置是否支持输入正负符号](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E6%98%AF%E5%90%A6%E6%94%AF%E6%8C%81%E8%BE%93%E5%85%A5%E6%AD%A3%E8%B4%9F%E7%AC%A6%E5%8F%B7)
-  * [设置数字代表的物品单位](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E6%95%B0%E5%AD%97%E4%BB%A3%E8%A1%A8%E7%9A%84%E7%89%A9%E5%93%81%E5%8D%95%E4%BD%8D)
+  * [设置数字的单位](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E6%95%B0%E5%AD%97%E7%9A%84%E5%8D%95%E4%BD%8D)
   * [设置确定按钮的文本](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E7%A1%AE%E5%AE%9A%E6%8C%89%E9%92%AE%E7%9A%84%E6%96%87%E6%9C%AC)
   * [设置确定按钮的文本风格](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E7%A1%AE%E5%AE%9A%E6%8C%89%E9%92%AE%E7%9A%84%E6%96%87%E6%9C%AC%E9%A3%8E%E6%A0%BC)
   * [设置确定按钮监听器](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E7%A1%AE%E5%AE%9A%E6%8C%89%E9%92%AE%E7%9B%91%E5%90%AC%E5%99%A8)
