@@ -54,7 +54,7 @@ SmartDialog.builderOfClickedList()
 或者，
 ```kotlin
 SmartDialog.builderOfClickedList()
-.titleResource(R.string.choose_list_title)
+.titleResource(R.string.clicked_list_title)
 .build(activity)
 .show()
 ```
