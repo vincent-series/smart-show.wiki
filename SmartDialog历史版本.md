@@ -1,7 +1,7 @@
 * 4.1.3
-  重命名一些内置dialog的alias及properties
-  ClickedListDialog取消列表项是否居中的可配置项，强制居中
-  ClickedListDialog、ChosenListDialog优化adapter，避免不必要的刷新
+  重命名一些内置dialog的alias及properties<br/>
+  ClickedListDialog取消列表项是否居中的可配置项，强制居中<br/>
+  ClickedListDialog、ChosenListDialog优化adapter，避免不必要的刷新<br/>
   为java用户提供如外的一些便利api
 * 4.1.2
 
@@ -27,8 +27,8 @@
   input number dialog，数量无单位时，隐藏圆括号
 * 4.0.3
 
-  去除ChooseListDialog中iconStyle的配置
-  增加InputNumberDialog中的titleStyle配置
+  去除ChooseListDialog中iconStyle的配置<br/>
+  增加InputNumberDialog中的titleStyle配置<br/>
 * 4.0.2
 
   重命名一些类名
