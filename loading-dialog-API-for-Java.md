@@ -26,10 +26,10 @@ SmartDialog.builderOfLoading()
 ### 复用dialog
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
-val handle = SmartDialog.builderOfLoading()
-    .message("正在加载")
-    .boxSize(BoxSize.LARGE)
-    .build(activity)
+LoadingDialogFacade.Handle handle = SmartDialog.builderOfLoading()
+        .message("正在加载")
+        .boxSize(BoxSize.LARGE)
+        .build(activity);
 ```
 ```java
 //显示
