@@ -1,3 +1,4 @@
+[回到API首页](https://github.com/vincent-series/smart-show/wiki/smart-dialog-API-doc-for-Kotlin)
 ## 目录导航
 * 快速上手
   * [创建并显示dialog](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Kotlin#%E5%88%9B%E5%BB%BA%E5%B9%B6%E6%98%BE%E7%A4%BAdialog)
