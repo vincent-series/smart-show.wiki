@@ -27,13 +27,13 @@
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 SmartDialog.builderOfInputNumber()
-    .title("输入")
-    .defaultFilledText("默认填充的文本")
-    .hint("请输入建议")
-    .maxInputLength(30)
-    .confirmBtnListener { dialog, content ->
+    .title("请输入货物件数")
+    .defaultFilledNumber("5")
+    .numberUnit("件")
+    .numberType(NumberType.INTEGER)
+    .confirmBtnListener { dialog, number ->
         dialog.dismiss()
-        SmartToast.classic().showInCenter("您输入的内容是:$content")
+        SmartToast.classic().showInCenter("您选择的件数为:$number")
     }
     .build(activity)
     .show()
@@ -42,13 +42,13 @@ SmartDialog.builderOfInputNumber()
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 val handle = SmartDialog.builderOfInputNumber()
-    .title("输入")
-    .defaultFilledText("默认填充的文本")
-    .hint("请输入建议")
-    .maxInputLength(30)
-    .confirmBtnListener { dialog, content ->
+    .title("请输入货物件数")
+    .defaultFilledNumber("5")
+    .numberUnit("件")
+    .numberType(NumberType.INTEGER)
+    .confirmBtnListener { dialog, number ->
         dialog.dismiss()
-        SmartToast.classic().showInCenter("您输入的内容是:$content")
+        SmartToast.classic().showInCenter("您选择的件数为:$number")
     }
     .build(activity)
 ```
@@ -67,7 +67,7 @@ SmartDialog.builderOfInputNumber()
 或者，
 ```kotlin
 SmartDialog.builderOfInputNumber()
-.titleResource(R.string.input_text_title)
+.titleResource(R.string.input_number_title)
 .build(activity)
 .show()
 ```
@@ -80,12 +80,12 @@ SmartDialog.builderOfInputNumber()
     .build(activity)
     .show()
 ```
-### 设置默认填充的文本
+### 设置默认填充的数字
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
-默认填充的文本并不hint，默认填充文本时dialog显示时，输入框内默认已填充的文本，可编辑，可删除。
+默认填充的数字并不hint，默认填充数字是指dialog显示时，输入框内默认已填充的数字，可编辑，可删除。
 ```kotlin
 SmartDialog.builderOfInputNumber()
-    .defaultFilledText("默认填充的文本")
+    .defaultFilledNumber("5")
     .build(activity)
     .show()
 ```
@@ -93,7 +93,7 @@ SmartDialog.builderOfInputNumber()
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 SmartDialog.builderOfInputNumber()
-    .hint("请输入建议")
+    .hint("请输入货物件数")
     .build(activity)
     .show()
 ```
@@ -104,27 +104,35 @@ SmartDialog.builderOfInputNumber()
     .build(activity)
     .show()
 ```
-### 设置最大输入长度
+### 设置输入的数字的类型
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
-默认为30，设置为常量INPUT_NUM_NO_LIMIT(值为-1),表示长度不限
+NumberType.INTEGER 整数，<br/>
+NumberType.DECIMAL 小数
 ```kotlin
 SmartDialog.builderOfInputNumber()
-    .maxInputLength(30)
+    .numberType(NumberType.INTEGER)
     .build(activity)
     .show()
 ```
-### 设置输入长度计数器文本的颜色
+### 设置是否支持输入正负符号
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
 ```kotlin
 SmartDialog.builderOfInputNumber()
-    .inputCounterColor(Color.BLUE)
+    .numberSigned(false)
+    .build(activity)
+    .show()
+```
+### 设置单位
+```
+SmartDialog.builderOfInputNumber()
+    .numberUnit("件")
     .build(activity)
     .show()
 ```
 或者，
 ```kotlin
 SmartDialog.builderOfInputNumber()
-    .inputCounterColorResource(R.color.colorPrimary)
+    .numberUnitResource(R.string.number_unit)
     .build(activity)
     .show()
 ```
@@ -157,9 +165,9 @@ SmartDialog.builderOfInputNumber()
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
 ```kotlin
 SmartDialog.builderOfInputNumber()
-    .confirmBtnListener { dialog, content -> 
+    .confirmBtnListener { dialog, number -> 
         dialog.dismiss()
-        //do something with content
+        //do something with number
     }
     .build(activity)
     .show()
