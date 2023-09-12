@@ -2,7 +2,7 @@
 * [NotificationDialog](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Kotlin)<br/>
   通知对话框，显示一条通知消息。
 * [EnsureDialog](https://github.com/vincent-series/smart-show/wiki/ensure-dialog-API-for-Kotlin)
-* [InputTextDialog](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Kotlin)
+* [InputTextDialog](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Kotlin)<br/>
   文本输入对话框。
 * [InputNumberDialog]()
 * [ClickedListDialog](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin)<br/>
