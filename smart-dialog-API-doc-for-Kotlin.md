@@ -4,7 +4,8 @@
 * [EnsureDialog](https://github.com/vincent-series/smart-show/wiki/ensure-dialog-API-for-Kotlin)
 * [InputTextDialog](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Kotlin)<br/>
   文本输入对话框。
-* [InputNumberDialog]()
+* [InputNumberDialog](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Kotlin)<br/>
+  数字输入对话框。
 * [ClickedListDialog](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin)<br/>
   列表选择对话框，单选，直接通过点击列表项确认选择。
 * [ChosenListDialog](https://github.com/vincent-series/smart-show/wiki/chosen-list-dialog-API-for-Kotlin)<br/>
