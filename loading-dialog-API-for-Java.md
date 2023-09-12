@@ -21,7 +21,7 @@ SmartDialog.builderOfLoading()
     .message("正在加载")
     .boxSize(BoxSize.LARGE)
     .build(activity)
-    .show()
+    .show();
 ```
 ### 复用dialog
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -30,15 +30,14 @@ val handle = SmartDialog.builderOfLoading()
     .message("正在加载")
     .boxSize(BoxSize.LARGE)
     .build(activity)
-handle.show()
 ```
 ```java
 //显示
-handle.show()
+handle.show();
 //隐藏
-handle.dismiss()
+handle.dismiss();
 //是否正在显示
-handle.isShowing()
+handle.isShowing();
 ```
 ## 详细API
 ### 设置加载提示文本
