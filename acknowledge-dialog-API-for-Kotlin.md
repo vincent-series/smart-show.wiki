@@ -8,6 +8,7 @@
   * [设置title的文本风格](https://github.com/vincent-series/smart-show/wiki/acknowledge-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AEtitle%E7%9A%84%E6%96%87%E6%9C%AC%E9%A3%8E%E6%A0%BC)
   * [设置message](https://github.com/vincent-series/smart-show/wiki/acknowledge-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AEmessage)
   * [设置message的文本风格](https://github.com/vincent-series/smart-show/wiki/acknowledge-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AEmessage%E7%9A%84%E6%96%87%E6%9C%AC%E9%A3%8E%E6%A0%BC)
+  * [倒计时启用确认按钮]()
   * [设置确定按钮的文本](https://github.com/vincent-series/smart-show/wiki/acknowledge-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E7%A1%AE%E5%AE%9A%E6%8C%89%E9%92%AE%E7%9A%84%E6%96%87%E6%9C%AC)
   * [设置确定按钮的文本风格](https://github.com/vincent-series/smart-show/wiki/acknowledge-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E7%A1%AE%E5%AE%9A%E6%8C%89%E9%92%AE%E7%9A%84%E6%96%87%E6%9C%AC%E9%A3%8E%E6%A0%BC)
   * [设置确定按钮监听器](https://github.com/vincent-series/smart-show/wiki/acknowledge-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E7%A1%AE%E5%AE%9A%E6%8C%89%E9%92%AE%E7%9B%91%E5%90%AC%E5%99%A8)
@@ -88,6 +89,16 @@ SmartDialog.builderOfAcknowledge()
 .build(activity)
 .show()
 ```
+### 倒计时启用确认按钮
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/acknowledge-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
+单位秒，禁用若干秒后启用，禁用期间无法点击确认按钮，一般用于提示用户慎重操作。
+```kotlin
+SmartDialog.builderOfAcknowledge()
+    .message("开启开发者模式？")
+    .delayToConfirm(5)
+    .build(activity)
+    .show()
+``
 ### 设置确定按钮的文本
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/acknowledge-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
