@@ -1,4 +1,4 @@
-[返回](https://github.com/vincent-series/smart-show#smartshow)
+[返回](https://github.com/vincent-series/smart-show#api%E6%96%87%E6%A1%A3)
 ## 内置Dialog
 * [NotificationDialog](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Kotlin)<br/>
   通知对话框，显示一条通知消息。
