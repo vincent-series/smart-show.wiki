@@ -34,7 +34,12 @@ val handle = SmartDialog.builderOfNotification()
     .build(activity)
 ```
 ```kotlin
+//显示
 handle.show()
+//隐藏
+handle.dismiss()
+//是否正在显示
+handle.isShowing()
 ```
 ## 详细API
 ### 设置title
