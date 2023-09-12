@@ -46,14 +46,14 @@ handle.isShowing();
 SmartDialog.builderOfLoading()
     .message("正在加载")
     .build(activity)
-    .show()
+    .show();
 ```
 或者，
 ```java
 SmartDialog.builderOfLoading()
     .messageResource(R.string.loading_tip)
     .build(activity)
-    .show()
+    .show();
 ```
 ### 设置加载提示文本风格
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -62,7 +62,7 @@ SmartDialog.builderOfLoading()
     //颜色，大小（sp），是否加粗
     .messageStyle(Color.WHITE,15f,false)
     .build(activity)
-    .show()
+    .show();
 ```
 ### 设置加载框的大小
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -71,7 +71,7 @@ SmartDialog.builderOfLoading()
     //BoxSize.LARGE,BoxSize.MIDDLE,BoxSize.SMALL
     .boxSize(BoxSize.LARGE)
     .build(activity)
-    .show()
+    .show();
 ```
 ### 设置是否dim（显示时周围背景是否变暗）
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -80,7 +80,7 @@ SmartDialog.builderOfLoading()
 //默认为false
 .dimBehind(false)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置是否可通过BACK键取消
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -89,7 +89,7 @@ SmartDialog.builderOfLoading()
 //默认为true
 .cancelable(true)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置是否可通过触碰周边区域取消dialog
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -98,35 +98,71 @@ SmartDialog.builderOfLoading()
 //默认false
 .cancelOnTouchOutside(false)
 .build(activity)
-.show()
+.show();
 ```
 ### dialog显示监听器
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/chosen-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfLoading()
-    .dialogShowListener {
-        //do something
-    }
-    .build(activity)
-    .show()
+        .dialogShowListener(new DialogInterface.OnShowListener() {
+            @Override
+            public void onShow(DialogInterface dialog) {
+                //do something
+            }
+        })
+        .build(activity)
+        .show();
+```
+或者简写成，
+```java
+SmartDialog.builderOfLoading()
+        .dialogShowListener(dialog -> {
+            //do something
+        })
+        .build(activity)
+        .show();
 ```
 ### dialog隐藏监听器
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/chosen-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfLoading()
-    .dialogDismissListener {
-        //do something
-    }
-    .build(activity)
-    .show()
+        .dialogDismissListener(new DialogInterface.OnDismissListener() {
+            @Override
+            public void onDismiss(DialogInterface dialog) {
+                //do something   
+            }
+        })
+        .build(activity)
+        .show();
+```
+或者简写成，
+```java
+SmartDialog.builderOfLoading()
+        .dialogDismissListener(dialog -> {
+            //do something   
+        })
+        .build(activity)
+        .show();
 ```
 ### dialog取消监听器
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/chosen-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfLoading()
-    .dialogCancelListener {
-        //do something
-    }
-    .build(activity)
-    .show()
+        .dialogCancelListener(new DialogInterface.OnCancelListener() {
+            @Override
+            public void onCancel(DialogInterface dialog) {
+                //do something
+            }
+        })
+        .build(activity)
+        .show();
+```
+或者简写为，
+```java
+SmartDialog.builderOfLoading()
+        .dialogCancelListener(dialog -> {
+            //do something
+        })
+        .build(activity)
+        .show();
 ```
