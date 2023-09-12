@@ -2,11 +2,11 @@
 ## 内置Dialog
 * [NotificationDialog](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java)<br/>
   通知对话框，显示一条通知消息。
-* [EnsureDialog]()
+* [AcknowledgeDialog]()
 * [InputTextDialog]()
 * [InputNumberDialog]()
-* [ClickListDialog]()
-* [ChooseListDialog](https://github.com/vincent-series/smart-show/wiki/chosen-list-dialog-API-for-Java)<br/>
+* [ClickedListDialog]()
+* [ChosenListDialog](https://github.com/vincent-series/smart-show/wiki/chosen-list-dialog-API-for-Java)<br/>
   列表选择对话框，支持单选和多选，通过确认按钮确定最终的选择。
 * [LoadingDialog](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Java)<br/>
   加载对话框。
