@@ -33,7 +33,12 @@ val handle = SmartDialog.builderOfLoading()
 handle.show()
 ```
 ```kotlin
+//显示
 handle.show()
+//隐藏
+handle.dismiss()
+//是否正在显示
+handle.isShowing()
 ```
 ## 详细API
 ### 设置加载提示文本
