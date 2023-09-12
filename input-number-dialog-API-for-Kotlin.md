@@ -123,7 +123,7 @@ SmartDialog.builderOfInputNumber()
     .build(activity)
     .show()
 ```
-### 设置单位
+### 设置数字的单位
 ```
 SmartDialog.builderOfInputNumber()
     .numberUnit("件")
