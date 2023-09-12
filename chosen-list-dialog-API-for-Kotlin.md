@@ -191,7 +191,7 @@ SmartDialog.builderOfChosenList()
 SmartDialog.builderOfChosenList()
     .confirmBtnListener { dialog, chosenItems ->
         dialog.dismiss()
-        //do something
+        //do something with chosenItems
     }
     .build(activity)
     .show()
