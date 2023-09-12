@@ -30,11 +30,13 @@
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 SmartDialog.builderOfInputText()
-    .title("请选择语言")
-    .items(listOf("Java", "Kotlin", "C", "C++", "C#", "Html"))
-    .confirmBtnListener { dialog, chosenItems ->
+    .title("输入")
+    .defaultFilledText("默认填充的文本")
+    .hint("请输入建议")
+    .maxInputLength(30)
+    .confirmBtnListener { dialog, content ->
         dialog.dismiss()
-        SmartToast.classic().showInCenter(chosenItems.toString())
+        SmartToast.classic().showInCenter("您输入的内容是:$content")
     }
     .build(activity)
     .show()
@@ -43,11 +45,13 @@ SmartDialog.builderOfInputText()
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 val handle = SmartDialog.builderOfInputText()
-    .title("请选择语言")
-    .items(listOf("Java", "Kotlin", "C", "C++", "C#", "Html"))
-    .confirmBtnListener { dialog, chosenItems ->
+    .title("输入")
+    .defaultFilledText("默认填充的文本")
+    .hint("请输入建议")
+    .maxInputLength(30)
+    .confirmBtnListener { dialog, content ->
         dialog.dismiss()
-        SmartToast.classic().showInCenter(chosenItems.toString())
+        SmartToast.classic().showInCenter("您输入的内容是:$content")
     }
     .build(activity)
 ```
@@ -66,7 +70,7 @@ SmartDialog.builderOfInputText()
 或者，
 ```kotlin
 SmartDialog.builderOfInputText()
-.titleResource(R.string.choose_list_title)
+.titleResource(R.string.input_text_title)
 .build(activity)
 .show()
 ```
@@ -79,79 +83,51 @@ SmartDialog.builderOfInputText()
     .build(activity)
     .show()
 ```
-### 设置列表项
+### 设置默认填充的文本
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
+默认填充的文本并不hint，默认填充文本时dialog显示时，输入框内默认已填充的文本，可编辑，可删除。
+```kotlin
+SmartDialog.builderOfInputText()
+    .defaultFilledText("默认填充的文本")
+    .build(activity)
+    .show()
+```
+### 设置hint
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 SmartDialog.builderOfInputText()
-    .items(listOf("Java", "Kotlin", "C", "C++", "C#", "Html"))
+    .hint("请输入建议")
     .build(activity)
     .show()
 ```
 或者，
 ```kotlin
 SmartDialog.builderOfInputText()
-    .itemsResource(R.array.choose_list_items)
+    .hintResource(R.string.input_hint)
     .build(activity)
     .show()
 ```
-### 设置列表项的文本风格
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
-```kotlin
-SmartDialog.builderOfInputText()
-    //颜色，大小（sp），是否加粗
-    .itemLabelStyle(Color.parseColor("#333333"), 14f, false)
-    .build(activity)
-    .show()
-```
-### 设置列表项的文本是否居中显示
+### 设置最大输入长度
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
-默认为false，即靠左
+默认为30，设置为常量INPUT_NUM_NO_LIMIT(值为-1),表示长度不限
 ```kotlin
 SmartDialog.builderOfInputText()
-    .itemCenter(false)
+    .maxInputLength(30)
     .build(activity)
     .show()
 ```
-### 设置列表项是单选还是多选
+### 设置输入长度计数器文本的颜色
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
 ```kotlin
 SmartDialog.builderOfInputText()
-    //默认为true，即单选，false表示多选
-    .singleChoice(false)
-    .build(activity)
-    .show()
-```
-### 设置默认选中的项
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
-默认选中第一项
-```kotlin
-SmartDialog.builderOfInputText()
-    .defaultChosenPos(listOf(0))
-    .build(activity)
-    .show()
-```
-### 设置选中图标位于列表项文本的左侧还是右侧
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
-默认在左侧
-```kotlin
-SmartDialog.builderOfInputText()
-    .iconPosition(IconPosition.LEFT)
-    .build(activity)
-    .show()
-```
-### 设置选中图标的主题色
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
-默认为R.color.colorPrimary
-```kotlin
-SmartDialog.builderOfInputText()
-    .iconColor(Color.BLUE)
+    .inputCounterColor(Color.BLUE)
     .build(activity)
     .show()
 ```
 或者，
 ```kotlin
 SmartDialog.builderOfInputText()
-    .iconColorResource(R.color.colorPrimary)
+    .inputCounterColorResource(R.color.colorPrimary)
     .build(activity)
     .show()
 ```
@@ -184,9 +160,9 @@ SmartDialog.builderOfInputText()
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
 ```kotlin
 SmartDialog.builderOfInputText()
-    .confirmBtnListener { dialog, chosenItems ->
+    .confirmBtnListener { dialog, content -> 
         dialog.dismiss()
-        //do something
+        //do something with content
     }
     .build(activity)
     .show()
