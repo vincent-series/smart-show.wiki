@@ -1,3 +1,8 @@
+* 4.1.3
+  重命名一些内置dialog的alias及properties
+  ClickedListDialog取消列表项是否居中的可配置项，强制居中
+  ClickedListDialog、ChosenListDialog优化adapter，避免不必要的刷新
+  为java用户提供如外的一些便利api
 * 4.1.2
 
   修复chooselist当列表项较多遮挡确定和取消按钮问题
