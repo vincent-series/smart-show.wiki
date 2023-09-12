@@ -30,7 +30,6 @@ val handle = SmartDialog.builderOfLoading()
     .message("正在加载")
     .boxSize(BoxSize.LARGE)
     .build(activity)
-handle.show()
 ```
 ```kotlin
 //显示
