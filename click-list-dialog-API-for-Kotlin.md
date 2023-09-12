@@ -30,11 +30,10 @@
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/click-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 SmartDialog.builderOfClickList()
-    .title("请选择语言")
-    .items(listOf("Java", "Kotlin", "C", "C++", "C#", "Html"))
-    .confirmBtnListener { dialog, chosenItems ->
+    .items(listOf("回复", "转发", "私信回复", "复制", "举报"))
+    .itemClickedListener { dialog, clickedItem ->
         dialog.dismiss()
-        SmartToast.classic().showInCenter(chosenItems.toString())
+        SmartToast.classic().showInCenter(clickedItem.value)
     }
     .build(activity)
     .show()
@@ -43,11 +42,10 @@ SmartDialog.builderOfClickList()
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/click-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 val handle = SmartDialog.builderOfClickList()
-    .title("请选择语言")
-    .items(listOf("Java", "Kotlin", "C", "C++", "C#", "Html"))
-    .confirmBtnListener { dialog, chosenItems ->
+    .items(listOf("回复", "转发", "私信回复", "复制", "举报"))
+    .itemClickedListener { dialog, clickedItem ->
         dialog.dismiss()
-        SmartToast.classic().showInCenter(chosenItems.toString())
+        SmartToast.classic().showInCenter(clickedItem.value)
     }
     .build(activity)
 ```
@@ -83,14 +81,14 @@ SmartDialog.builderOfClickList()
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/click-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 SmartDialog.builderOfClickList()
-    .items(listOf("Java", "Kotlin", "C", "C++", "C#", "Html"))
+    .items(listOf("回复", "转发", "私信回复", "复制", "举报"))
     .build(activity)
     .show()
 ```
 或者，
 ```kotlin
 SmartDialog.builderOfClickList()
-    .itemsResource(R.array.choose_list_items)
+    .itemsResource(R.array.clicked_list_items)
     .build(activity)
     .show()
 ```
@@ -99,133 +97,19 @@ SmartDialog.builderOfClickList()
 ```kotlin
 SmartDialog.builderOfClickList()
     //颜色，大小（sp），是否加粗
-    .itemLabelStyle(Color.parseColor("#333333"), 14f, false)
+    .itemStyle(Color.parseColor("#333333"), 14f, false)
     .build(activity)
     .show()
 ```
-### 设置列表项的文本是否居中显示
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/click-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
-默认为false，即靠左
+### 设置列表项点击监听器
 ```kotlin
 SmartDialog.builderOfClickList()
-    .itemCenter(false)
-    .build(activity)
-    .show()
-```
-### 设置列表项是单选还是多选
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/click-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
-```kotlin
-SmartDialog.builderOfClickList()
-    //默认为true，即单选，false表示多选
-    .singleChoice(false)
-    .build(activity)
-    .show()
-```
-### 设置默认选中的项
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/click-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
-默认选中第一项
-```kotlin
-SmartDialog.builderOfClickList()
-    .defaultChosenPos(listOf(0))
-    .build(activity)
-    .show()
-```
-### 设置选中图标位于列表项文本的左侧还是右侧
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/click-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
-默认在左侧
-```kotlin
-SmartDialog.builderOfClickList()
-    .iconPosition(IconPosition.LEFT)
-    .build(activity)
-    .show()
-```
-### 设置选中图标的主题色
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/click-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
-默认为R.color.colorPrimary
-```kotlin
-SmartDialog.builderOfClickList()
-    .iconColor(Color.BLUE)
-    .build(activity)
-    .show()
-```
-或者，
-```kotlin
-SmartDialog.builderOfClickList()
-    .iconColorResource(R.color.colorPrimary)
-    .build(activity)
-    .show()
-```
-### 设置确定按钮的文本
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/click-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
-默认为“确定”
-```kotlin
-SmartDialog.builderOfClickList()
-    .confirmBtnLabel("确定")
-    .build(activity)
-    .show()
-```
-或者，
-```kotlin
-SmartDialog.builderOfClickList()
-    .confirmBtnLabelResource(R.string.confirm_btn_label)
-    .build(activity)
-    .show()
-```
-### 设置确定按钮的文本风格
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/click-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
-```kotlin
-SmartDialog.builderOfClickList()
-//颜色，大小（单位sp），是否加粗
-.confirmBtnLabelStyle(Color.BLUE,14f,false)
-.build(activity)
-.show()
-```
-### 设置确定按钮监听器
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/click-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
-```kotlin
-SmartDialog.builderOfClickList()
-    .confirmBtnListener { dialog, chosenItems ->
+    .itemClickedListener { dialog, clickedItem ->
         dialog.dismiss()
-        //do something
+        //do something with clickedItem
     }
     .build(activity)
     .show()
-```
-### 设置取消按钮的文本
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/click-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
-```kotlin
-SmartDialog.builderOfClickList()
-.cancelBtnLabel("取消")
-.build(activity)
-.show()
-```
-或者，
-```kotlin
-SmartDialog.builderOfClickList()
-.cancelBtnLabelResource(R.string.cancel_btn_label)
-.build(activity)
-.show()
-```
-### 设置取消按钮的文本风格
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/click-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
-```kotlin
-SmartDialog.builderOfClickList()
-//颜色，大小（单位sp），是否加粗
-.cancelBtnLabelStyle(Color.BLUE,14f,false)
-.build(activity)
-.show()
-```
-### 设置取消按钮监听器
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/click-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
-可以不设置监听器，默认监听器的效果是隐藏对话框。如想设置监听器，则通过函数confirmBtnListener：
-```kotlin
-SmartDialog.builderOfClickList()
-.cancelBtnListener {
-    //do something
-    it.dismiss()
-}
-.build(activity)
-.show()
 ```
 ### 设置是否dim（显示时周围背景是否变暗）
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/click-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
