@@ -6,7 +6,7 @@
 * [InputTextDialog]()
 * [InputNumberDialog]()
 * [ClickListDialog]()
-* [ChooseListDialog](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Java)<br/>
+* [ChooseListDialog](https://github.com/vincent-series/smart-show/wiki/chosen-list-dialog-API-for-Java)<br/>
   列表选择对话框，支持单选和多选。
 * [LoadingDialog]()
 ## 自定义Dialog
