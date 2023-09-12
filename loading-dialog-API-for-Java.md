@@ -101,7 +101,7 @@ SmartDialog.builderOfLoading()
 .show();
 ```
 ### dialog显示监听器
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/chosen-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfLoading()
         .dialogShowListener(new DialogInterface.OnShowListener() {
@@ -123,7 +123,7 @@ SmartDialog.builderOfLoading()
         .show();
 ```
 ### dialog隐藏监听器
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/chosen-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfLoading()
         .dialogDismissListener(new DialogInterface.OnDismissListener() {
@@ -145,7 +145,7 @@ SmartDialog.builderOfLoading()
         .show();
 ```
 ### dialog取消监听器
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/chosen-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfLoading()
         .dialogCancelListener(new DialogInterface.OnCancelListener() {
