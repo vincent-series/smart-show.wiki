@@ -14,7 +14,7 @@
   * [设置是否可通过触碰周边区域取消dialog](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E8%AE%BE%E7%BD%AE%E6%98%AF%E5%90%A6%E5%8F%AF%E9%80%9A%E8%BF%87%E8%A7%A6%E7%A2%B0%E5%91%A8%E8%BE%B9%E5%8C%BA%E5%9F%9F%E5%8F%96%E6%B6%88dialog)
   * [dialog显示监听器](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#dialog%E6%98%BE%E7%A4%BA%E7%9B%91%E5%90%AC%E5%99%A8)
   * [dialog隐藏监听器](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#dialog%E9%9A%90%E8%97%8F%E7%9B%91%E5%90%AC%E5%99%A8)
-  * [dialoig取消监听器](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#dialoig%E5%8F%96%E6%B6%88%E7%9B%91%E5%90%AC%E5%99%A8)
+  * [dialog取消监听器](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#dialoig%E5%8F%96%E6%B6%88%E7%9B%91%E5%90%AC%E5%99%A8)
 ## 快速上手
 ### 创建并显示dialog
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -149,7 +149,7 @@ SmartDialog.builderOfClickedList()
     .build(activity)
     .show()
 ```
-### dialoig取消监听器
+### dialog取消监听器
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 SmartDialog.builderOfClickedList()
