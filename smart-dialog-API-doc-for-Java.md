@@ -8,6 +8,6 @@
 * [ClickListDialog]()
 * [ChooseListDialog](https://github.com/vincent-series/smart-show/wiki/chosen-list-dialog-API-for-Java)<br/>
   列表选择对话框，支持单选和多选，通过确认按钮确定最终的选择。
-* [LoadingDialog]()
+* [LoadingDialog]()<br/>
   加载对话框。
 ## 自定义Dialog
