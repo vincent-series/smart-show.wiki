@@ -104,7 +104,7 @@ SmartDialog.builderOfInputNumber()
     .build(activity)
     .show()
 ```
-### 设置输入的数字的类型
+### 设置可输入的数字的类型
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
 NumberType.INTEGER 整数，<br/>
 NumberType.DECIMAL 小数
