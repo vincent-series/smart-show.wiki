@@ -4,7 +4,8 @@
 * [EnsureDialog](https://github.com/vincent-series/smart-show/wiki/ensure-dialog-API-for-Kotlin)
 * [InputTextDialog]()
 * [InputNumberDialog]()
-* [ClickListDialog]()
+* [ClickListDialog](https://github.com/vincent-series/smart-show/wiki/click-list-dialog-API-for-Kotlin)
+  直接点击列表项进行单项选择的列表对话框。
 * [ChooseListDialog](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Kotlin)<br/>
   列表选择对话框，支持单选和多选。
 * [LoadingDialog](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin)<br/>
