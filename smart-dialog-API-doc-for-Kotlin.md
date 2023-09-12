@@ -5,9 +5,9 @@
 * [InputTextDialog]()
 * [InputNumberDialog]()
 * [ClickListDialog](https://github.com/vincent-series/smart-show/wiki/click-list-dialog-API-for-Kotlin)<br/>
-  直接点击列表项进行单项选择的列表对话框。
+  列表选择对话框，单选，直接通过点击列表项确认选择。
 * [ChooseListDialog](https://github.com/vincent-series/smart-show/wiki/choose-list-dialog-API-for-Kotlin)<br/>
-  列表选择对话框，支持单选和多选。
+  列表选择对话框，支持单选和多选，通过确认按钮确定最终的选择。
 * [LoadingDialog](https://github.com/vincent-series/smart-show/wiki/loading-dialog-API-for-Kotlin)<br/>
   加载对话框。
 ## 自定义Dialog
