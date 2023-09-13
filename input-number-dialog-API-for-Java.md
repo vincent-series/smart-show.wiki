@@ -289,29 +289,65 @@ SmartDialog.builderOfInputNumber()
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfInputNumber()
-    .dialogShowListener {
-        //do something
-    }
-    .build(activity)
-    .show()
+        .dialogShowListener(new DialogInterface.OnShowListener() {
+            @Override
+            public void onShow(DialogInterface dialog) {
+                //do something
+            }
+        })
+        .build(activity)
+        .show();
+```
+或者简写成，
+```java
+SmartDialog.builderOfInputNumber()
+        .dialogShowListener(dialog -> {
+            //do something
+        })
+        .build(activity)
+        .show();
 ```
 ### dialog隐藏监听器
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfInputNumber()
-    .dialogDismissListener {
-        //do something
-    }
-    .build(activity)
-    .show()
+        .dialogDismissListener(new DialogInterface.OnDismissListener() {
+            @Override
+            public void onDismiss(DialogInterface dialog) {
+                //do something   
+            }
+        })
+        .build(activity)
+        .show();
+```
+或者简写成，
+```java
+SmartDialog.builderOfInputNumber()
+        .dialogDismissListener(dialog -> {
+            //do something   
+        })
+        .build(activity)
+        .show();
 ```
 ### dialog取消监听器
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfInputNumber()
-    .dialogCancelListener {
-        //do something
-    }
-    .build(activity)
-    .show()
+        .dialogCancelListener(new DialogInterface.OnCancelListener() {
+            @Override
+            public void onCancel(DialogInterface dialog) {
+                //do something
+            }
+        })
+        .build(activity)
+        .show();
+```
+或者简写为，
+```java
+SmartDialog.builderOfInputNumber()
+        .dialogCancelListener(dialog -> {
+            //do something
+        })
+        .build(activity)
+        .show();
 ```
