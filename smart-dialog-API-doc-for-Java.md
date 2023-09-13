@@ -4,7 +4,8 @@
   通知对话框，显示一条通知消息。
 * [AcknowledgeDialog]()
 * [InputTextDialog]()
-* [InputNumberDialog]()
+* [InputNumberDialog]()<br/>
+  数字输入对话框。
 * [ClickedListDialog](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Java)<br/>
   列表选择对话框，单选，直接通过点击列表项确认选择。
 * [ChosenListDialog](https://github.com/vincent-series/smart-show/wiki/chosen-list-dialog-API-for-Java)<br/>
