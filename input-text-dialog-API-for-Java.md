@@ -27,38 +27,55 @@
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfInputText()
-    .title("输入")
-    .defaultFilledText("默认填充的文本")
-    .hint("请输入建议")
-    .maxInputLength(30)
-    .confirmBtnListener { dialog, content ->
-        dialog.dismiss()
-        SmartToast.classic().showInCenter("您输入的内容是:$content")
-    }
-    .build(activity)
-    .show()
+        .title("输入")
+        .defaultFilledText("默认填充的文本")
+        .hint("请输入建议")
+        .maxInputLength(30)
+        .confirmBtnListener(new InputTextConfirmListener() {
+            @Override
+            public void onInputTextConfirmed(DialogInterface dialog, String content) {
+                dialog.dismiss();
+                SmartToast.classic().showInCenter("您输入的内容是:" + content);
+            }
+        })
+        .build(activity)
+        .show();
+```
+监听器可用lambda简写，
+```java
+SmartDialog.builderOfInputText()
+        .title("输入")
+        .defaultFilledText("默认填充的文本")
+        .hint("请输入建议")
+        .maxInputLength(30)
+        .confirmBtnListener((InputTextConfirmListener) (dialog, content) -> {
+            dialog.dismiss();
+            SmartToast.classic().showInCenter("您输入的内容是:" + content);
+        })
+        .build(activity)
+        .show();
 ```
 ### 复用dialog
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
-val handle = SmartDialog.builderOfInputText()
-    .title("输入")
-    .defaultFilledText("默认填充的文本")
-    .hint("请输入建议")
-    .maxInputLength(30)
-    .confirmBtnListener { dialog, content ->
-        dialog.dismiss()
-        SmartToast.classic().showInCenter("您输入的内容是:$content")
-    }
-    .build(activity)
+InputTextDialogFacade.Handle handle = SmartDialog.builderOfInputText()
+        .title("输入")
+        .defaultFilledText("默认填充的文本")
+        .hint("请输入建议")
+        .maxInputLength(30)
+        .confirmBtnListener((InputTextConfirmListener) (dialog, content) -> {
+            dialog.dismiss();
+            SmartToast.classic().showInCenter("您输入的内容是:" + content);
+        })
+        .build(activity);
 ```
 ```java
 //显示
-handle.show()
+handle.show();
 //隐藏
-handle.dismiss()
+handle.dismiss();
 //是否正在显示
-handle.isShowing()
+handle.isShowing();
 ```
 ## 详细API
 ### 设置title
@@ -67,14 +84,14 @@ handle.isShowing()
 SmartDialog.builderOfInputText()
 .title("title")
 .build(activity)
-.show()
+.show();
 ```
 或者，
 ```java
 SmartDialog.builderOfInputText()
 .titleResource(R.string.input_text_title)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置title的文本风格
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -83,7 +100,7 @@ SmartDialog.builderOfInputText()
     //颜色，大小（单位sp），是否加粗
     .titleStyle(Color.BLUE,18f,false)
     .build(activity)
-    .show()
+    .show();
 ```
 ### 设置默认填充的文本
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
@@ -92,7 +109,7 @@ SmartDialog.builderOfInputText()
 SmartDialog.builderOfInputText()
     .defaultFilledText("默认填充的文本")
     .build(activity)
-    .show()
+    .show();
 ```
 ### 设置hint
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -100,14 +117,14 @@ SmartDialog.builderOfInputText()
 SmartDialog.builderOfInputText()
     .hint("请输入建议")
     .build(activity)
-    .show()
+    .show();
 ```
 或者，
 ```java
 SmartDialog.builderOfInputText()
     .hintResource(R.string.input_hint)
     .build(activity)
-    .show()
+    .show();
 ```
 ### 设置最大输入长度
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
@@ -116,7 +133,7 @@ SmartDialog.builderOfInputText()
 SmartDialog.builderOfInputText()
     .maxInputLength(30)
     .build(activity)
-    .show()
+    .show();
 ```
 ### 设置输入长度计数器文本的颜色
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
@@ -124,14 +141,14 @@ SmartDialog.builderOfInputText()
 SmartDialog.builderOfInputText()
     .inputCounterColor(Color.BLUE)
     .build(activity)
-    .show()
+    .show();
 ```
 或者，
 ```java
 SmartDialog.builderOfInputText()
     .inputCounterColorResource(R.color.colorPrimary)
     .build(activity)
-    .show()
+    .show();
 ```
 ### 设置确定按钮的文本
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
@@ -140,14 +157,14 @@ SmartDialog.builderOfInputText()
 SmartDialog.builderOfInputText()
     .confirmBtnLabel("确定")
     .build(activity)
-    .show()
+    .show();
 ```
 或者，
 ```java
 SmartDialog.builderOfInputText()
     .confirmBtnLabelResource(R.string.confirm_btn_label)
     .build(activity)
-    .show()
+    .show();
 ```
 ### 设置确定按钮的文本风格
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -156,18 +173,31 @@ SmartDialog.builderOfInputText()
 //颜色，大小（单位sp），是否加粗
 .confirmBtnLabelStyle(Color.BLUE,14f,false)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置确定按钮监听器
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
 ```java
 SmartDialog.builderOfInputText()
-    .confirmBtnListener { dialog, content -> 
-        dialog.dismiss()
-        //do something with content
-    }
-    .build(activity)
-    .show()
+        .confirmBtnListener(new InputTextConfirmListener() {
+            @Override
+            public void onInputTextConfirmed(DialogInterface dialog, String content) {
+                dialog.dismiss();
+                //do something with content
+            }
+        })
+        .build(activity)
+        .show();
+```
+或简写为，
+```java
+SmartDialog.builderOfInputText()
+        .confirmBtnListener((InputTextConfirmListener) (dialog, content) -> {
+            dialog.dismiss();
+            //do something with content
+        })
+        .build(activity)
+        .show();
 ```
 ### 设置取消按钮的文本
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -175,14 +205,14 @@ SmartDialog.builderOfInputText()
 SmartDialog.builderOfInputText()
 .cancelBtnLabel("取消")
 .build(activity)
-.show()
+.show();
 ```
 或者，
 ```java
 SmartDialog.builderOfInputText()
 .cancelBtnLabelResource(R.string.cancel_btn_label)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置取消按钮的文本风格
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -191,19 +221,32 @@ SmartDialog.builderOfInputText()
 //颜色，大小（单位sp），是否加粗
 .cancelBtnLabelStyle(Color.BLUE,14f,false)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置取消按钮监听器
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
 可以不设置监听器，默认监听器的效果是隐藏对话框。如想设置监听器，则通过函数confirmBtnListener：
 ```java
 SmartDialog.builderOfInputText()
-.cancelBtnListener {
-    //do something
-    it.dismiss()
-}
-.build(activity)
-.show()
+        .cancelBtnListener(new CancelBtnListener() {
+            @Override
+            public void onCancelBtnClicked(DialogInterface dialog) {
+                //do something
+                dialog.dismiss();
+            }
+        })
+        .build(activity)
+        .show();
+```
+或简写为，
+```java
+SmartDialog.builderOfInputText()
+        .cancelBtnListener((CancelBtnListener) dialog -> {
+            //do something
+            dialog.dismiss();
+        })
+        .build(activity)
+        .show();
 ```
 ### 设置是否dim（显示时周围背景是否变暗）
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -212,7 +255,7 @@ SmartDialog.builderOfInputText()
 //默认为true，也就是常见的配置，dialog显示时，周围背景是灰色蒙层
 .dimBehind(true)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置是否可通过BACK键取消
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -221,7 +264,7 @@ SmartDialog.builderOfInputText()
 //默认为true
 .cancelable(true)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置是否可通过触碰周边区域取消dialog
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -230,35 +273,71 @@ SmartDialog.builderOfInputText()
 //默认false
 .cancelOnTouchOutside(false)
 .build(activity)
-.show()
+.show();
 ```
 ### dialog显示监听器
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfInputText()
-    .dialogShowListener {
-        //do something
-    }
-    .build(activity)
-    .show()
+        .dialogShowListener(new DialogInterface.OnShowListener() {
+            @Override
+            public void onShow(DialogInterface dialog) {
+                //do something
+            }
+        })
+        .build(activity)
+        .show();
+```
+或者简写成，
+```java
+SmartDialog.builderOfInputText()
+        .dialogShowListener(dialog -> {
+            //do something
+        })
+        .build(activity)
+        .show();
 ```
 ### dialog隐藏监听器
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfInputText()
-    .dialogDismissListener {
-        //do something
-    }
-    .build(activity)
-    .show()
+        .dialogDismissListener(new DialogInterface.OnDismissListener() {
+            @Override
+            public void onDismiss(DialogInterface dialog) {
+                //do something   
+            }
+        })
+        .build(activity)
+        .show();
+```
+或者简写成，
+```java
+SmartDialog.builderOfInputText()
+        .dialogDismissListener(dialog -> {
+            //do something   
+        })
+        .build(activity)
+        .show();
 ```
 ### dialog取消监听器
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfInputText()
-    .dialogCancelListener {
-        //do something
-    }
-    .build(activity)
-    .show()
+        .dialogCancelListener(new DialogInterface.OnCancelListener() {
+            @Override
+            public void onCancel(DialogInterface dialog) {
+                //do something
+            }
+        })
+        .build(activity)
+        .show();
+```
+或者简写为，
+```java
+SmartDialog.builderOfInputText()
+        .dialogCancelListener(dialog -> {
+            //do something
+        })
+        .build(activity)
+        .show();
 ```
