@@ -20,32 +20,48 @@
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfClickedList()
-    .items(listOf("回复", "转发", "私信回复", "复制", "举报"))
-    .itemClickedListener { dialog, clickedItem ->
-        dialog.dismiss()
-        SmartToast.classic().showInCenter(clickedItem.value)
-    }
-    .build(activity)
-    .show()
+        .items(Arrays.asList("回复", "转发", "私信回复", "复制", "举报"))
+        .itemClickedListener(new ItemClickedListener() {
+            @Override
+            public void onItemClicked(DialogInterface dialog, ClickedItem clickedItem) {
+                dialog.dismiss();
+                SmartToast.classic().showInCenter(clickedItem.getValue());
+            }
+        })
+
+        .build(activity)
+        .show();
+```
+监听器可用lambda简写，
+```java
+SmartDialog.builderOfClickedList()
+        .items(Arrays.asList("回复", "转发", "私信回复", "复制", "举报"))
+        .itemClickedListener((ItemClickedListener) (dialog, clickedItem) -> {
+            dialog.dismiss();
+            SmartToast.classic().showInCenter(clickedItem.getValue());
+        })
+
+        .build(activity)
+        .show();
 ```
 ### 复用dialog
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
-val handle = SmartDialog.builderOfClickedList()
-    .items(listOf("回复", "转发", "私信回复", "复制", "举报"))
-    .itemClickedListener { dialog, clickedItem ->
-        dialog.dismiss()
-        SmartToast.classic().showInCenter(clickedItem.value)
-    }
-    .build(activity)
+ClickedListDialogFacade.Handle handle = SmartDialog.builderOfClickedList()
+        .items(Arrays.asList("回复", "转发", "私信回复", "复制", "举报"))
+        .itemClickedListener((ItemClickedListener) (dialog, clickedItem) -> {
+            dialog.dismiss();
+            SmartToast.classic().showInCenter(clickedItem.getValue());
+        })
+        .build(activity);
 ```
 ```java
 //显示
-handle.show()
+handle.show();
 //隐藏
-handle.dismiss()
+handle.dismiss();
 //是否正在显示
-handle.isShowing()
+handle.isShowing();
 ```
 ## 详细API
 ### 设置title
