@@ -3,7 +3,7 @@
 * [NotificationDialog](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java)<br/>
   通知对话框，显示一条通知消息。
 * [AcknowledgeDialog]()
-* [InputTextDialog]()
+* [InputTextDialog](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Java)<br/>
   文本输入对话框。
 * [InputNumberDialog](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Java)<br/>
   数字输入对话框。
