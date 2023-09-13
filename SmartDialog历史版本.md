@@ -1,5 +1,8 @@
 * 4.1.3
   
+  输入对话框显示时，自动弹起软键盘
+* 4.1.3
+  
   重命名一些内置dialog的alias及properties<br/>
   ClickedListDialog取消列表项是否居中的可配置项，强制居中<br/>
   ClickedListDialog、ChosenListDialog优化adapter，避免不必要的刷新<br/>
