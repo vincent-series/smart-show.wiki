@@ -70,14 +70,14 @@ handle.isShowing();
 SmartDialog.builderOfClickedList()
 .title("title")
 .build(activity)
-.show()
+.show();
 ```
 或者，
 ```java
 SmartDialog.builderOfClickedList()
 .titleResource(R.string.clicked_list_title)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置title的文本风格
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -86,22 +86,22 @@ SmartDialog.builderOfClickedList()
     //颜色，大小（单位sp），是否加粗
     .titleStyle(Color.BLUE,18f,false)
     .build(activity)
-    .show()
+    .show();
 ```
 ### 设置列表项
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfClickedList()
-    .items(listOf("回复", "转发", "私信回复", "复制", "举报"))
+    .items(Arrays.asList("回复", "转发", "私信回复", "复制", "举报"))
     .build(activity)
-    .show()
+    .show();
 ```
 或者，
 ```java
 SmartDialog.builderOfClickedList()
     .itemsResource(R.array.clicked_list_items)
     .build(activity)
-    .show()
+    .show();
 ```
 ### 设置列表项的文本风格
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -110,18 +110,31 @@ SmartDialog.builderOfClickedList()
     //颜色，大小（sp），是否加粗
     .itemStyle(Color.parseColor("#333333"), 14f, false)
     .build(activity)
-    .show()
+    .show();
 ```
 ### 设置列表项点击监听器
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfClickedList()
-    .itemClickedListener { dialog, clickedItem ->
-        dialog.dismiss()
-        //do something with clickedItem
-    }
-    .build(activity)
-    .show()
+        .itemClickedListener(new ItemClickedListener() {
+            @Override
+            public void onItemClicked(DialogInterface dialog, ClickedItem clickedItem) {
+                dialog.dismiss();
+                //do something with clickedItem  
+            }
+        })
+        .build(activity)
+        .show();
+```
+或者简写为，
+```java
+SmartDialog.builderOfClickedList()
+        .itemClickedListener((ItemClickedListener) (dialog, clickedItem) -> {
+            dialog.dismiss();
+            //do something with clickedItem
+        })
+        .build(activity)
+        .show();
 ```
 ### 设置是否dim（显示时周围背景是否变暗）
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -130,7 +143,7 @@ SmartDialog.builderOfClickedList()
 //默认为true，也就是常见的配置，dialog显示时，周围背景是灰色蒙层
 .dimBehind(true)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置是否可通过BACK键取消
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -139,7 +152,7 @@ SmartDialog.builderOfClickedList()
 //默认为true
 .cancelable(true)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置是否可通过触碰周边区域取消dialog
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -148,35 +161,71 @@ SmartDialog.builderOfClickedList()
 //默认false
 .cancelOnTouchOutside(false)
 .build(activity)
-.show()
+.show();
 ```
 ### dialog显示监听器
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfClickedList()
-    .dialogShowListener {
-        //do something
-    }
-    .build(activity)
-    .show()
+        .dialogShowListener(new DialogInterface.OnShowListener() {
+            @Override
+            public void onShow(DialogInterface dialog) {
+                //do something
+            }
+        })
+        .build(activity)
+        .show();
+```
+或者简写成，
+```java
+SmartDialog.builderOfClickedList()
+        .dialogShowListener(dialog -> {
+            //do something
+        })
+        .build(activity)
+        .show();
 ```
 ### dialog隐藏监听器
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfClickedList()
-    .dialogDismissListener {
-        //do something
-    }
-    .build(activity)
-    .show()
+        .dialogDismissListener(new DialogInterface.OnDismissListener() {
+            @Override
+            public void onDismiss(DialogInterface dialog) {
+                //do something   
+            }
+        })
+        .build(activity)
+        .show();
+```
+或者简写成，
+```java
+SmartDialog.builderOfClickedList()
+        .dialogDismissListener(dialog -> {
+            //do something   
+        })
+        .build(activity)
+        .show();
 ```
 ### dialog取消监听器
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfClickedList()
-    .dialogCancelListener {
-        //do something
-    }
-    .build(activity)
-    .show()
+        .dialogCancelListener(new DialogInterface.OnCancelListener() {
+            @Override
+            public void onCancel(DialogInterface dialog) {
+                //do something
+            }
+        })
+        .build(activity)
+        .show();
+```
+或者简写为，
+```java
+SmartDialog.builderOfClickedList()
+        .dialogCancelListener(dialog -> {
+            //do something
+        })
+        .build(activity)
+        .show();
 ```
