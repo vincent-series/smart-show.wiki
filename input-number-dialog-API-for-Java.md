@@ -28,38 +28,55 @@
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfInputNumber()
-    .title("请输入货物件数")
-    .defaultFilledNumber("5")
-    .numberUnit("件")
-    .numberType(NumberType.INTEGER)
-    .confirmBtnListener { dialog, number ->
-        dialog.dismiss()
-        SmartToast.classic().showInCenter("您选择的件数为:$number")
-    }
-    .build(activity)
-    .show()
+        .title("请输入货物件数")
+        .defaultFilledNumber("5")
+        .numberUnit("件")
+        .numberType(NumberType.INTEGER)
+        .confirmBtnListener(new InputNumberConfirmListener() {
+            @Override
+            public void onInputNumberConfirmed(DialogInterface dialog, String number) {
+                dialog.dismiss();
+                SmartToast.classic().showInCenter("您选择的件数为:" + number);
+            }
+        })
+        .build(activity)
+        .show();
+```
+监听器可用lambda简写，
+```java
+SmartDialog.builderOfInputNumber()
+        .title("请输入货物件数")
+        .defaultFilledNumber("5")
+        .numberUnit("件")
+        .numberType(NumberType.INTEGER)
+        .confirmBtnListener((InputNumberConfirmListener) (dialog, number) -> {
+            dialog.dismiss();
+            SmartToast.classic().showInCenter("您选择的件数为:" + number);
+        })
+        .build(activity)
+        .show();
 ```
 ### 复用dialog
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
-val handle = SmartDialog.builderOfInputNumber()
-    .title("请输入货物件数")
-    .defaultFilledNumber("5")
-    .numberUnit("件")
-    .numberType(NumberType.INTEGER)
-    .confirmBtnListener { dialog, number ->
-        dialog.dismiss()
-        SmartToast.classic().showInCenter("您选择的件数为:$number")
-    }
-    .build(activity)
+InputNumberDialogFacade.Handle handle = SmartDialog.builderOfInputNumber()
+        .title("请输入货物件数")
+        .defaultFilledNumber("5")
+        .numberUnit("件")
+        .numberType(NumberType.INTEGER)
+        .confirmBtnListener((InputNumberConfirmListener) (dialog, number) -> {
+            dialog.dismiss();
+            SmartToast.classic().showInCenter("您选择的件数为:" + number);
+        })
+        .build(activity);
 ```
 ```java
 //显示
-handle.show()
+handle.show();
 //隐藏
-handle.dismiss()
+handle.dismiss();
 //是否正在显示
-handle.isShowing()
+handle.isShowing();
 ```
 ## 详细API
 ### 设置title
@@ -68,14 +85,14 @@ handle.isShowing()
 SmartDialog.builderOfInputNumber()
 .title("title")
 .build(activity)
-.show()
+.show();
 ```
 或者，
 ```java
 SmartDialog.builderOfInputNumber()
 .titleResource(R.string.input_number_title)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置title的文本风格
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -84,7 +101,7 @@ SmartDialog.builderOfInputNumber()
     //颜色，大小（单位sp），是否加粗
     .titleStyle(Color.BLUE,18f,false)
     .build(activity)
-    .show()
+    .show();
 ```
 ### 设置默认填充的数字
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
@@ -93,7 +110,7 @@ SmartDialog.builderOfInputNumber()
 SmartDialog.builderOfInputNumber()
     .defaultFilledNumber("5")
     .build(activity)
-    .show()
+    .show();
 ```
 ### 设置hint
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -101,14 +118,14 @@ SmartDialog.builderOfInputNumber()
 SmartDialog.builderOfInputNumber()
     .hint("请输入货物件数")
     .build(activity)
-    .show()
+    .show();
 ```
 或者，
 ```java
 SmartDialog.builderOfInputNumber()
     .hintResource(R.string.input_hint)
     .build(activity)
-    .show()
+    .show();
 ```
 ### 设置输入的数字的类型
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
@@ -118,7 +135,7 @@ NumberType.DECIMAL 小数
 SmartDialog.builderOfInputNumber()
     .numberType(NumberType.INTEGER)
     .build(activity)
-    .show()
+    .show();
 ```
 ### 设置是否支持输入正负符号
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
@@ -126,7 +143,7 @@ SmartDialog.builderOfInputNumber()
 SmartDialog.builderOfInputNumber()
     .numberSigned(false)
     .build(activity)
-    .show()
+    .show();
 ```
 ### 设置数字的单位
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
@@ -134,14 +151,14 @@ SmartDialog.builderOfInputNumber()
 SmartDialog.builderOfInputNumber()
     .numberUnit("件")
     .build(activity)
-    .show()
+    .show();
 ```
 或者，
 ```java
 SmartDialog.builderOfInputNumber()
     .numberUnitResource(R.string.number_unit)
     .build(activity)
-    .show()
+    .show();
 ```
 ### 设置确定按钮的文本
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
@@ -150,14 +167,14 @@ SmartDialog.builderOfInputNumber()
 SmartDialog.builderOfInputNumber()
     .confirmBtnLabel("确定")
     .build(activity)
-    .show()
+    .show();
 ```
 或者，
 ```java
 SmartDialog.builderOfInputNumber()
     .confirmBtnLabelResource(R.string.confirm_btn_label)
     .build(activity)
-    .show()
+    .show();
 ```
 ### 设置确定按钮的文本风格
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -166,18 +183,31 @@ SmartDialog.builderOfInputNumber()
 //颜色，大小（单位sp），是否加粗
 .confirmBtnLabelStyle(Color.BLUE,14f,false)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置确定按钮监听器
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
 ```java
 SmartDialog.builderOfInputNumber()
-    .confirmBtnListener { dialog, number -> 
-        dialog.dismiss()
-        //do something with number
-    }
-    .build(activity)
-    .show()
+        .confirmBtnListener(new InputNumberConfirmListener() {
+            @Override
+            public void onInputNumberConfirmed(DialogInterface dialog, String number) {
+                dialog.dismiss();
+                //do something with number
+            }
+        })
+        .build(activity)
+        .show();
+```
+或者简写为，
+```java
+SmartDialog.builderOfInputNumber()
+        .confirmBtnListener((InputNumberConfirmListener) (dialog, number) -> {
+            dialog.dismiss();
+            //do something with number
+        })
+        .build(activity)
+        .show();
 ```
 ### 设置取消按钮的文本
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -185,14 +215,14 @@ SmartDialog.builderOfInputNumber()
 SmartDialog.builderOfInputNumber()
 .cancelBtnLabel("取消")
 .build(activity)
-.show()
+.show();
 ```
 或者，
 ```java
 SmartDialog.builderOfInputNumber()
 .cancelBtnLabelResource(R.string.cancel_btn_label)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置取消按钮的文本风格
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -201,19 +231,32 @@ SmartDialog.builderOfInputNumber()
 //颜色，大小（单位sp），是否加粗
 .cancelBtnLabelStyle(Color.BLUE,14f,false)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置取消按钮监听器
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
 可以不设置监听器，默认监听器的效果是隐藏对话框。如想设置监听器，则通过函数confirmBtnListener：
 ```java
 SmartDialog.builderOfInputNumber()
-.cancelBtnListener {
-    //do something
-    it.dismiss()
-}
-.build(activity)
-.show()
+        .cancelBtnListener(new CancelBtnListener() {
+            @Override
+            public void onCancelBtnClicked(DialogInterface dialog) {
+                //do something
+                dialog.dismiss();
+            }
+        })
+        .build(activity)
+        .show();
+```
+或简写为，
+```java
+SmartDialog.builderOfInputNumber()
+        .cancelBtnListener((CancelBtnListener) dialog -> {
+            //do something
+            dialog.dismiss();
+        })
+        .build(activity)
+        .show();
 ```
 ### 设置是否dim（显示时周围背景是否变暗）
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -222,7 +265,7 @@ SmartDialog.builderOfInputNumber()
 //默认为true，也就是常见的配置，dialog显示时，周围背景是灰色蒙层
 .dimBehind(true)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置是否可通过BACK键取消
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -231,7 +274,7 @@ SmartDialog.builderOfInputNumber()
 //默认为true
 .cancelable(true)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置是否可通过触碰周边区域取消dialog
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -240,7 +283,7 @@ SmartDialog.builderOfInputNumber()
 //默认false
 .cancelOnTouchOutside(false)
 .build(activity)
-.show()
+.show();
 ```
 ### dialog显示监听器
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
