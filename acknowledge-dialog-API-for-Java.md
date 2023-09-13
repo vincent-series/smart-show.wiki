@@ -26,24 +26,46 @@
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/acknowledge-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfAcknowledge()
-.message("are you sure?")
-.build(activity)
-.show()
+        .message("are you sure?")
+        .confirmBtnListener(new ConfirmBtnListener() {
+            @Override
+            public void onConfirmBtnClicked(DialogInterface dialog) {
+                dialog.dismiss();
+                //do something
+            }
+        })
+        .build(activity)
+        .show();
+```
+监听器可用lambda简写，
+```java
+SmartDialog.builderOfAcknowledge()
+        .message("are you sure?")
+        .confirmBtnListener((ConfirmBtnListener) dialog -> {
+            dialog.dismiss();
+            //do something
+        })
+        .build(activity)
+        .show();
 ```
 ### 复用dialog
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/acknowledge-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
-val handle= SmartDialog.builderOfAcknowledge()
-    .message("are you sure?")
-    .build(activity)
+AcknowledgeDialogFacade.Handle handle = SmartDialog.builderOfAcknowledge()
+        .message("are you sure?")
+        .confirmBtnListener((ConfirmBtnListener) dialog -> {
+            dialog.dismiss();
+            //do something
+        })
+        .build(activity);
 ```
 ```java
 //显示
-handle.show()
+handle.show();
 //隐藏
-handle.dismiss()
+handle.dismiss();
 //是否正在显示
-handle.isShowing()
+handle.isShowing();
 ```
 ## 详细API
 ### 设置title
@@ -52,14 +74,14 @@ handle.isShowing()
 SmartDialog.builderOfAcknowledge()
 .title("title")
 .build(activity)
-.show()
+.show();
 ```
 或者，
 ```java
 SmartDialog.builderOfAcknowledge()
 .titleResource(R.string.acknowledge_title)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置title的文本风格
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/acknowledge-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -68,7 +90,7 @@ SmartDialog.builderOfAcknowledge()
 //颜色，大小（单位sp），是否加粗
 .titleStyle(Color.BLUE,18f,false)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置message
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/acknowledge-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -76,14 +98,14 @@ SmartDialog.builderOfAcknowledge()
 SmartDialog.builderOfAcknowledge()
 .message("are you sure?")
 .build(activity)
-.show()
+.show();
 ```
 或者，
 ```java
 SmartDialog.builderOfAcknowledge()
 .messageResource(R.string.acknowledge_message)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置message的文本风格
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/acknowledge-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -92,7 +114,7 @@ SmartDialog.builderOfAcknowledge()
 //颜色，大小（单位sp），是否加粗
 .messageStyle(Color.RED,14f,false)
 .build(activity)
-.show()
+.show();
 ```
 ### 倒计时启用确认按钮
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/acknowledge-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
@@ -102,7 +124,7 @@ SmartDialog.builderOfAcknowledge()
     .message("开启开发者模式？")
     .delayToConfirm(5)
     .build(activity)
-    .show()
+    .show();
 ```
 ### 设置确定按钮的文本
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/acknowledge-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -110,14 +132,14 @@ SmartDialog.builderOfAcknowledge()
 SmartDialog.builderOfAcknowledge()
 .confirmBtnLabel("确定")
 .build(activity)
-.show()
+.show();
 ```
 或者，
 ```java
 SmartDialog.builderOfAcknowledge()
 .confirmBtnLabelResource(R.string.confirm_label)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置确定按钮的文本风格
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/acknowledge-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -126,18 +148,31 @@ SmartDialog.builderOfAcknowledge()
 //颜色，大小（单位sp），是否加粗
 .confirmBtnLabelStyle(Color.BLUE,14f,false)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置确定按钮监听器
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/acknowledge-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
 ```java
 SmartDialog.builderOfAcknowledge()
-.confirmBtnListener {
-    //do something
-    it.dismiss()
-}
-.build(activity)
-.show()
+        .confirmBtnListener(new ConfirmBtnListener() {
+            @Override
+            public void onConfirmBtnClicked(DialogInterface dialog) {
+                //do something
+                dialog.dismiss();
+            }
+        })
+        .build(activity)
+        .show();
+```
+或简写为，
+```java
+SmartDialog.builderOfAcknowledge()
+        .confirmBtnListener((ConfirmBtnListener) dialog -> {
+            //do something
+            dialog.dismiss();
+        })
+        .build(activity)
+        .show();
 ```
 ### 设置取消按钮的文本
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/acknowledge-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -145,14 +180,14 @@ SmartDialog.builderOfAcknowledge()
 SmartDialog.builderOfAcknowledge()
 .cancelBtnLabel("取消")
 .build(activity)
-.show()
+.show();
 ```
 或者，
 ```java
 SmartDialog.builderOfAcknowledge()
 .cancelBtnLabelResource(R.string.cancel_label)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置取消按钮的文本风格
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/acknowledge-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -161,19 +196,32 @@ SmartDialog.builderOfAcknowledge()
 //颜色，大小（单位sp），是否加粗
 .cancelBtnLabelStyle(Color.BLUE,14f,false)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置取消按钮监听器
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/acknowledge-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
 可以不设置监听器，默认监听器的效果是隐藏对话框。如想设置监听器，则通过函数confirmBtnListener：
 ```java
 SmartDialog.builderOfAcknowledge()
-.cancelBtnListener {
-    //do something
-    it.dismiss()
-}
-.build(activity)
-.show()
+        .cancelBtnListener(new CancelBtnListener() {
+            @Override
+            public void onCancelBtnClicked(DialogInterface dialog) {
+                //do something
+                dialog.dismiss();
+            }
+        })
+        .build(activity)
+        .show();
+```
+或简写为，
+```java
+SmartDialog.builderOfAcknowledge()
+        .cancelBtnListener((CancelBtnListener) dialog -> {
+            //do something
+            dialog.dismiss();
+        })
+        .build(activity)
+        .show();
 ```
 ### 设置是否dim（显示时周围背景是否变暗）
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/acknowledge-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -182,7 +230,7 @@ SmartDialog.builderOfAcknowledge()
 //默认为true，也就是常见的配置，dialog显示时，周围背景是灰色蒙层
 .dimBehind(true)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置是否可通过BACK键取消
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/acknowledge-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -191,7 +239,7 @@ SmartDialog.builderOfAcknowledge()
 //默认为true
 .cancelable(true)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置是否可通过触碰周边区域取消dialog
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/acknowledge-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -200,35 +248,71 @@ SmartDialog.builderOfAcknowledge()
 //默认false
 .cancelOnTouchOutside(false)
 .build(activity)
-.show()
+.show();
 ```
 ### dialog显示监听器
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/acknowledge-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfAcknowledge()
-.dialogShowListener {
-    //do something
-}
-.build(activity)
-.show()
+        .dialogShowListener(new DialogInterface.OnShowListener() {
+            @Override
+            public void onShow(DialogInterface dialog) {
+                //do something
+            }
+        })
+        .build(activity)
+        .show();
+```
+或者简写成，
+```java
+SmartDialog.builderOfAcknowledge()
+        .dialogShowListener(dialog -> {
+            //do something
+        })
+        .build(activity)
+        .show();
 ```
 ### dialog隐藏监听器
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/acknowledge-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfAcknowledge()
-.dialogDismissListener {
-    //do something
-}
-.build(activity)
-.show()
+        .dialogDismissListener(new DialogInterface.OnDismissListener() {
+            @Override
+            public void onDismiss(DialogInterface dialog) {
+                //do something   
+            }
+        })
+        .build(activity)
+        .show();
 ```
-### dialoig取消监听器
+或者简写成，
+```java
+SmartDialog.builderOfAcknowledge()
+        .dialogDismissListener(dialog -> {
+            //do something   
+        })
+        .build(activity)
+        .show();
+```
+### dialog取消监听器
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/acknowledge-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfAcknowledge()
-.dialogCancelListener {
-    //do something
-}
-.build(activity)
-.show()
+        .dialogCancelListener(new DialogInterface.OnCancelListener() {
+            @Override
+            public void onCancel(DialogInterface dialog) {
+                //do something
+            }
+        })
+        .build(activity)
+        .show();
+```
+或者简写为，
+```java
+SmartDialog.builderOfAcknowledge()
+        .dialogCancelListener(dialog -> {
+            //do something
+        })
+        .build(activity)
+        .show();
 ```
