@@ -24,22 +24,22 @@
 SmartDialog.builderOfNotification()
     .message("I'm a notification")
     .build(activity)
-    .show()
+    .show();
 ```
 ### 复用dialog
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 val handle = SmartDialog.builderOfNotification()
     .message("I'm a notification")
-    .build(activity)
+    .build(activity);
 ```
 ```java
 //显示
-handle.show()
+handle.show();
 //隐藏
-handle.dismiss()
+handle.dismiss();
 //是否正在显示
-handle.isShowing()
+handle.isShowing();
 ```
 ## 详细API
 ### 设置title
@@ -48,14 +48,14 @@ handle.isShowing()
 SmartDialog.builderOfNotification()
 .title("title")
 .build(activity)
-.show()
+.show();
 ```
 或者，
 ```java
 SmartDialog.builderOfNotification()
 .titleResource(R.string.notification_title)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置title的文本风格
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -64,7 +64,7 @@ SmartDialog.builderOfNotification()
     //颜色，大小（单位sp），是否加粗
     .titleStyle(Color.BLUE,18f,false)
     .build(activity)
-    .show()
+    .show();
 ```
 ### 设置message
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -72,14 +72,14 @@ SmartDialog.builderOfNotification()
 SmartDialog.builderOfNotification()
 .message("I'm a notification")
 .build(activity)
-.show()
+.show();
 ```
 或者，
 ```java
 SmartDialog.builderOfNotification()
 .messageResource(R.string.notification)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置message的文本风格
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -88,7 +88,7 @@ SmartDialog.builderOfNotification()
     //颜色，大小（单位sp），是否加粗
     .messageStyle(Color.RED,14f,false)
     .build(activity)
-    .show()
+    .show();
 ```
 ### 设置确定按钮的文本
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -96,14 +96,14 @@ SmartDialog.builderOfNotification()
 SmartDialog.builderOfNotification()
 .confirmBtnLabel("确定")
 .build(activity)
-.show()
+.show();
 ```
 或者，
 ```java
 SmartDialog.builderOfNotification()
 .confirmBtnLabelResource(R.string.confirm_label)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置确定按钮的文本风格
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -112,19 +112,32 @@ SmartDialog.builderOfNotification()
 //颜色，大小（单位sp），是否加粗
 .confirmBtnLabelStyle(Color.BLUE,14f,false)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置确定按钮监听器
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
 可以不设置监听器，默认监听器的效果是隐藏对话框。如想设置监听器，则通过函数confirmBtnListener：
 ```java
 SmartDialog.builderOfNotification()
-    .confirmBtnListener {
-        //do something
-        it.dismiss()
-    }
-    .build(activity)
-    .show()
+        .confirmBtnListener(new ConfirmBtnListener() {
+            @Override
+            public void onConfirmBtnClicked(DialogInterface dialog) {
+                //do something
+                dialog.dismiss();
+            }
+        })
+        .build(activity)
+        .show();
+```
+或简写为，
+```java
+SmartDialog.builderOfNotification()
+        .confirmBtnListener((ConfirmBtnListener) dialog -> {
+            //do something
+            dialog.dismiss();
+        })
+        .build(activity)
+        .show();
 ```
 ### 设置是否dim（显示时周围背景是否变暗）
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -133,7 +146,7 @@ SmartDialog.builderOfNotification()
 //默认为true，也就是常见的配置，dialog显示时，周围背景是灰色蒙层
 .dimBehind(true)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置是否可通过BACK键取消
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -142,7 +155,7 @@ SmartDialog.builderOfNotification()
 //默认为true
 .cancelable(true)
 .build(activity)
-.show()
+.show();
 ```
 ### 设置是否可通过触碰周边区域取消dialog
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
@@ -151,35 +164,71 @@ SmartDialog.builderOfNotification()
 //默认false
 .cancelOnTouchOutside(false)
 .build(activity)
-.show()
+.show();
 ```
 ### dialog显示监听器
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfNotification()
-    .dialogShowListener {
-        //do something
-    }
-    .build(activity)
-    .show()
+        .dialogShowListener(new DialogInterface.OnShowListener() {
+            @Override
+            public void onShow(DialogInterface dialog) {
+                //do something
+            }
+        })
+        .build(activity)
+        .show();
+```
+或者简写成，
+```java
+SmartDialog.builderOfNotification()
+        .dialogShowListener(dialog -> {
+            //do something
+        })
+        .build(activity)
+        .show();
 ```
 ### dialog隐藏监听器
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfNotification()
-    .dialogDismissListener {
-        //do something
-    }
-    .build(activity)
-    .show()
+        .dialogDismissListener(new DialogInterface.OnDismissListener() {
+            @Override
+            public void onDismiss(DialogInterface dialog) {
+                //do something   
+            }
+        })
+        .build(activity)
+        .show();
 ```
-### dialoig取消监听器
+或者简写成，
+```java
+SmartDialog.builderOfNotification()
+        .dialogDismissListener(dialog -> {
+            //do something   
+        })
+        .build(activity)
+        .show();
+```
+### dialog取消监听器
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```java
 SmartDialog.builderOfNotification()
-    .dialogCancelListener {
-        //do something
-    }
-    .build(activity)
-    .show()
+        .dialogCancelListener(new DialogInterface.OnCancelListener() {
+            @Override
+            public void onCancel(DialogInterface dialog) {
+                //do something
+            }
+        })
+        .build(activity)
+        .show();
+```
+或者简写为，
+```java
+SmartDialog.builderOfNotification()
+        .dialogCancelListener(dialog -> {
+            //do something
+        })
+        .build(activity)
+        .show();
 ```
