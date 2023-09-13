@@ -5,7 +5,7 @@
 * [AcknowledgeDialog]()
 * [InputTextDialog]()
 * [InputNumberDialog]()
-* [ClickedListDialog]()<br/>
+* [ClickedListDialog](https://github.com/vincent-series/smart-show/wiki/clicked-list-dialog-API-for-Java)<br/>
   列表选择对话框，单选，直接通过点击列表项确认选择。
 * [ChosenListDialog](https://github.com/vincent-series/smart-show/wiki/chosen-list-dialog-API-for-Java)<br/>
   列表选择对话框，支持单选和多选，通过确认按钮确定最终的选择。
