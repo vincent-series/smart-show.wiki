@@ -2,7 +2,8 @@
 ## 内置Dialog
 * [NotificationDialog](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Java)<br/>
   通知对话框，显示一条通知消息。
-* [AcknowledgeDialog]()
+* [AcknowledgeDialog](https://github.com/vincent-series/smart-show/wiki/acknowledge-dialog-API-for-Java)<br/>
+  确认对话框，询问yes or no。
 * [InputTextDialog](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Java)<br/>
   文本输入对话框。
 * [InputNumberDialog](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Java)<br/>
