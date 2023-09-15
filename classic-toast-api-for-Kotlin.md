@@ -2,7 +2,7 @@
 ## 目录导航
 * 快速上手
   * [底部显示]()
-  * [中心显示]()
+  * [居中显示]()
   * [顶部显示]()
 * 配置风格
   * []
@@ -15,7 +15,7 @@ SmartToast.classic().show("show at bottom")
 ```kotlin
 SmartToast.classic().show(R.string.bottom_toast_msg)
 ```
-### 中心展示
+### 居中展示
 ```kotlin
 SmartToast.classic().showInCenter("show in center")
 ```
