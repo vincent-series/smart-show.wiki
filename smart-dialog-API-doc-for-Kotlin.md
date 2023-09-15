@@ -1,9 +1,11 @@
 [返回](https://github.com/vincent-series/smart-show#api%E6%96%87%E6%A1%A3)
 ## 内置Dialog
 * [NotificationDialog](https://github.com/vincent-series/smart-show/wiki/notification-dialog-API-for-Kotlin)<br/>
-  通知对话框，显示一条通知消息。
+  通知对话框，显示一条通知消息。<br/>
+  <img src="https://gitee.com/vincent-resources/resources/raw/master/notification_dialog.jpg" width="30%">
 * [AcknowledgeDialog](https://github.com/vincent-series/smart-show/wiki/acknowledge-dialog-API-for-Kotlin)<br/>
-  确认对话框，询问yes or no。
+  确认对话框，确认用户操作。<br/>
+  <img src="https://gitee.com/vincent-resources/resources/raw/master/acknowledge_dialog.jpg" width="30%"> 
 * [InputTextDialog](https://github.com/vincent-series/smart-show/wiki/input-text-dialog-API-for-Kotlin)<br/>
   文本输入对话框。
 * [InputNumberDialog](https://github.com/vincent-series/smart-show/wiki/input-number-dialog-API-for-Kotlin)<br/>
