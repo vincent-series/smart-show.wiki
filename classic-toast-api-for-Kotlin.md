@@ -9,7 +9,7 @@
   * []
 ## 快速上手
 ### 底部展示
-[回到目录导航]()
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/classic-toast-api-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 //short toast
 SmartToast.classic().show("I'm a short bottom toast")
@@ -24,6 +24,7 @@ SmartToast.classic().show(R.string.toast_msg)
 SmartToast.classic().showLong(R.string.toast_msg)
 ```
 ### 居中展示
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/classic-toast-api-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 //short toast
 SmartToast.classic().showInCenter("I'm a short central toast")
@@ -36,6 +37,7 @@ SmartToast.classic().showInCenter(R.string.toast_msg)
 SmartToast.classic().showLongInCenter(R.string.toast_msg)
 ```
 ### 顶部展示
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/classic-toast-api-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 SmartToast.classic().showAtTop("I'm a short top toast")
 SmartToast.classic().showLongAtTop("I'm a long top toast")
@@ -46,6 +48,7 @@ SmartToast.classic().showAtTop(R.string.toast_msg)
 SmartToast.classic().showLongAtTop(R.string.toast_msg)
 ```
 ### 任意位置展示
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/classic-toast-api-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 //short toast
 SmartToast.classic().showAtLocation("I'm a short toast",gravity, xOffsetDp, yOffsetDp)
