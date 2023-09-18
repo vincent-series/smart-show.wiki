@@ -3,7 +3,7 @@
 * 快速上手
   * [底部展示](https://github.com/vincent-series/smart-show/wiki/classic-toast-api-for-Kotlin#%E5%BA%95%E9%83%A8%E6%98%BE%E7%A4%BA)
   * [居中展示](https://github.com/vincent-series/smart-show/wiki/classic-toast-api-for-Kotlin#%E5%B1%85%E4%B8%AD%E5%B1%95%E7%A4%BA)
-  * [顶部展示]()
+  * [顶部展示](https://github.com/vincent-series/smart-show/wiki/classic-toast-api-for-Kotlin#%E9%A1%B6%E9%83%A8%E5%B1%95%E7%A4%BA)
 * 配置风格
   * []
 ## 快速上手
@@ -36,10 +36,10 @@ SmartToast.classic().showLongInCenter(R.string.toast_msg)
 ### 顶部展示
 ```kotlin
 SmartToast.classic().showAtTop("I'm a short top toast")
-SmartToast.classic().showAtTop("I'm a long top toast")
+SmartToast.classic().showLongAtTop("I'm a long top toast")
 ```
 或者，
 ```kotlin
 SmartToast.classic().showAtTop(R.string.toast_msg)
-SmartToast.classic().showAtTop(R.string.toast_msg)
+SmartToast.classic().showLongAtTop(R.string.toast_msg)
 ```
