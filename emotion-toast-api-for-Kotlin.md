@@ -1,17 +1,21 @@
 [返回API首页](https://github.com/vincent-series/smart-show/wiki/smart-toast-API-for-Kotlin)
 ## 目录导航
 * 快速上手
-  * [普通](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E5%B1%85%E4%B8%AD%E5%B1%95%E7%A4%BA)
-  * [警告](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E9%A1%B6%E9%83%A8%E5%B1%95%E7%A4%BA)
-  * [](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E4%BB%BB%E6%84%8F%E4%BD%8D%E7%BD%AE%E5%B1%95%E7%A4%BA)
+  * [普通](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E6%99%AE%E9%80%9A)
+  * [警告](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E8%AD%A6%E5%91%8A)
+  * [成功](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E6%88%90%E5%8A%9F)
+  * [错误](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E9%94%99%E8%AF%AF)
+  * [失败](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E5%A4%B1%E8%B4%A5)
+  * [完成](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E5%AE%8C%E6%88%90)
+  * [禁止](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E7%A6%81%E6%AD%A2)
+  * [等待](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E7%AD%89%E5%BE%85)
 * 配置风格
-* [配置背景](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E9%85%8D%E7%BD%AE%E8%83%8C%E6%99%AF)
-* [配置背景颜色](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E9%85%8D%E7%BD%AE%E8%83%8C%E6%99%AF%E9%A2%9C%E8%89%B2)
-* [配置消息文本风格](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E9%85%8D%E7%BD%AE%E6%B6%88%E6%81%AF%E6%96%87%E6%9C%AC%E7%9A%84%E9%A3%8E%E6%A0%BC)
-* [配置Icon](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E9%85%8D%E7%BD%AEicon)
-* [配置Icon大小](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E9%85%8D%E7%BD%AEicon)
-* [配置Icon位置（位于消息文本左侧还是右侧）](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E9%85%8D%E7%BD%AEicon%E4%BD%8D%E7%BD%AE%E6%B6%88%E6%81%AF%E6%96%87%E6%9C%AC%E5%B7%A6%E4%BE%A7%E8%BF%98%E6%98%AF%E5%8F%B3%E4%BE%A7)
-* [配置Icon与消息文本的间距](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E9%85%8D%E7%BD%AEicon%E4%B8%8E%E6%B6%88%E6%81%AF%E6%96%87%E6%9C%AC%E7%9A%84%E9%97%B4%E8%B7%9D)
+  * [配置背景](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E9%85%8D%E7%BD%AE%E8%83%8C%E6%99%AF)
+  * [配置背景颜色](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E9%85%8D%E7%BD%AE%E8%83%8C%E6%99%AF%E9%A2%9C%E8%89%B2)
+  * [配置消息文本风格](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E9%85%8D%E7%BD%AE%E6%B6%88%E6%81%AF%E6%96%87%E6%9C%AC%E7%9A%84%E9%A3%8E%E6%A0%BC)
+  * [配置Icon](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E9%85%8D%E7%BD%AEicon)
+  * [配置Icon大小](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E9%85%8D%E7%BD%AEicon)
+  * [配置Icon与消息文本的间距](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E9%85%8D%E7%BD%AEicon%E4%B8%8E%E6%B6%88%E6%81%AF%E6%96%87%E6%9C%AC%E7%9A%84%E9%97%B4%E8%B7%9D)
 ## 快速上手
 ### 普通
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
