@@ -1,3 +1,6 @@
+* 4.1.1
+  
+  修复不同机型，message size差异大的问题。
 * 4.1.0
   
   升级common lib。
