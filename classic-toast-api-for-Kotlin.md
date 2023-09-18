@@ -9,25 +9,37 @@
 ## 快速上手
 ### 底部展示
 ```kotlin
-SmartToast.classic().show("show at bottom")
+//short toast
+SmartToast.classic().show("I'm a short bottom toast")
+//long toast
+SmartToast.classic().showLong("I'm a long bottom toast")
 ```
 或者，
 ```kotlin
-SmartToast.classic().show(R.string.bottom_toast_msg)
+//short toast
+SmartToast.classic().show(R.string.toast_msg)
+//long toast
+SmartToast.classic().showLong(R.string.toast_msg)
 ```
 ### 居中展示
 ```kotlin
-SmartToast.classic().showInCenter("show in center")
+//short toast
+SmartToast.classic().showInCenter("I'm a short central toast")
+//long toast
+SmartToast.classic().showLongInCenter("I'm a long central toast")
 ```
 或者，
 ```kotlin
-SmartToast.classic().showInCenter(R.string.center_toast_msg)
+SmartToast.classic().showInCenter(R.string.toast_msg)
+SmartToast.classic().showLongInCenter(R.string.toast_msg)
 ```
 ### 顶部展示
 ```kotlin
-SmartToast.classic().showAtTop("show at top")
+SmartToast.classic().showAtTop("I'm a short top toast")
+SmartToast.classic().showAtTop("I'm a long top toast")
 ```
 或者，
 ```kotlin
-
+SmartToast.classic().showAtTop(R.string.toast_msg)
+SmartToast.classic().showAtTop(R.string.toast_msg)
 ```
