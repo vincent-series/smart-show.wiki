@@ -1,10 +1,10 @@
 [返回API首页](https://github.com/vincent-series/smart-show/wiki/smart-toast-API-for-Kotlin)
 ## 目录导航
 * 快速上手
-* [底部展示](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E5%BA%95%E9%83%A8%E5%B1%95%E7%A4%BA)
-* [居中展示](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E5%B1%85%E4%B8%AD%E5%B1%95%E7%A4%BA)
-* [顶部展示](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E9%A1%B6%E9%83%A8%E5%B1%95%E7%A4%BA)
-* [任意位置展示](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E4%BB%BB%E6%84%8F%E4%BD%8D%E7%BD%AE%E5%B1%95%E7%A4%BA)
+  * [](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E5%BA%95%E9%83%A8%E5%B1%95%E7%A4%BA)
+  * [居中展示](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E5%B1%85%E4%B8%AD%E5%B1%95%E7%A4%BA)
+  * [顶部展示](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E9%A1%B6%E9%83%A8%E5%B1%95%E7%A4%BA)
+  * [任意位置展示](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E4%BB%BB%E6%84%8F%E4%BD%8D%E7%BD%AE%E5%B1%95%E7%A4%BA)
 * 配置风格
 * [配置背景](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E9%85%8D%E7%BD%AE%E8%83%8C%E6%99%AF)
 * [配置背景颜色](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E9%85%8D%E7%BD%AE%E8%83%8C%E6%99%AF%E9%A2%9C%E8%89%B2)
@@ -14,13 +14,13 @@
 * [配置Icon位置（位于消息文本左侧还是右侧）](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E9%85%8D%E7%BD%AEicon%E4%BD%8D%E7%BD%AE%E6%B6%88%E6%81%AF%E6%96%87%E6%9C%AC%E5%B7%A6%E4%BE%A7%E8%BF%98%E6%98%AF%E5%8F%B3%E4%BE%A7)
 * [配置Icon与消息文本的间距](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E9%85%8D%E7%BD%AEicon%E4%B8%8E%E6%B6%88%E6%81%AF%E6%96%87%E6%9C%AC%E7%9A%84%E9%97%B4%E8%B7%9D)
 ## 快速上手
-### 底部展示
+### 普通信息
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 //short toast
-SmartToast.emotion().show("I'm a short bottom toast")
+SmartToast.emotion().info("当前网络良好")
 //long toast
-SmartToast.emotion().showLong("I'm a long bottom toast")
+SmartToast.emotion().infoLong("当前网络良好")
 ```
 或者，
 ```kotlin
