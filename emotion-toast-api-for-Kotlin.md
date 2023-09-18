@@ -14,7 +14,7 @@
   * [配置背景颜色](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E9%85%8D%E7%BD%AE%E8%83%8C%E6%99%AF%E9%A2%9C%E8%89%B2)
   * [配置消息文本风格](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E9%85%8D%E7%BD%AE%E6%B6%88%E6%81%AF%E6%96%87%E6%9C%AC%E7%9A%84%E9%A3%8E%E6%A0%BC)
   * [配置Icon](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E9%85%8D%E7%BD%AEicon)
-  * [配置Icon大小](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E9%85%8D%E7%BD%AEicon)
+  * [配置Icon大小](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E9%85%8D%E7%BD%AEicon%E5%A4%A7%E5%B0%8F)
   * [配置Icon与消息文本的间距](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E9%85%8D%E7%BD%AEicon%E4%B8%8E%E6%B6%88%E6%81%AF%E6%96%87%E6%9C%AC%E7%9A%84%E9%97%B4%E8%B7%9D)
 ## 快速上手
 ### 普通
