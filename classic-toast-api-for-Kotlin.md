@@ -9,6 +9,7 @@
   * []
 ## 快速上手
 ### 底部展示
+[回到目录导航]()
 ```kotlin
 //short toast
 SmartToast.classic().show("I'm a short bottom toast")
