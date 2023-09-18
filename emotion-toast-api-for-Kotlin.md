@@ -1,9 +1,9 @@
 [返回API首页](https://github.com/vincent-series/smart-show/wiki/smart-toast-API-for-Kotlin)
 ## 目录导航
 * 快速上手
-  * [居中展示](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E5%B1%85%E4%B8%AD%E5%B1%95%E7%A4%BA)
-  * [顶部展示](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E9%A1%B6%E9%83%A8%E5%B1%95%E7%A4%BA)
-  * [任意位置展示](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E4%BB%BB%E6%84%8F%E4%BD%8D%E7%BD%AE%E5%B1%95%E7%A4%BA)
+  * [普通](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E5%B1%85%E4%B8%AD%E5%B1%95%E7%A4%BA)
+  * [警告](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E9%A1%B6%E9%83%A8%E5%B1%95%E7%A4%BA)
+  * [](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E4%BB%BB%E6%84%8F%E4%BD%8D%E7%BD%AE%E5%B1%95%E7%A4%BA)
 * 配置风格
 * [配置背景](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E9%85%8D%E7%BD%AE%E8%83%8C%E6%99%AF)
 * [配置背景颜色](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E9%85%8D%E7%BD%AE%E8%83%8C%E6%99%AF%E9%A2%9C%E8%89%B2)
@@ -72,6 +72,66 @@ SmartToast.emotion().errorLong("数据解析出错")
 SmartToast.emotion().error(R.string.data_parse_error)
 //long toast
 SmartToast.emotion().errorLong(R.string.data_parse_error)
+```
+### 失败消息
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
+```kotlin
+//short toast
+SmartToast.emotion().fail("保存失败")
+//long toast
+SmartToast.emotion().failLong("保存失败")
+```
+或者，
+```kotlin
+//short toast
+SmartToast.emotion().fail(R.string.save_fail)
+//long toast
+SmartToast.emotion().failLong(R.string.save_fail)
+```
+### 完成消息
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
+```kotlin
+//short toast
+SmartToast.emotion().complete("下载完成")
+//long toast
+SmartToast.emotion().completeLong("下载完成")
+```
+或者，
+```kotlin
+//short toast
+SmartToast.emotion().complete(R.string.download_complete)
+//long toast
+SmartToast.emotion().completeLong(R.string.download_complete)
+```
+### 禁止
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
+```kotlin
+//short toast
+SmartToast.emotion().forbid("当前账户不允许汇款操作")
+//long toast
+SmartToast.emotion().forbidLong("当前账户不允许汇款操作")
+```
+或者，
+```kotlin
+//short toast
+SmartToast.emotion().forbid(R.string.forbid_op)
+//long toast
+SmartToast.emotion().forbidLong(R.string.forbid_op)
+```
+### 等待
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
+```kotlin
+//short toast
+SmartToast.emotion().waiting("已在后台下载，请耐心等待")
+//long toast
+SmartToast.emotion().waitingLong("已在后台下载，请耐心等待")
+```
+或者，
+```kotlin
+//short toast
+SmartToast.emotion().waiting(R.string.wait_to_download)
+//long toast
+SmartToast.emotion().waitingLong(R.string.wait_to_download)
 ```
 ## 配置风格
 需要配置风格时，调用`config()`方法，配置结束后，调用`commit`方法生效
