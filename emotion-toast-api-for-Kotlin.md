@@ -13,7 +13,7 @@
 * [配置Icon位置（位于消息文本左侧还是右侧）](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E9%85%8D%E7%BD%AEicon%E4%BD%8D%E7%BD%AE%E6%B6%88%E6%81%AF%E6%96%87%E6%9C%AC%E5%B7%A6%E4%BE%A7%E8%BF%98%E6%98%AF%E5%8F%B3%E4%BE%A7)
 * [配置Icon与消息文本的间距](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E9%85%8D%E7%BD%AEicon%E4%B8%8E%E6%B6%88%E6%81%AF%E6%96%87%E6%9C%AC%E7%9A%84%E9%97%B4%E8%B7%9D)
 ## 快速上手
-### 普通信息
+### 普通消息
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 //short toast
@@ -24,48 +24,54 @@ SmartToast.emotion().infoLong("当前网络良好")
 或者，
 ```kotlin
 //short toast
-SmartToast.emotion().show(R.string.toast_msg)
+SmartToast.emotion().info(R.string.net_fine)
 //long toast
-SmartToast.emotion().showLong(R.string.toast_msg)
+SmartToast.emotion().infoLong(R.string.net_fine)
 ```
-### 居中展示
+### 警告消息
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 //short toast
-SmartToast.emotion().showInCenter("I'm a short central toast")
+SmartToast.emotion().warning("电量过低，请尽快充电")
 //long toast
-SmartToast.emotion().showLongInCenter("I'm a long central toast")
-```
-或者，
-```kotlin
-SmartToast.emotion().showInCenter(R.string.toast_msg)
-SmartToast.emotion().showLongInCenter(R.string.toast_msg)
-```
-### 顶部展示
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
-```kotlin
-SmartToast.emotion().showAtTop("I'm a short top toast")
-SmartToast.emotion().showLongAtTop("I'm a long top toast")
-```
-或者，
-```kotlin
-SmartToast.emotion().showAtTop(R.string.toast_msg)
-SmartToast.emotion().showLongAtTop(R.string.toast_msg)
-```
-### 任意位置展示
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
-```kotlin
-//short toast
-SmartToast.emotion().showAtLocation("I'm a short toast",gravity, xOffsetDp, yOffsetDp)
-//long toast
-SmartToast.emotion().showLongAtLocation("I'm a long toast",gravity, xOffsetDp, yOffsetDp)
+SmartToast.emotion().warningLong("电量过低，请尽快充电")
 ```
 或者，
 ```kotlin
 //short toast
-SmartToast.emotion().showAtLocation(R.string.toast_msg,gravity, xOffsetDp, yOffsetDp)
+SmartToast.emotion().warning(R.string.power_low)
 //long toast
-SmartToast.emotion().showLongAtLocation(R.string.toast_msg,gravity, xOffsetDp, yOffsetDp)
+SmartToast.emotion().warningLong(R.string.power_low)
+```
+### 成功消息
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
+```kotlin
+//short toast
+SmartToast.emotion().success("删除成功")
+//long toast
+SmartToast.emotion().successLong("删除成功")
+```
+或者，
+```kotlin
+//short toast
+SmartToast.emotion().success(R.string.delete_succ)
+//long toast
+SmartToast.emotion().successLong(R.string.delete_succ)
+```
+### 错误消息
+[回到目录导航](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
+```kotlin
+//short toast
+SmartToast.emotion().error("数据解析出错")
+//long toast
+SmartToast.emotion().errorLong("数据解析出错")
+```
+或者，
+```kotlin
+//short toast
+SmartToast.emotion().error(R.string.data_parse_error)
+//long toast
+SmartToast.emotion().errorLong(R.string.data_parse_error)
 ```
 ## 配置风格
 需要配置风格时，调用`config()`方法，配置结束后，调用`commit`方法生效
