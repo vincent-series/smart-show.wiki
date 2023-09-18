@@ -191,6 +191,7 @@ SmartToast.emotion()
     .info("I'm a toast")
 ```
 或者，
+```kotlin
 SmartToast.emotion()
     .config()
     .iconResource(R.drawable.ic_custom_icon)
