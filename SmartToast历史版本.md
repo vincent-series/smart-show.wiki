@@ -1,3 +1,8 @@
+* 4.1.4
+  
+  升级common lib<br/>
+  classic toast icon的默认大小由14dp改为比消息文本大3dp<br/>
+  精简classic toas的布局
 * 4.1.3
   
   升级common lib<br/>
