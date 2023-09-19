@@ -21,121 +21,121 @@
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 //short toast
-SmartToast.emotion().info("当前网络良好")
+SmartToast.emotion().info("当前网络良好");
 //long toast
-SmartToast.emotion().infoLong("当前网络良好")
+SmartToast.emotion().infoLong("当前网络良好");
 ```
 或者，
 ```kotlin
 //short toast
-SmartToast.emotion().info(R.string.net_fine)
+SmartToast.emotion().info(R.string.net_fine);
 //long toast
-SmartToast.emotion().infoLong(R.string.net_fine)
+SmartToast.emotion().infoLong(R.string.net_fine);
 ```
 ### 警告
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 //short toast
-SmartToast.emotion().warning("电量过低，请尽快充电")
+SmartToast.emotion().warning("电量过低，请尽快充电");
 //long toast
-SmartToast.emotion().warningLong("电量过低，请尽快充电")
+SmartToast.emotion().warningLong("电量过低，请尽快充电");
 ```
 或者，
 ```kotlin
 //short toast
-SmartToast.emotion().warning(R.string.power_low)
+SmartToast.emotion().warning(R.string.power_low);
 //long toast
-SmartToast.emotion().warningLong(R.string.power_low)
+SmartToast.emotion().warningLong(R.string.power_low);
 ```
 ### 成功
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 //short toast
-SmartToast.emotion().success("删除成功")
+SmartToast.emotion().success("删除成功");
 //long toast
-SmartToast.emotion().successLong("删除成功")
+SmartToast.emotion().successLong("删除成功");
 ```
 或者，
 ```kotlin
 //short toast
-SmartToast.emotion().success(R.string.delete_succ)
+SmartToast.emotion().success(R.string.delete_succ);
 //long toast
-SmartToast.emotion().successLong(R.string.delete_succ)
+SmartToast.emotion().successLong(R.string.delete_succ);
 ```
 ### 错误
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 //short toast
-SmartToast.emotion().error("数据解析出错")
+SmartToast.emotion().error("数据解析出错");
 //long toast
-SmartToast.emotion().errorLong("数据解析出错")
+SmartToast.emotion().errorLong("数据解析出错");
 ```
 或者，
 ```kotlin
 //short toast
-SmartToast.emotion().error(R.string.data_parse_error)
+SmartToast.emotion().error(R.string.data_parse_error);
 //long toast
-SmartToast.emotion().errorLong(R.string.data_parse_error)
+SmartToast.emotion().errorLong(R.string.data_parse_error);
 ```
 ### 失败
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 //short toast
-SmartToast.emotion().fail("保存失败")
+SmartToast.emotion().fail("保存失败");
 //long toast
-SmartToast.emotion().failLong("保存失败")
+SmartToast.emotion().failLong("保存失败");
 ```
 或者，
 ```kotlin
 //short toast
-SmartToast.emotion().fail(R.string.save_fail)
+SmartToast.emotion().fail(R.string.save_fail);
 //long toast
-SmartToast.emotion().failLong(R.string.save_fail)
+SmartToast.emotion().failLong(R.string.save_fail);
 ```
 ### 完成
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 //short toast
-SmartToast.emotion().complete("下载完成")
+SmartToast.emotion().complete("下载完成");
 //long toast
-SmartToast.emotion().completeLong("下载完成")
+SmartToast.emotion().completeLong("下载完成");
 ```
 或者，
 ```kotlin
 //short toast
-SmartToast.emotion().complete(R.string.download_complete)
+SmartToast.emotion().complete(R.string.download_complete);
 //long toast
-SmartToast.emotion().completeLong(R.string.download_complete)
+SmartToast.emotion().completeLong(R.string.download_complete);
 ```
 ### 禁止
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 //short toast
-SmartToast.emotion().forbid("当前账户不允许汇款操作")
+SmartToast.emotion().forbid("当前账户不允许汇款操作");
 //long toast
-SmartToast.emotion().forbidLong("当前账户不允许汇款操作")
+SmartToast.emotion().forbidLong("当前账户不允许汇款操作");
 ```
 或者，
 ```kotlin
 //short toast
-SmartToast.emotion().forbid(R.string.forbid_op)
+SmartToast.emotion().forbid(R.string.forbid_op);
 //long toast
-SmartToast.emotion().forbidLong(R.string.forbid_op)
+SmartToast.emotion().forbidLong(R.string.forbid_op);
 ```
 ### 等待
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 //short toast
-SmartToast.emotion().waiting("已在后台下载，请耐心等待")
+SmartToast.emotion().waiting("已在后台下载，请耐心等待");
 //long toast
-SmartToast.emotion().waitingLong("已在后台下载，请耐心等待")
+SmartToast.emotion().waitingLong("已在后台下载，请耐心等待");
 ```
 或者，
 ```kotlin
 //short toast
-SmartToast.emotion().waiting(R.string.wait_to_download)
+SmartToast.emotion().waiting(R.string.wait_to_download);
 //long toast
-SmartToast.emotion().waitingLong(R.string.wait_to_download)
+SmartToast.emotion().waitingLong(R.string.wait_to_download);
 ```
 ## 配置风格
 需要配置风格时，调用`config()`方法，配置结束后，调用`commit`方法生效
@@ -146,7 +146,7 @@ SmartToast.emotion()
     .config()
     .backgroundDrawable(drawable)
     .commit()
-    .info("I'm a toast")
+    .info("I'm a toast");
 ```
 或者，
 ```kotlin
@@ -154,7 +154,7 @@ SmartToast.emotion()
     .config()
     .backgroundResource(R.drawable.toast_bg)
     .commit()
-    .info("I'm a toast")
+    .info("I'm a toast");
 ```
 ### 配置背景颜色
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
@@ -164,7 +164,7 @@ SmartToast.emotion()
     .config()
     .backgroundColor(Color.BLUE)
     .commit()
-    .info("I'm a toast")
+    .info("I'm a toast");
 ```
 或者，
 ```kotlin
@@ -172,7 +172,7 @@ SmartToast.emotion()
     .config()
     .backgroundColorResource(R.color.colorPrimary)
     .commit()
-    .info("I'm a toast")
+    .info("I'm a toast");
 ```
 ### 配置消息文本的风格
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
@@ -182,7 +182,7 @@ SmartToast.emotion()
     //颜色，大小，是否加粗
     .messageStyle(Color.WHITE, 14f, false)
     .commit()
-    .info("I'm a toast")
+    .info("I'm a toast");
 ```
 ### 配置Icon
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
@@ -192,7 +192,7 @@ SmartToast.emotion()
     .config()
     .iconDrawable(drawable)
     .commit()
-    .info("I'm a toast")
+    .info("I'm a toast");
 ```
 或者，
 ```kotlin
@@ -200,7 +200,7 @@ SmartToast.emotion()
     .config()
     .iconResource(R.drawable.ic_custom_icon)
     .commit()
-    .info("I'm a toast")
+    .info("I'm a toast");
 ```
 ### 配置icon大小
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
@@ -209,7 +209,7 @@ SmartToast.emotion()
     .config()
     .iconSize(30f)
     .commit()
-    .info("I'm a toast")
+    .info("I'm a toast");
 ```
 ### 配置Icon与消息文本的间距
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Java#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
@@ -218,5 +218,5 @@ SmartToast.emotion()
     .config()
     .marginBetweenIconAndMsg(10f)
     .commit()
-    .info("I'm a toast")
+    .info("I'm a toast");
 ```
