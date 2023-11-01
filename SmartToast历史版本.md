@@ -1,3 +1,7 @@
+* 4.1.6
+  
+  修复emotion toast无法配置icon及icon大小的问题
+* 4.1.4
 * 4.1.5
   
   修复部分机型，activity销毁后调用dialog toast的dismiss方法crash
