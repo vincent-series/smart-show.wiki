@@ -161,3 +161,17 @@ SmartToast.classic()
     .commit()
     .show("I'm a toast")
 ```
+### 自定义时长
+```kotlin
+SmartToast.classic()
+    .config()
+    //short toast，也是默认的配置
+    .duration(Duration.SHORT)
+    .commit()
+    .show("custom duration")
+```
+duration方法的参数必须是Duration对象，有三个内置值：
+* Duration.SHORT, 2s的toast，也是不配置duration时的默认值
+* Duration.LONG，3.5s的toast
+* Duration.INDEFINITE 一直展示，直到被下一个toast覆盖，或主动调用SmartToast.dismiss()方法关闭
+此外，可通过Duration.of(value)方法，获取任意时长的Duration，单位为毫秒
