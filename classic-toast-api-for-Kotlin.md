@@ -13,6 +13,7 @@
   * [配置Icon大小](https://github.com/vincent-series/smart-show/wiki/classic-toast-api-for-Kotlin#%E9%85%8D%E7%BD%AEicon)
   * [配置Icon位置（位于消息文本左侧还是右侧）](https://github.com/vincent-series/smart-show/wiki/classic-toast-api-for-Kotlin#%E9%85%8D%E7%BD%AEicon%E4%BD%8D%E7%BD%AE%E6%B6%88%E6%81%AF%E6%96%87%E6%9C%AC%E5%B7%A6%E4%BE%A7%E8%BF%98%E6%98%AF%E5%8F%B3%E4%BE%A7)
   * [配置Icon与消息文本的间距](https://github.com/vincent-series/smart-show/wiki/classic-toast-api-for-Kotlin#%E9%85%8D%E7%BD%AEicon%E4%B8%8E%E6%B6%88%E6%81%AF%E6%96%87%E6%9C%AC%E7%9A%84%E9%97%B4%E8%B7%9D)
+  * [自定义时长](#自定义时长)
 ## 快速上手
 ### 底部展示
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/classic-toast-api-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
