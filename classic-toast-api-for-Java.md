@@ -180,6 +180,6 @@ duration方法的参数必须是Duration对象，有三个内置值：
 
 
 此外，可通过`Duration.of`方法，获取任意时长的Duration，单位为毫秒
-```kotlin
+```java
 Duration.of(5000)
 ```
