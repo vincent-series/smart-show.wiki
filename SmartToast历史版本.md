@@ -1,3 +1,6 @@
+* 4.1.7
+  
+  支持自定义时长的toast
 * 4.1.6
   
   修复emotion toast无法配置icon及icon大小的问题
