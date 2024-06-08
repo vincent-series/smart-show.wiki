@@ -171,6 +171,10 @@ SmartToast.classic()
 
 此外，可通过`Duration.of`方法，获取任意时长的`Duration`，单位为毫秒
 ```kotlin
-//显示时长设置为5秒
-Duration.of(5000)
+SmartToast.classic()
+    .config()
+    //显示时长设置为5秒
+    .duration(Duration.of(5000))
+    .commit()
+    .show("custom duration")
 ```
