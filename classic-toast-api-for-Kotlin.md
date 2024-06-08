@@ -1,7 +1,7 @@
 [返回API首页](https://github.com/vincent-series/smart-show/wiki/smart-toast-API-for-Kotlin)
 ## 目录导航
 * 快速上手
-  * [底部展示](https://github.com/vincent-series/smart-show/wiki/classic-toast-api-for-Kotlin#%E5%BA%95%E9%83%A8%E5%B1%95%E7%A4%BA)
+  * [底部展示](#%E5%BA%95%E9%83%A8%E5%B1%95%E7%A4%BA)
   * [居中展示](https://github.com/vincent-series/smart-show/wiki/classic-toast-api-for-Kotlin#%E5%B1%85%E4%B8%AD%E5%B1%95%E7%A4%BA)
   * [顶部展示](https://github.com/vincent-series/smart-show/wiki/classic-toast-api-for-Kotlin#%E9%A1%B6%E9%83%A8%E5%B1%95%E7%A4%BA)
   * [任意位置展示](https://github.com/vincent-series/smart-show/wiki/classic-toast-api-for-Kotlin#%E4%BB%BB%E6%84%8F%E4%BD%8D%E7%BD%AE%E5%B1%95%E7%A4%BA)
@@ -16,7 +16,7 @@
   * [自定义时长](#自定义时长)
 ## 快速上手
 ### 底部展示
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/classic-toast-api-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
+[回到目录导航](#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 //string msg
 SmartToast.classic().show("I'm a toast")
@@ -26,7 +26,7 @@ SmartToast.classic().show("I'm a toast")
 SmartToast.classic().show(R.string.toast_msg)
 ```
 ### 居中展示
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/classic-toast-api-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
+[回到目录导航](#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 //string msg
 SmartToast.classic().showInCenter("I'm a toast")
@@ -36,7 +36,7 @@ SmartToast.classic().showInCenter("I'm a toast")
 SmartToast.classic().showInCenter(R.string.toast_msg)
 ```
 ### 顶部展示
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/classic-toast-api-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
+[回到目录导航](#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 //string msg
 SmartToast.classic().showAtTop("I'm a toast")
@@ -46,7 +46,7 @@ SmartToast.classic().showAtTop("I'm a toast")
 SmartToast.classic().showAtTop(R.string.toast_msg)
 ```
 ### 任意位置展示
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/classic-toast-api-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
+[回到目录导航](#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
 //string msg
 SmartToast.classic().showAtLocation("I'm a toast",gravity, xOffsetDp, yOffsetDp)
@@ -59,7 +59,7 @@ SmartToast.classic().showAtLocation(R.string.toast_msg,gravity, xOffsetDp, yOffs
 需要配置风格时，调用`config()`方法，配置结束后，调用`commit`方法生效
 
 ### 配置背景
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/classic-toast-api-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
+[回到目录导航](#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
 ```kotlin
 SmartToast.classic()
     .config()
@@ -77,7 +77,7 @@ SmartToast.classic()
     .show("I'm a toast")
 ```
 ### 配置背景颜色
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/classic-toast-api-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
+[回到目录导航](#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
 配置颜色，并不会替换默认的背景drawable，只会替换其填充色
 ```kotlin
 SmartToast.classic()
@@ -96,7 +96,7 @@ SmartToast.classic()
     .show("I'm a toast")
 ```
 ### 配置消息文本的风格
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/classic-toast-api-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
+[回到目录导航](#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
 ```kotlin
 SmartToast.classic()
     .config()
@@ -106,7 +106,7 @@ SmartToast.classic()
     .show("I'm a toast")
 ```
 ### 配置Icon
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/classic-toast-api-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
+[回到目录导航](#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
 ```kotlin
 SmartToast.classic()
     .config()
@@ -124,7 +124,7 @@ SmartToast.classic()
     .show("I'm a toast")
 ```
 ### 配置icon大小
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/classic-toast-api-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
+[回到目录导航](#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
 ```kotlin
 SmartToast.classic()
     .config()
@@ -134,7 +134,7 @@ SmartToast.classic()
     .show("I'm a toast")
 ```
 ### 配置Icon位置（消息文本左侧还是右侧）
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/classic-toast-api-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
+[回到目录导航](#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
 ```kotlin
 SmartToast.classic()
     .config()
@@ -144,7 +144,7 @@ SmartToast.classic()
     .show("I'm a toast")
 ```
 ### 配置Icon与消息文本的间距
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/classic-toast-api-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
+[回到目录导航](#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
 ```kotlin
 SmartToast.classic()
     .config()
