@@ -18,72 +18,60 @@
 ### 底部展示
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/classic-toast-api-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
-//short toast
-SmartToast.classic().show("I'm a short bottom toast")
-//long toast
-SmartToast.classic().showLong("I'm a long bottom toast")
+//string msg
+SmartToast.classic().show("I'm a toast")
 ```
-或者，
 ```kotlin
-//short toast
+//resource msg
 SmartToast.classic().show(R.string.toast_msg)
-//long toast
-SmartToast.classic().showLong(R.string.toast_msg)
 ```
 ### 居中展示
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/classic-toast-api-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
-//short toast
-SmartToast.classic().showInCenter("I'm a short central toast")
-//long toast
-SmartToast.classic().showLongInCenter("I'm a long central toast")
+//string msg
+SmartToast.classic().showInCenter("I'm a toast")
 ```
-或者，
 ```kotlin
+//resource msg
 SmartToast.classic().showInCenter(R.string.toast_msg)
-SmartToast.classic().showLongInCenter(R.string.toast_msg)
 ```
 ### 顶部展示
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/classic-toast-api-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
-SmartToast.classic().showAtTop("I'm a short top toast")
-SmartToast.classic().showLongAtTop("I'm a long top toast")
+//string msg
+SmartToast.classic().showAtTop("I'm a toast")
 ```
-或者，
 ```kotlin
+//resource msg
 SmartToast.classic().showAtTop(R.string.toast_msg)
-SmartToast.classic().showLongAtTop(R.string.toast_msg)
 ```
 ### 任意位置展示
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/classic-toast-api-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)
 ```kotlin
-//short toast
-SmartToast.classic().showAtLocation("I'm a short toast",gravity, xOffsetDp, yOffsetDp)
-//long toast
-SmartToast.classic().showLongAtLocation("I'm a long toast",gravity, xOffsetDp, yOffsetDp)
+//string msg
+SmartToast.classic().showAtLocation("I'm a toast",gravity, xOffsetDp, yOffsetDp)
 ```
-或者，
 ```kotlin
-//short toast
+//resource msg
 SmartToast.classic().showAtLocation(R.string.toast_msg,gravity, xOffsetDp, yOffsetDp)
-//long toast
-SmartToast.classic().showLongAtLocation(R.string.toast_msg,gravity, xOffsetDp, yOffsetDp)
 ```
 ## 配置风格
 需要配置风格时，调用`config()`方法，配置结束后，调用`commit`方法生效
+
 ### 配置背景
 [回到目录导航](https://github.com/vincent-series/smart-show/wiki/classic-toast-api-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
 ```kotlin
 SmartToast.classic()
     .config()
+    //drawable bg
     .backgroundDrawable(drawable)
     .commit()
     .show("I'm a toast")
 ```
-或者，
 ```kotlin
 SmartToast.classic()
     .config()
+    //resource bg
     .backgroundResource(R.drawable.toast_bg)
     .commit()
     .show("I'm a toast")
@@ -94,14 +82,15 @@ SmartToast.classic()
 ```kotlin
 SmartToast.classic()
     .config()
+    //color int
     .backgroundColor(Color.BLUE)
     .commit()
     .show("I'm a toast")
 ```
-或者，
 ```kotlin
 SmartToast.classic()
     .config()
+    //color resource
     .backgroundColorResource(R.color.colorPrimary)
     .commit()
     .show("I'm a toast")
@@ -121,14 +110,15 @@ SmartToast.classic()
 ```kotlin
 SmartToast.classic()
     .config()
+    //drawable icon
     .iconDrawable(drawable)
     .commit()
     .show("I'm a toast")
 ```
-或者，
 ```kotlin
 SmartToast.classic()
     .config()
+    //resource icon
     .iconResource(R.drawable.ic_toast_success)
     .commit()
     .show("I'm a toast")
@@ -181,5 +171,6 @@ duration方法的参数必须是Duration对象，有三个内置值：
 
 此外，可通过`Duration.of`方法，获取任意时长的Duration，单位为毫秒
 ```kotlin
+//显示时长设置为5秒
 Duration.of(5000)
 ```
