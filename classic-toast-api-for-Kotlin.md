@@ -153,7 +153,7 @@ SmartToast.classic()
     .show("I'm a toast")
 ```
 ### 自定义时长
-[回到目录导航](https://github.com/vincent-series/smart-show/wiki/classic-toast-api-for-Kotlin#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
+[回到目录导航](#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA)<br/>
 ```kotlin
 SmartToast.classic()
     .config()
@@ -162,14 +162,14 @@ SmartToast.classic()
     .commit()
     .show("custom duration")
 ```
-duration方法的参数必须是Duration对象，有三个内置值：
+`duration`方法的参数必须是`Duration`对象，有三个内置值：
 * `Duration.SHORT`
-   2s的toast，也是不配置duration时的默认值
+   2s的toast，也是不配置`duration`时的默认值
 * `Duration.LONG`，3.5s的toast
-* `Duration.INDEFINITE` 一直展示，直到被下一个toast覆盖，或主动调用SmartToast.dismiss()方法关闭
+* `Duration.INDEFINITE` 一直展示，直到被下一个toast覆盖，或主动调用`SmartToast.dismiss()`方法关闭
 
 
-此外，可通过`Duration.of`方法，获取任意时长的Duration，单位为毫秒
+此外，可通过`Duration.of`方法，获取任意时长的`Duration`，单位为毫秒
 ```kotlin
 //显示时长设置为5秒
 Duration.of(5000)
