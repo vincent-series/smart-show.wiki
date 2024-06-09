@@ -3,7 +3,12 @@
 * [Classic Toast](https://github.com/vincent-series/smart-show/wiki/classic-toast-api-for-Kotlin)<br/>
   位置：支持底部、中央、顶部显示<br/>
   布局：默认没有icon，可设置icon并指定icon位置（文本左侧或右侧）<br/>
-  用途：常规Toast
+  用途：常规Toast<br/>
+  
+|classic toast|classic toast|classic toast|
+|:------:|:-------:|:--------:|
+|默认背景|配置背景和Icon<br/>Icon居于文本左侧|配置背景和Icon<br/>Icon居于文本右侧|
+| <img src="https://raw.githubusercontent.com/vincent-series/smart-show/master/images/classic_toast_normal.jpg"> | <img src="">|<img src="images/classic_toast_error.jpg">|
 * [Emotion Toast](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin)<br/>
   位置：始终居中显示<br/>
   布局：固定布局，icon在上，message在下<br/>
