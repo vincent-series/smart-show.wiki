@@ -5,12 +5,16 @@
   布局：默认没有icon，可设置icon并指定icon位置（文本左侧或右侧）<br/>
   用途：常规Toast<br/>
   
-|classic toast|classic toast|classic toast|
+
+|默认背景|设置背景、图标<br/>图标位于左侧|设置背景、图标<br/>图标位于右侧|
 |:------:|:-------:|:--------:|
-|默认背景|配置背景和Icon<br/>Icon居于文本左侧|配置背景和Icon<br/>Icon居于文本右侧|
-| <img src="https://raw.githubusercontent.com/vincent-series/smart-show/master/images/classic_toast_normal.jpg"> | <img src="">|<img src="images/classic_toast_error.jpg">|
+| <img src="https://raw.githubusercontent.com/vincent-series/smart-show/master/images/classic_toast_normal.jpg"> | <img src="https://raw.githubusercontent.com/vincent-series/smart-show/master/images/classic_toast_success.jpg"> |<img src="https://raw.githubusercontent.com/vincent-series/smart-show/master/images/classic_toast_error.jpg">|
 * [Emotion Toast](https://github.com/vincent-series/smart-show/wiki/emotion-toast-api-for-Kotlin)<br/>
   位置：始终居中显示<br/>
-  布局：固定布局，icon在上，message在下<br/>
+  布局：固定布局——icon + message，icon在上，message在下<br/>
   用途：带有情感色彩的Toast，如成功、失败、警告、禁止等等
+
+|信息|成功|错误|
+|:------:|:-------:|:--------:|
+| <img src="https://raw.githubusercontent.com/vincent-series/smart-show/master/images/emotion_toast_success.jpg"> | <img src="https://raw.githubusercontent.com/vincent-series/smart-show/master/images/emotion_toast_warning.jpg">|<img src="https://raw.githubusercontent.com/vincent-series/smart-show/master/images/emotion_toast_forbid.jpg">|
 ## 自定义Toast
