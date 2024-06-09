@@ -17,4 +17,6 @@
 |信息|成功|错误|
 |:------:|:-------:|:--------:|
 | <img src="https://raw.githubusercontent.com/vincent-series/smart-show/master/images/emotion_toast_success.jpg"> | <img src="https://raw.githubusercontent.com/vincent-series/smart-show/master/images/emotion_toast_warning.jpg">|<img src="https://raw.githubusercontent.com/vincent-series/smart-show/master/images/emotion_toast_forbid.jpg">|
+
+
 ## 自定义Toast
