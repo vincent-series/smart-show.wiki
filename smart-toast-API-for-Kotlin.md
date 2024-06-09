@@ -21,18 +21,27 @@
 
 ## 自定义Toast
 * 自定义布局
-定义一个类，用`@CustomizedToast`注解修饰，并实现`SimpleToastDefinition`接口
+定义一个类，用`@CustomizedToast`注解修饰，指定一个别名，并实现`SimpleToastDefinition`接口
 ```kotlin
 @CustomizedToast(alias = "sample")
 class SampleToast : SimpleToastDefinition {
+    //返回自定义布局，module开启viewBinding特性后，AndroidStudio会为每个xml布局文件生成ViewBinding类，
+    //直接返回该对象
     override fun toastView(inflater: LayoutInflater): ViewBinding =
         SampleToastLayoutBinding.inflate(inflater)
-
+    //将消息文本设置给messageView
     override fun applyConfig(viewBinding: ViewBinding, config: ToastConfig) {
-        (viewBinding as SmartShowClassicToastBinding).apply {
+        (viewBinding as SampleToastLayoutBinding).apply {
             smartToastMessage.text = config.message
         }
     }
 }
 ```
-`fun toastView(inflater: LayoutInflater): ViewBinding`返回自定义的布局，ViewBinding类型，module的build.gradle文件
+使用注解处理器自动生成代码
+<pre><code>
+kapt "io.github.vincent-series:annotation-compiler:1.1.1"
+</code></pre>
+在生成类CustomizedToastFamily中，会根据该Toast的别名生成一个同名方法来引用该Toast。
+```kotlin
+CustomizedToastFamily.sample().show("I'm a sample toast")
+```
