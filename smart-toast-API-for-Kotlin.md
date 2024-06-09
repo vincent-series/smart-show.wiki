@@ -20,3 +20,19 @@
 
 
 ## 自定义Toast
+* 自定义布局
+定义一个类，用`@CustomizedToast`注解修饰，并实现`SimpleToastDefinition`接口
+```kotlin
+@CustomizedToast(alias = "sample")
+class SampleToast : SimpleToastDefinition {
+    override fun toastView(inflater: LayoutInflater): ViewBinding =
+        SampleToastLayoutBinding.inflate(inflater)
+
+    override fun applyConfig(viewBinding: ViewBinding, config: ToastConfig) {
+        (viewBinding as SmartShowClassicToastBinding).apply {
+            smartToastMessage.text = config.message
+        }
+    }
+}
+```
+`fun toastView(inflater: LayoutInflater): ViewBinding`返回自定义的布局，ViewBinding类型，module的build.gradle文件
