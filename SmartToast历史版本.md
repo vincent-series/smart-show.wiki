@@ -1,3 +1,6 @@
+* 4.1.9
+  
+  为toast config设置别名，避免canReuseToast引发ClassCastException
 * 4.1.8
   
   适配Android11：对于android 11及以上系统，且应用位于后台，强制使用Toast.makeText的toast，避免弹出失败
